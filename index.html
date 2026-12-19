@@ -1,0 +1,1632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Jaewon Choi — Vehicle Cybersecurity Engineer · Interactive CV</title>
+<meta name="description" content="Jaewon Choi (최재원) — Research Engineer in Vehicle Cybersecurity Testing & Penetration Testing at Hyundai Motor Company (Namyang R&D Center). Robotaxi cybersecurity testing key man for Hyundai × Waymo: UDS 0x29, SHE key provisioning, SFA, SecOC, IVN fuzzing, hardware/firmware reversing, ISO/SAE 21434 CSMS/TARA.">
+<meta name="author" content="Jaewon Choi">
+<meta name="theme-color" content="#eef0f3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='42' font-family='Arial,Helvetica,sans-serif' font-size='26' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EJC%3C/text%3E%3C/svg%3E">
+
+<!-- Open Graph / social preview — deployed on GitHub Pages with absolute URLs. -->
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://ca542023.github.io/" />
+<meta property="og:title" content="Jaewon Choi — Vehicle Cybersecurity Engineer · Interactive CV">
+<meta property="og:description" content="Vehicle cybersecurity testing & penetration testing — Robotaxi (Hyundai × Waymo), UDS 0x29, SHE key provisioning, SFA, SecOC, ISO/SAE 21434 CSMS/TARA.">
+<meta property="og:image" content="https://ca542023.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jaewon Choi — Vehicle Cybersecurity Engineer, interactive CV preview">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jaewon Choi — Vehicle Cybersecurity Engineer">
+<meta name="twitter:description" content="Robotaxi cybersecurity testing key man · UDS 0x29 · SHE · SFA · SecOC · ISO/SAE 21434">
+<meta name="twitter:image" content="https://ca542023.github.io/og-image.png">
+
+<style>
+  /* ============================================================
+     Tokens
+     ============================================================ */
+  :root {
+    --canvas: #eef0f3;
+    --sheet: #ffffff;
+    --sidebar: #fafbfc;
+    --ink: #0b1220;
+    --ink2: #2a3444;
+    --sub: #566173;
+    --muted: #8b94a3;
+    --line: #dde1e8;
+    --line2: #eceff3;
+    --box: #f0f2f5;
+    --steel: #7f95a8;
+    --accent: #1f4e79;
+    --accent-ink: #123a5e;
+    --wash: #f4f8fc;
+    --ok: #2e6b4f;
+    --shadow: 0 4px 32px rgba(15, 23, 42, .10), 0 1px 2px rgba(15, 23, 42, .04);
+    --radius: 14px;
+    --font-sans: 'Segoe UI', 'Helvetica Neue', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif;
+    --font-mono: ui-monospace, 'Cascadia Mono', 'SF Mono', 'Roboto Mono', Consolas, 'Liberation Mono', Menlo, monospace;
+    --ease: cubic-bezier(.2, .7, .2, 1);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--canvas);
+    background-image: radial-gradient(1200px 520px at 50% -8%, #f7f9fb 0%, rgba(247, 249, 251, 0) 70%);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+  a { color: inherit; }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+  ::selection { background: rgba(31, 78, 121, .16); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+  .ko-only { display: none; }
+  body.lang-ko .ko-only { display: block; }
+
+  /* ---------- scroll progress ---------- */
+  .progress {
+    position: fixed; left: 0; top: 0; height: 2px; width: 0;
+    background: linear-gradient(90deg, var(--steel), var(--accent));
+    z-index: 200; transition: width .12s linear; pointer-events: none;
+  }
+
+  /* ============================================================
+     Toolbar
+     ============================================================ */
+  .toolbar {
+    position: sticky; top: 10px; z-index: 120;
+    width: calc(100% - 20px); max-width: 1040px; margin: 14px auto 0;
+    background: rgba(255, 255, 255, .88);
+    -webkit-backdrop-filter: saturate(1.4) blur(14px);
+    backdrop-filter: saturate(1.4) blur(14px);
+    border: 1px solid var(--line); border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, .08), 0 1px 0 rgba(255, 255, 255, .6) inset;
+  }
+  .tb-main { display: flex; align-items: center; gap: 10px; padding: 8px 10px; }
+  .tb-brand { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; flex-shrink: 0; }
+  .tb-mark {
+    display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 8px;
+    background: var(--ink); color: #fff; font-family: var(--font-mono); font-size: 10.5px;
+    font-weight: 700; letter-spacing: .02em;
+  }
+  .tb-brand-txt {
+    font-family: var(--font-mono); font-size: 8.5px; letter-spacing: .14em; color: var(--sub);
+    text-transform: uppercase; line-height: 1.3;
+  }
+  .tb-brand-txt b { display: block; color: var(--ink); font-weight: 700; font-size: 9.5px; }
+
+  .domains { display: flex; align-items: center; gap: 4px; flex: 1; min-width: 0; overflow-x: auto; padding: 2px; scrollbar-width: none; }
+  .domains::-webkit-scrollbar { display: none; }
+  .domain {
+    flex-shrink: 0; font-family: var(--font-mono); font-size: 10px; letter-spacing: .04em;
+    text-transform: uppercase; padding: 6px 10px; border-radius: 8px; border: 1px solid transparent;
+    color: var(--sub); white-space: nowrap; transition: all .2s var(--ease);
+  }
+  .domain:hover { background: var(--box); color: var(--ink); }
+  .domain.is-active { background: var(--ink); color: #fff; border-color: var(--ink); box-shadow: 0 2px 8px rgba(11, 18, 32, .18); }
+
+  .tb-actions { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+  .tb-btn {
+    display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 600;
+    padding: 6px 9px; border-radius: 8px; border: 1px solid var(--line); background: #fff;
+    color: var(--ink2); white-space: nowrap; transition: all .2s var(--ease);
+  }
+  .tb-btn:hover { border-color: var(--steel); color: var(--ink); transform: translateY(-1px); }
+  .tb-btn:active { transform: translateY(0); }
+  .tb-btn svg { width: 13px; height: 13px; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+  .tb-btn.tb-lang { font-family: var(--font-mono); font-size: 10px; letter-spacing: .06em; min-width: 38px; justify-content: center; }
+
+  .tb-filter {
+    display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px;
+    padding: 7px 12px 9px; border-top: 1px dashed var(--line);
+    font-size: 10.5px; color: var(--sub);
+  }
+  .tb-filter[hidden] { display: none; }
+  .fb-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px rgba(31, 78, 121, .15); flex-shrink: 0; }
+  .fb-k { font-family: var(--font-mono); font-size: 8.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .fb-chip {
+    font-family: var(--font-mono); font-size: 9.5px; letter-spacing: .03em; padding: 3px 8px;
+    border-radius: 6px; background: var(--wash); border: 1px solid #d6e2ee; color: var(--accent-ink);
+  }
+  .fb-amp { font-family: var(--font-mono); font-size: 8px; letter-spacing: .08em; color: var(--muted); padding: 0 1px; }
+  .fb-count { font-weight: 600; color: var(--ink2); margin-left: 2px; }
+  .fb-clear {
+    margin-left: auto; font-family: var(--font-mono); font-size: 9px; letter-spacing: .08em;
+    text-transform: uppercase; font-weight: 700; color: var(--accent); padding: 4px 8px; border-radius: 6px;
+  }
+  .fb-clear:hover { background: var(--wash); }
+
+  /* ============================================================
+     Sheet layout
+     ============================================================ */
+  .page {
+    width: calc(100% - 20px); max-width: 1040px; margin: 14px auto 48px;
+    background: var(--sheet); border: 1px solid rgba(221, 225, 232, .6); border-radius: var(--radius);
+    box-shadow: var(--shadow); display: grid; grid-template-columns: 332px minmax(0, 1fr); overflow: hidden;
+  }
+  .sidebar { background: var(--sidebar); border-right: 1px solid var(--line); padding: 38px 30px 46px; min-width: 0; }
+  main { padding: 38px 44px 52px; min-width: 0; container-type: inline-size; container-name: main; }
+  footer {
+    grid-column: 1 / -1; border-top: 1px solid var(--line); padding: 14px 30px;
+    display: flex; justify-content: space-between; gap: 6px 14px; flex-wrap: wrap;
+    font-family: var(--font-mono); font-size: 8.5px; letter-spacing: .1em; color: var(--muted); text-transform: uppercase;
+  }
+
+  /* ============================================================
+     Sidebar
+     ============================================================ */
+  .sb-top { display: flex; gap: 14px; align-items: flex-start; }
+  .sb-photo {
+    width: 92px; height: 114px; border-radius: 12px; object-fit: cover; object-position: top center;
+    border: 1px solid var(--line); box-shadow: 0 6px 18px rgba(15, 23, 42, .12); flex-shrink: 0; background: #e9edf2;
+  }
+  .sb-id { min-width: 0; }
+  .sb-eyebrow { font-family: var(--font-mono); font-size: 8px; letter-spacing: .16em; color: var(--steel); font-weight: 700; text-transform: uppercase; margin-bottom: 5px; }
+  h1 { font-size: 25px; line-height: 1.12; letter-spacing: -.5px; font-weight: 700; margin: 0; }
+  .ko-name { font-size: 12px; font-weight: 500; letter-spacing: .12em; color: var(--sub); margin-top: 3px; }
+  .sb-title { font-size: 11.5px; color: var(--sub); line-height: 1.52; margin-top: 8px; }
+  .sb-org { margin-top: 14px; font-size: 12px; font-weight: 700; color: var(--ink); line-height: 1.4; }
+  .sb-org span { display: block; font-weight: 400; color: var(--sub); font-size: 11px; margin-top: 2px; }
+
+  .sb-summary {
+    font-size: 11.5px; line-height: 1.72; color: var(--ink2);
+    padding: 15px 0; margin-top: 22px;
+    border-top: 1px dashed var(--line); border-bottom: 1px dashed var(--line);
+  }
+  .sb-summary strong { font-weight: 600; color: var(--ink); }
+
+  .sb-block { margin-top: 26px; }
+  .sb-heading {
+    display: flex; align-items: center; gap: 8px; font-size: 10.5px; font-weight: 700;
+    letter-spacing: 1.4px; text-transform: uppercase; color: var(--ink);
+    padding-bottom: 8px; margin: 0 0 12px; border-bottom: 1px solid var(--line);
+  }
+  .sb-heading::before { content: ''; width: 12px; height: 2px; background: var(--steel); flex-shrink: 0; }
+
+  .contact-item { display: block; width: 100%; text-align: left; font-size: 11.5px; line-height: 1.45; margin-bottom: 9px; color: var(--ink); word-break: break-word; }
+  .contact-item .lbl { display: block; font-family: var(--font-mono); font-size: 8.5px; letter-spacing: .1em; color: var(--sub); text-transform: uppercase; margin-bottom: 1px; }
+  button.contact-item { border-radius: 6px; padding: 3px 5px; margin-left: -5px; transition: background .2s; }
+  button.contact-item:hover { background: var(--box); }
+  .contact-item .copy-ico { font-family: var(--font-mono); font-size: 9px; color: var(--steel); margin-left: 5px; opacity: .55; transition: opacity .2s; }
+  button.contact-item:hover .copy-ico { opacity: 1; }
+  a.contact-link { text-decoration: none; color: var(--accent); font-weight: 600; }
+  a.contact-link:hover { text-decoration: underline; text-underline-offset: 2px; }
+
+  .edu-item { margin-bottom: 18px; }
+  .edu-item:last-child { margin-bottom: 0; }
+  .edu-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .edu-degree { font-size: 12.5px; font-weight: 700; }
+  .edu-period { font-family: var(--font-mono); font-size: 9px; color: var(--sub); white-space: nowrap; }
+  .edu-field { font-size: 11.5px; color: var(--ink2); margin-top: 1px; }
+  .edu-school { display: flex; align-items: center; gap: 6px; margin-top: 7px; min-height: 16px; flex-wrap: wrap; }
+  .edu-school img { display: block; width: auto; }
+  .edu-school .logo-yonsei { height: 11px; }
+  .edu-school .logo-polyu { height: 17px; }
+  .edu-note { font-size: 10px; color: var(--sub); margin-top: 6px; line-height: 1.45; }
+
+  .edu-pub { margin-top: 8px; padding: 8px 10px; background: var(--box); border-left: 2px solid var(--steel); border-radius: 0 6px 6px 0; transition: border-color .25s, background .25s; }
+  .edu-pub:hover { border-left-color: var(--accent); }
+  .pub-label { font-family: var(--font-mono); font-size: 8px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--sub); }
+  .pub-title { display: block; font-size: 10.5px; font-style: italic; line-height: 1.45; margin-top: 3px; color: var(--ink); text-decoration: none; }
+  a.pub-title:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .pub-venue { font-size: 9px; color: var(--sub); margin-top: 4px; line-height: 1.45; }
+  .pub-tags { font-size: 9px; color: var(--muted); margin-top: 3px; line-height: 1.45; }
+
+  .cert-list { display: flex; flex-direction: column; gap: 9px; }
+  .cert { padding-bottom: 9px; border-bottom: 1px solid var(--line2); }
+  .cert:last-child { border-bottom: 0; padding-bottom: 0; }
+  .cert-top { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+  .cert-name { font-size: 11.5px; font-weight: 700; }
+  .cert-badge {
+    font-family: var(--font-mono); font-size: 8px; letter-spacing: .05em; padding: 2px 5px;
+    border-radius: 4px; background: var(--wash); border: 1px solid #d6e2ee; color: var(--accent-ink); text-transform: uppercase;
+  }
+  .cert-org { font-size: 9.5px; color: var(--sub); margin-top: 2px; line-height: 1.45; }
+
+  .skill-group { margin-bottom: 13px; }
+  .skill-group:last-of-type { margin-bottom: 0; }
+  .skill-label { font-family: var(--font-mono); font-size: 8.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--sub); margin-bottom: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tag {
+    font-size: 10.5px; line-height: 1.3; padding: 4px 8px; border-radius: 6px;
+    border: 1px solid var(--line); background: #eef1f4; color: var(--ink2);
+    transition: all .18s var(--ease); white-space: nowrap;
+  }
+  .tag:hover { border-color: var(--steel); background: #fff; transform: translateY(-1px); }
+  .tag.is-active { background: var(--ink); border-color: var(--ink); color: #fff; box-shadow: 0 2px 8px rgba(11, 18, 32, .2); transform: translateY(-1px); }
+  .tag.domain-tag { background: #ecf2f8; border-color: #d3e0ec; }
+  .tag.domain-tag.is-active { background: var(--accent); border-color: var(--accent); }
+  .skill-hint { font-size: 9px; color: var(--muted); margin-top: 11px; line-height: 1.5; }
+
+  /* ============================================================
+     Main — cover
+     ============================================================ */
+  .cover { position: relative; margin: 0 0 0; border-radius: 12px; overflow: hidden; background: #0b1220; cursor: zoom-in; isolation: isolate; }
+  .cover img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 7; object-fit: cover; object-position: 50% 58%; transition: transform 1.4s var(--ease); }
+  .cover:hover img { transform: scale(1.035); }
+  .cover::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(8, 14, 24, .02) 0%, rgba(8, 14, 24, .08) 42%, rgba(8, 14, 24, .80) 100%); }
+  .cover-text { position: absolute; left: 18px; right: 18px; bottom: 14px; z-index: 2; color: #fff; }
+  .cover-kicker { font-family: var(--font-mono); font-size: 8.5px; letter-spacing: .18em; color: #cfe0ef; margin-bottom: 4px; }
+  .cover-title { font-size: 15px; font-weight: 600; line-height: 1.35; letter-spacing: -.1px; max-width: 460px; text-shadow: 0 1px 12px rgba(0, 0, 0, .45); }
+  .cover-tags { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 8px; }
+  .cover-tags span { font-family: var(--font-mono); font-size: 8px; letter-spacing: .06em; padding: 3px 7px; border-radius: 5px; background: rgba(255, 255, 255, .14); border: 1px solid rgba(255, 255, 255, .24); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+  .cover-caption { display: flex; justify-content: space-between; gap: 4px 12px; flex-wrap: wrap; font-size: 9px; color: var(--muted); margin: 7px 2px 0; line-height: 1.5; }
+  .cover-caption em { font-style: normal; font-family: var(--font-mono); font-size: 8px; letter-spacing: .04em; }
+
+  /* ============================================================
+     Main — sections & entries
+     ============================================================ */
+  .section { margin-top: 30px; }
+  .sec-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--line); padding-bottom: 8px; margin-bottom: 2px; }
+  .main-heading { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: var(--ink); margin: 0; }
+  .main-heading::before { content: ''; width: 14px; height: 2px; background: var(--steel); flex-shrink: 0; }
+  .sec-tool { font-family: var(--font-mono); font-size: 9px; letter-spacing: .07em; text-transform: uppercase; color: var(--sub); padding: 4px 8px; border-radius: 6px; border: 1px solid var(--line); background: #fff; transition: all .2s var(--ease); white-space: nowrap; }
+  .sec-tool:hover { border-color: var(--steel); color: var(--ink); }
+
+  .entry { position: relative; padding: 22px 0 22px 14px; margin-left: -14px; border-bottom: 1px solid var(--line2); transition: background .3s; }
+  .entry:last-of-type { border-bottom: 0; padding-bottom: 8px; }
+  .entry::before { content: ''; position: absolute; left: 0; top: 24px; bottom: 24px; width: 2px; border-radius: 2px; background: var(--accent); opacity: 0; transition: opacity .3s; }
+  .entry:hover::before { opacity: .4; }
+  .entry.is-hidden { display: none; }
+  .section.is-hidden { display: none; }
+
+  .entry-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 9px; }
+  .entry-kicker { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-family: var(--font-mono); font-size: 9px; letter-spacing: .07em; text-transform: uppercase; color: var(--sub); margin-bottom: 5px; line-height: 1.4; }
+  .entry-kicker .logo { display: inline-flex; align-items: center; padding: 3px 6px; border: 1px solid var(--line); border-radius: 5px; background: #fff; line-height: 0; }
+  .entry-kicker .logo img { height: 11px; width: auto; display: block; }
+  .entry-kicker .logo.logo-polyu img { height: 15px; }
+  .entry-kicker .sep { width: 3px; height: 3px; border-radius: 50%; background: var(--steel); flex-shrink: 0; }
+  .entry-role { font-size: 14px; font-weight: 700; letter-spacing: -.15px; line-height: 1.38; margin: 0; }
+  .entry-period { font-family: var(--font-mono); font-size: 10px; color: var(--sub); white-space: nowrap; padding-top: 4px; flex-shrink: 0; letter-spacing: .02em; }
+  .entry-body { font-size: 12px; line-height: 1.72; color: var(--ink2); }
+  .entry-body ul { margin: 0; padding: 0; list-style: none; }
+  .entry-body li { position: relative; padding-left: 14px; margin-bottom: 6px; }
+  .entry-body li::before { content: ''; position: absolute; left: 2px; top: .68em; width: 4px; height: 4px; border-radius: 50%; background: var(--steel); }
+  .entry-body li:last-child { margin-bottom: 0; }
+  .entry-body strong { font-weight: 600; color: var(--ink); }
+
+  .entry-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 12px; }
+  .entry-tags { display: flex; gap: 5px; flex-wrap: wrap; }
+  .mini-tag { font-family: var(--font-mono); font-size: 9px; letter-spacing: .02em; padding: 3px 7px; border-radius: 5px; background: var(--box); border: 1px solid var(--line); color: var(--ink2); transition: all .18s var(--ease); white-space: nowrap; }
+  .mini-tag:hover { border-color: var(--steel); background: #fff; }
+  .mini-tag.is-active { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+  .card-link { display: inline-flex; align-items: center; gap: 5px; font-size: 10px; font-weight: 700; color: var(--accent); text-decoration: none; padding: 4px 8px; border-radius: 6px; border: 1px solid #d3e0ec; background: var(--wash); transition: all .2s var(--ease); }
+  .card-link:hover { background: #eaf2fa; border-color: #b9cfe2; }
+
+  .ref-card { margin-top: 10px; padding: 8px 11px; background: var(--box); border-left: 2px solid var(--steel); border-radius: 0 6px 6px 0; }
+  .ref-card .pub-title { font-size: 11px; }
+  .ref-card .pub-meta { font-size: 9px; color: var(--sub); margin-top: 3px; }
+
+  /* ============================================================
+     Deep dive (accordion + tech cards)
+     ============================================================ */
+  .dd { margin-top: 12px; }
+  .dd-toggle {
+    display: inline-flex; align-items: center; gap: 7px; font-size: 10.5px; font-weight: 700;
+    letter-spacing: .03em; color: var(--accent); padding: 6px 10px; border-radius: 8px;
+    border: 1px solid #d3e0ec; background: var(--wash); transition: all .2s var(--ease);
+  }
+  .dd-toggle:hover { background: #eaf2fa; border-color: #b9cfe2; }
+  .dd-toggle .chev { width: 12px; height: 12px; transition: transform .3s var(--ease); }
+  .dd-toggle[aria-expanded="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .dd-toggle[aria-expanded="true"] .chev { transform: rotate(180deg); }
+
+  .dd-panel {
+    display: grid; grid-template-rows: 0fr; opacity: 0; visibility: hidden;
+    transition: grid-template-rows .5s var(--ease), opacity .35s ease, visibility 0s linear .5s;
+  }
+  .dd-panel.is-open { grid-template-rows: 1fr; opacity: 1; visibility: visible; transition: grid-template-rows .5s var(--ease), opacity .35s ease, visibility 0s; }
+  .dd-clip { overflow: hidden; min-height: 0; }
+  .dd-body { padding-top: 12px; }
+  .dd-note { font-size: 9.5px; color: var(--muted); margin: 0 0 8px; }
+
+  .tech-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  @container main (min-width: 540px) {
+    .tech-grid { grid-template-columns: 1fr 1fr; }
+    .tech.span { grid-column: 1 / -1; }
+  }
+  @supports not (container-type: inline-size) {
+    @media (min-width: 1080px) {
+      .tech-grid { grid-template-columns: 1fr 1fr; }
+      .tech.span { grid-column: 1 / -1; }
+    }
+  }
+  .tech { background: #fbfcfd; border: 1px solid var(--line); border-radius: 10px; padding: 13px 14px; min-width: 0; }
+  .tech-kicker { font-family: var(--font-mono); font-size: 8px; letter-spacing: .11em; text-transform: uppercase; color: var(--accent); margin-bottom: 3px; }
+  .tech h4 { margin: 0 0 6px; font-size: 12.5px; font-weight: 700; letter-spacing: -.1px; line-height: 1.35; }
+  .tech-intro { font-size: 10.5px; color: var(--sub); line-height: 1.62; margin: 0 0 8px; }
+  .steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 5px; }
+  .steps li { display: flex; gap: 7px; font-size: 10.5px; line-height: 1.55; color: var(--ink2); }
+  .steps .n { flex: 0 0 auto; width: 15px; height: 15px; border-radius: 50%; background: #e7edf4; color: var(--accent-ink); font-family: var(--font-mono); font-size: 8.5px; font-weight: 700; display: grid; place-items: center; margin-top: 1px; }
+  .steps b { color: var(--ink); font-weight: 600; }
+  .tech code, .steps code { font-family: var(--font-mono); font-size: 9.3px; background: #eef2f6; border: 1px solid #e0e7ee; border-radius: 4px; padding: 1px 4px; color: var(--ink); white-space: nowrap; }
+  .tech-points { list-style: none; margin: 9px 0 0; padding: 7px 0 0; border-top: 1px dashed var(--line); font-size: 10px; line-height: 1.58; color: var(--sub); }
+  .tech-points li + li { margin-top: 4px; }
+  .tech-points strong { color: var(--ink); font-weight: 600; }
+
+  .frame { display: flex; margin: 8px 0 6px; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; font-family: var(--font-mono); font-size: 8px; letter-spacing: .02em; text-align: center; }
+  .frame > div { padding: 5px 4px; line-height: 1.35; }
+  .frame .f-data { flex: 3; background: #f2f5f8; }
+  .frame .f-mac { flex: 2; background: #e6eef6; color: var(--accent-ink); }
+  .frame .f-fv { flex: 2.4; background: #eef2f6; }
+  .frame small { display: block; color: var(--sub); font-size: 7.5px; letter-spacing: 0; }
+
+  .matrix { width: 100%; border-collapse: collapse; font-size: 10px; line-height: 1.5; margin: 4px 0 2px; }
+  .matrix th { text-align: left; font-family: var(--font-mono); font-size: 8px; letter-spacing: .09em; text-transform: uppercase; color: var(--sub); font-weight: 700; padding: 0 8px 4px 0; border-bottom: 1px solid var(--line); }
+  .matrix td { padding: 5px 8px 5px 0; border-bottom: 1px solid var(--line2); vertical-align: top; color: var(--ink2); }
+  .matrix tr:last-child td { border-bottom: 0; }
+  .matrix td:first-child { white-space: nowrap; font-weight: 600; color: var(--ink); }
+
+  .diagram { margin: 10px 0 4px; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px 10px 7px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .diagram svg { display: block; width: 100%; min-width: 520px; height: auto; }
+  .diagram figcaption { font-size: 9px; color: var(--muted); margin-top: 5px; line-height: 1.5; }
+
+  /* ---------- empty state ---------- */
+  .empty { display: none; text-align: center; padding: 30px 16px; border: 1px dashed var(--line); border-radius: 12px; margin-top: 22px; }
+  .empty.is-show { display: block; }
+  .empty p { margin: 0 0 10px; font-size: 11.5px; color: var(--sub); }
+  .empty button { font-family: var(--font-mono); font-size: 9px; letter-spacing: .07em; text-transform: uppercase; font-weight: 700; color: #fff; background: var(--ink); padding: 7px 12px; border-radius: 8px; }
+
+  /* ---------- lightbox ---------- */
+  .lightbox { position: fixed; inset: 0; z-index: 300; background: rgba(8, 12, 20, .86); display: flex; align-items: center; justify-content: center; padding: 26px; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .3s, visibility 0s linear .3s; }
+  .lightbox.is-open { opacity: 1; visibility: visible; pointer-events: auto; transition: opacity .3s; }
+  .lightbox img { max-width: min(1000px, 92vw); max-height: 78vh; border-radius: 10px; box-shadow: 0 20px 60px rgba(0, 0, 0, .5); display: block; }
+  .lb-cap { position: absolute; bottom: 20px; left: 0; right: 0; text-align: center; color: rgba(255, 255, 255, .82); font-size: 10.5px; padding: 0 22px; line-height: 1.5; }
+  .lb-close { position: absolute; top: 16px; right: 18px; width: 36px; height: 36px; border-radius: 50%; background: rgba(255, 255, 255, .12); color: #fff; display: grid; place-items: center; border: 1px solid rgba(255, 255, 255, .25); }
+  .lb-close:hover { background: rgba(255, 255, 255, .22); }
+  .lb-close svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; }
+
+  /* ---------- toast ---------- */
+  .toast { position: fixed; left: 50%; bottom: 26px; transform: translate(-50%, 16px); z-index: 400; display: flex; align-items: center; gap: 8px; background: var(--ink); color: #fff; font-size: 11.5px; padding: 10px 14px; border-radius: 10px; box-shadow: 0 12px 36px rgba(0, 0, 0, .28); opacity: 0; pointer-events: none; transition: all .3s var(--ease); max-width: calc(100vw - 32px); word-break: break-word; }
+  .toast.is-show { opacity: 1; transform: translate(-50%, 0); }
+  .toast svg { width: 14px; height: 14px; stroke: #7fd6a8; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+
+  /* ---------- reveal on scroll ---------- */
+  .reveal { opacity: 0; transform: translateY(12px); transition: opacity .75s var(--ease), transform .75s var(--ease); }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* ============================================================
+     Responsive
+     ============================================================ */
+  @media (max-width: 920px) {
+    .page { grid-template-columns: 1fr; }
+    .sidebar { border-right: 0; border-bottom: 1px solid var(--line); padding: 28px 22px 26px; }
+    main { padding: 26px 22px 36px; }
+    footer { padding: 14px 22px; }
+  }
+  @media (max-width: 760px) {
+    .tb-main { flex-wrap: wrap; row-gap: 6px; }
+    .tb-brand-txt { display: none; }
+    .domains { order: 3; flex: 1 0 100%; padding: 5px 0 0; border-top: 1px dashed var(--line); margin-top: 1px; }
+    .tb-actions { margin-left: auto; }
+    .cover img { aspect-ratio: 16 / 9; }
+    .cover-title { font-size: 13px; }
+    .cover-text { left: 14px; right: 14px; bottom: 12px; }
+  }
+  @media (max-width: 560px) {
+    .tb-btn { padding: 6px 8px; font-size: 10.5px; }
+    .entry-head { flex-direction: column; gap: 3px; }
+    .entry-period { padding-top: 0; }
+    .entry { padding-left: 12px; margin-left: -12px; }
+    .entry::before { top: 20px; bottom: 20px; }
+    h1 { font-size: 23px; }
+    .sb-photo { width: 84px; height: 104px; }
+    .matrix { font-size: 8.8px; }
+    .matrix td:first-child { white-space: normal; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
+
+  /* ============================================================
+     Print / PDF
+     ============================================================ */
+  @media print {
+    @page { margin: 10mm; }
+    html, body { background: #fff !important; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .toolbar, .progress, .toast, .lightbox, .dd-toggle, .sec-tool, .skill-hint, .empty, .cover-caption em { display: none !important; }
+    .page { display: grid !important; grid-template-columns: 300px 1fr; width: 100%; max-width: none; margin: 0; border: 0; border-radius: 0; box-shadow: none; overflow: visible; }
+    .sidebar { background: #fff !important; border-right: 1px solid var(--line); padding: 0 18px 0 0; }
+    main { padding: 0 0 0 20px; }
+    footer { padding: 10px 0 0; border-top: 1px solid var(--line); }
+    .entry.is-hidden, .section.is-hidden { display: block !important; }
+    .reveal { opacity: 1 !important; transform: none !important; }
+    .dd-panel { display: none !important; }
+    .dd-panel.is-open { display: grid !important; grid-template-rows: 1fr !important; opacity: 1 !important; visibility: visible !important; }
+    .entry { padding-left: 10px; margin-left: -10px; }
+    .entry::before { display: none; }
+    .cover { break-inside: avoid; border: 1px solid var(--line); }
+    .cover img { aspect-ratio: 16 / 6; max-height: 210px; object-fit: cover; }
+    .tech, .diagram, .matrix, .ref-card, .edu-pub { break-inside: avoid; }
+    .entry-head { break-after: avoid; }
+    .entry-body a[href^="http"]::after, .ref-card a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 7.5px; color: #777; word-break: break-all; }
+    a { text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="toolbar" id="toolbar">
+  <div class="tb-main">
+    <a class="tb-brand" href="#top" aria-label="Back to top">
+      <span class="tb-mark" aria-hidden="true">JC</span>
+      <span class="tb-brand-txt"><b>Jaewon Choi</b>CV · 2026</span>
+    </a>
+    <nav class="domains" aria-label="Filter by domain">
+      <button type="button" class="domain is-active" data-domain="all" data-match="robotaxi pentest ecu csms research" data-i18n="tb.all" aria-pressed="true">All</button>
+      <button type="button" class="domain" data-domain="robotaxi" data-match="robotaxi pentest" data-i18n="tb.robotaxi" aria-pressed="false">Robotaxi &amp; Pentest</button>
+      <button type="button" class="domain" data-domain="ecu" data-match="ecu" data-i18n="tb.ecu" aria-pressed="false">ECU &amp; Reversing</button>
+      <button type="button" class="domain" data-domain="csms" data-match="csms" data-i18n="tb.csms" aria-pressed="false">CSMS &amp; TARA</button>
+      <button type="button" class="domain" data-domain="research" data-match="research" data-i18n="tb.research" aria-pressed="false">Research</button>
+    </nav>
+    <div class="tb-actions">
+      <button type="button" class="tb-btn tb-lang" id="langBtn" aria-label="한국어로 보기">KO</button>
+      <button type="button" class="tb-btn" id="copyBtn" aria-label="Copy primary email">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>
+        <span data-i18n="tb.copy">Copy Email</span>
+      </button>
+      <button type="button" class="tb-btn" id="printBtn" aria-label="Print or save as PDF">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg>
+        <span data-i18n="tb.print">Print / PDF</span>
+      </button>
+    </div>
+  </div>
+  <div class="tb-filter" id="filterBar" hidden>
+    <span class="fb-dot" aria-hidden="true"></span>
+    <span id="fbSummary"></span>
+    <span class="fb-count" id="fbCount"></span>
+    <button type="button" class="fb-clear" id="fbClear" data-i18n="tb.clear">Clear ✕</button>
+  </div>
+</header>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Robotaxi image" aria-hidden="true">
+  <button type="button" class="lb-close" id="lbClose" aria-label="Close image">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <img src="assets/waymo-hyundai-ioniq5.jpg" alt="Rendering of the 6th-generation Waymo Driver on Hyundai's all-electric IONIQ 5">
+  <div class="lb-cap" data-i18n="hero.caption">Rendering of the 6th-generation Waymo Driver on Hyundai's all-electric IONIQ 5 — the platform of the Hyundai × Waymo robotaxi program.</div>
+</div>
+
+<div class="page" id="top">
+
+  <!-- ===================== SIDEBAR ===================== -->
+  <aside class="sidebar" aria-label="Profile">
+    <div class="sb-top reveal">
+      <img class="sb-photo" src="assets/profile.jpg" alt="Portrait of Jaewon Choi" width="92" height="114">
+      <div class="sb-id">
+        <div class="sb-eyebrow" data-i18n="sb.eyebrow">Curriculum Vitae · 2026</div>
+        <h1>Jaewon Choi</h1>
+        <div class="ko-name">최재원</div>
+      </div>
+    </div>
+    <div class="sb-title reveal" data-i18n="sb.title">Research Engineer · Vehicle Cybersecurity Testing &amp; Penetration Testing</div>
+    <div class="sb-org reveal">
+      <div data-i18n="sb.org">Hyundai Motor Company</div>
+      <span data-i18n="sb.org.sub">Namyang R&amp;D Center · Robotaxi Project (Hyundai × Waymo)</span>
+    </div>
+
+    <div class="sb-block">
+      <p class="sb-summary reveal" data-i18n="sb.summary">Autonomous Robotaxi cybersecurity testing key man &amp; ECU penetration testing specialist spanning <strong>UDS 0x29</strong>, <strong>SHE key provisioning</strong>, <strong>SFA</strong>, <strong>SecOC</strong>, IVN fuzzing, hardware/firmware reversing, and <strong>ISO/SAE 21434 CSMS/TARA</strong>.</p>
+    </div>
+
+    <div class="sb-block reveal">
+      <h2 class="sb-heading" data-i18n="sb.contact">Contact</h2>
+      <button type="button" class="contact-item" data-copy="ca542023@gmail.com" aria-label="Copy ca542023@gmail.com">
+        <span class="lbl" data-i18n="c.email1">Personal Email</span>ca542023@gmail.com<span class="copy-ico" aria-hidden="true">copy</span>
+      </button>
+      <button type="button" class="contact-item" data-copy="ca542023@outlook.com" aria-label="Copy ca542023@outlook.com">
+        <span class="lbl" data-i18n="c.email2">Secondary Email</span>ca542023@outlook.com<span class="copy-ico" aria-hidden="true">copy</span>
+      </button>
+      <div class="contact-item">
+        <span class="lbl" data-i18n="c.linkedin">LinkedIn</span>
+        <a class="contact-link" href="https://www.linkedin.com/in/jaewon-choi-3ab43885/" target="_blank" rel="noopener">linkedin.com/in/jaewon-choi-3ab43885 ↗</a>
+      </div>
+      <div class="contact-item"><span class="lbl" data-i18n="c.location">Location</span><span data-i18n="v.location">Seongnam / Hwaseong, South Korea</span></div>
+      <div class="contact-item"><span class="lbl" data-i18n="c.exp">Experience</span><span data-i18n="v.exp">Jan 2022 – Present</span></div>
+    </div>
+
+    <div class="sb-block reveal">
+      <h2 class="sb-heading" data-i18n="sb.edu">Education</h2>
+
+      <div class="edu-item">
+        <div class="edu-top"><span class="edu-degree">M.S.</span><span class="edu-period">Sep 2024 – Aug 2026</span></div>
+        <div class="edu-field" data-i18n="edu1.field">Information Security</div>
+        <div class="edu-school"><img class="logo-yonsei" src="assets/yonsei.png" alt="Yonsei University" width="156" height="11"></div>
+        <div class="edu-note" data-i18n="edu1.note">Thesis — PHY-layer CAN MitM attack (CIB)</div>
+        <div class="edu-pub">
+          <div class="pub-label" data-i18n="edu1.pub">Related Publication</div>
+          <a class="pub-title" href="http://www.dcollection.net/handler/yonsei/000000565778" target="_blank" rel="noopener" data-i18n="edu1.pubtitle">You CAN Flip In the Blink of an EYE: Sample-Point-Gap-Based PHY-Layer MitM Attack Methodology on CAN</a>
+          <div class="pub-venue" data-i18n="edu1.venue">M.S. Thesis · Yonsei University · Aug 2026 (Advisor: Prof. Hyojin Cho)</div>
+          <div class="pub-tags" data-i18n="edu1.tags">CIB method · Testbed &amp; real-vehicle validation</div>
+        </div>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-top"><span class="edu-degree">B.S.</span></div>
+        <div class="edu-field" data-i18n="edu2.field">Mechanical Engineering</div>
+        <div class="edu-school"><img class="logo-polyu" src="assets/polyu.png" alt="The Hong Kong Polytechnic University (PolyU)" width="88" height="17"></div>
+        <div class="edu-pub">
+          <div class="pub-label" data-i18n="edu2.pub">Related Project</div>
+          <div class="pub-title" data-i18n="edu2.pubtitle">Physical Control System Design &amp; Implementation for an e-Corner Module</div>
+          <div class="pub-venue" data-i18n="edu2.venue">B.S. Thesis Project · PolyU</div>
+          <div class="pub-tags" data-i18n="edu2.tags">In-wheel motor · e-steering · e-brake integrated corner module</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sb-block reveal">
+      <h2 class="sb-heading" data-i18n="sb.certs">Certifications</h2>
+      <div class="cert-list">
+        <div class="cert">
+          <div class="cert-top"><span class="cert-name">CISSP</span><span class="cert-badge">Exam Passed · Associate</span></div>
+          <div class="cert-org" data-i18n="cert.cissp">ISC2 · Full certification planned Mar 2027</div>
+        </div>
+        <div class="cert">
+          <div class="cert-top"><span class="cert-name">CISA</span><span class="cert-badge">Exam Passed</span></div>
+          <div class="cert-org" data-i18n="cert.cisa">ISACA · Full certification planned Mar 2027</div>
+        </div>
+        <div class="cert">
+          <div class="cert-top"><span class="cert-name">정보보안기사</span><span class="cert-badge">Engineer</span></div>
+          <div class="cert-org" data-i18n="cert.kisa">KISA · Engineer Information Security</div>
+        </div>
+        <div class="cert">
+          <div class="cert-top"><span class="cert-name">ISTQB® CT-AuT</span><span class="cert-badge">Automotive</span></div>
+          <div class="cert-org" data-i18n="cert.istqb">ISTQB · Certified Tester Automotive Software Tester</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sb-block reveal">
+      <h2 class="sb-heading" data-i18n="sb.skills">Core Skills</h2>
+      <div class="skill-group">
+        <div class="skill-label" data-i18n="sk.g1">Testing &amp; Attack</div>
+        <div class="chips">
+          <button type="button" class="tag" data-skill-btn="uds29" aria-pressed="false">UDS 0x29 (PKI)</button>
+          <button type="button" class="tag" data-skill-btn="she" aria-pressed="false">SHE Key Provisioning</button>
+          <button type="button" class="tag" data-skill-btn="sfa" aria-pressed="false">SFA</button>
+          <button type="button" class="tag" data-skill-btn="secoc" aria-pressed="false">SecOC</button>
+          <button type="button" class="tag" data-skill-btn="fuzz" aria-pressed="false">IVN Fuzzing</button>
+          <button type="button" class="tag" data-skill-btn="reversing" aria-pressed="false">HW/FW Reversing</button>
+          <button type="button" class="tag" data-skill-btn="canphy" aria-pressed="false">CAN PHY-Layer MitM</button>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-label" data-i18n="sk.g2">Standards &amp; Governance</div>
+        <div class="chips">
+          <button type="button" class="tag" data-skill-btn="iso21434" aria-pressed="false">ISO/SAE 21434</button>
+          <button type="button" class="tag" data-skill-btn="csms" aria-pressed="false">CSMS</button>
+          <button type="button" class="tag" data-skill-btn="tara" aria-pressed="false">TARA</button>
+          <button type="button" class="tag" data-skill-btn="r155" aria-pressed="false">UNECE R155</button>
+          <button type="button" class="tag" data-skill-btn="vmodel" aria-pressed="false">V-Model Security</button>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-label" data-i18n="sk.g3">Domains</div>
+        <div class="chips">
+          <button type="button" class="tag domain-tag" data-skill-btn="robotaxi" aria-pressed="false">Autonomous Robotaxi</button>
+          <button type="button" class="tag domain-tag" data-skill-btn="embedded" aria-pressed="false">Embedded ECU</button>
+          <button type="button" class="tag domain-tag" data-skill-btn="eformula" aria-pressed="false">E-Formula EV</button>
+        </div>
+      </div>
+      <p class="skill-hint" data-i18n="sk.hint">Click a skill tag to filter the experience below.</p>
+    </div>
+  </aside>
+
+  <!-- ===================== MAIN ===================== -->
+  <main>
+    <figure class="cover reveal" id="cover" tabindex="0" role="button" aria-label="Enlarge robotaxi photo">
+      <img src="assets/waymo-hyundai-ioniq5.jpg" alt="Rendering of the 6th-generation Waymo Driver on Hyundai's all-electric IONIQ 5 robotaxi" width="1600" height="900">
+      <div class="cover-text">
+        <div class="cover-kicker" data-i18n="hero.kicker">Field focus · Hyundai × Waymo robotaxi</div>
+        <div class="cover-title" data-i18n="hero.title">Cybersecurity verification for production-bound autonomous Robotaxi vehicles</div>
+        <div class="cover-tags"><span>UDS 0x29</span><span>SHE</span><span>SFA</span><span>SecOC</span></div>
+      </div>
+    </figure>
+    <div class="cover-caption reveal">
+      <span data-i18n="hero.caption">Rendering of the 6th-generation Waymo Driver on Hyundai's all-electric IONIQ 5 — the platform of the Hyundai × Waymo robotaxi program.</span>
+      <em>Image: Waymo media resources</em>
+    </div>
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section class="section" id="experience" data-section>
+      <div class="sec-head">
+        <h2 class="main-heading" data-i18n="main.exp">Experience</h2>
+        <button type="button" class="sec-tool" id="expandAll">Expand all details</button>
+      </div>
+
+      <!-- 01 · Hyundai Motor Company -->
+      <article class="entry reveal" id="exp-hyundai" data-card data-domains="robotaxi ecu" data-skills="uds29 she sfa secoc robotaxi embedded">
+        <div class="entry-head">
+          <div>
+            <div class="entry-kicker">
+              <span class="logo"><img src="assets/hyundai.svg" alt="Hyundai Motor Company" width="95" height="11"></span>
+              <span class="sep" aria-hidden="true"></span>
+              <span data-i18n="exp1.org">Namyang R&amp;D Center · Robotaxi Project (Hyundai × Waymo)</span>
+            </div>
+            <h3 class="entry-role" data-i18n="exp1.role">Research Engineer — Cybersecurity Testing Key Man</h3>
+          </div>
+          <span class="entry-period" data-i18n="exp1.period">Dec 2025 – Present</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li data-i18n="exp1.b1"><strong>Autonomous Robotaxi Security Testing Key Man:</strong> Lead security verification of production-bound cybersecurity controls for the Hyundai × Waymo (Google) robotaxi vehicle program.</li>
+            <li data-i18n="exp1.b2"><strong>UDS Service 0x29 — Bidirectional Authentication:</strong> Validate ISO 14229-1 APCE/ACR mutual PKI authentication, X.509 certificate chains, CRL revocation, and role/whitelist OID enforcement.</li>
+            <li data-i18n="exp1.b3"><strong>SHE Key Provisioning:</strong> Verify AUTOSAR Secure Hardware Extension key injection via the M1–M5 memory update protocol, monotonic counter replay defense, and lock-bit enforcement.</li>
+            <li data-i18n="exp1.b4"><strong>Secure Firmware Attestation (SFA):</strong> Evaluate full-memory-block firmware integrity attestation across bootloaders, application code, and flash sectors — verifying tamper detection and safe degraded-state handling.</li>
+            <li data-i18n="exp1.b5"><strong>SecOC Verification:</strong> Assess AUTOSAR SecOC MAC generation/truncation and Freshness Value synchronization under autonomous-driving bus-load and latency constraints.</li>
+          </ul>
+        </div>
+        <div class="entry-meta">
+          <div class="entry-tags" aria-label="Related skills">
+            <button type="button" class="mini-tag" data-skill-btn="uds29">UDS 0x29 (PKI)</button>
+            <button type="button" class="mini-tag" data-skill-btn="she">SHE Key Provisioning</button>
+            <button type="button" class="mini-tag" data-skill-btn="sfa">SFA</button>
+            <button type="button" class="mini-tag" data-skill-btn="secoc">SecOC</button>
+            <button type="button" class="mini-tag" data-skill-btn="robotaxi">Autonomous Robotaxi</button>
+            <button type="button" class="mini-tag" data-skill-btn="embedded">Embedded ECU</button>
+          </div>
+        </div>
+        <div class="dd">
+          <button type="button" class="dd-toggle" id="ddt-hyundai" data-dd-toggle aria-expanded="false" aria-controls="dd-hyundai">
+            <span class="dd-label">Deep dive · Technical breakdown</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="dd-panel" id="dd-hyundai" role="region" aria-labelledby="ddt-hyundai">
+            <div class="dd-clip"><div class="dd-body" lang="en">
+              <p class="dd-note ko-only">※ 기술 상세 본문은 영문으로 제공됩니다.</p>
+              <div class="tech-grid">
+
+                <article class="tech">
+                  <div class="tech-kicker">ISO 14229-1:2020 · Service 0x29</div>
+                  <h4>UDS 0x29 — Bidirectional authentication (APCE)</h4>
+                  <p class="tech-intro">Tester and ECU mutually prove identity through a PKI certificate exchange before protected diagnostic services are unlocked.</p>
+                  <ol class="steps">
+                    <li><span class="n">1</span><span><b>Tester → ECU</b> · <code>0x29 0x02</code> verifyCertificateBidirectional — client certificate + a fresh random challenge.</span></li>
+                    <li><span class="n">2</span><span><b>ECU → Tester</b> · server certificate, server challenge and proof of possession. The ECU validates the X.509 chain to its trust anchor — signature, validity window, key usage — and checks CRL revocation.</span></li>
+                    <li><span class="n">3</span><span><b>Tester → ECU</b> · <code>0x29 0x03</code> proofOfOwnership — signature over the ECU challenge with the certificate's private key.</span></li>
+                    <li><span class="n">4</span><span><b>ECU → Tester</b> · session key information on success; the role bound to the certificate's OID becomes active. A role or whitelist OID mismatch is rejected with <code>NRC 0x34</code>.</span></li>
+                  </ol>
+                  <ul class="tech-points">
+                    <li><strong>Test focus:</strong> chain depth &amp; pinning, CRL freshness, role/whitelist OID mapping, challenge randomness, replay &amp; downgrade attempts (0x29 → 0x27), and tester-side verification of the ECU certificate.</li>
+                  </ul>
+                </article>
+
+                <article class="tech">
+                  <div class="tech-kicker">AUTOSAR Secure Hardware Extension · Memory update</div>
+                  <h4>SHE key provisioning — the M1–M5 protocol</h4>
+                  <p class="tech-intro">An encrypted, authenticated five-message exchange that loads a key into a hardware-isolated slot without the secret ever leaving the SHE.</p>
+                  <ol class="steps">
+                    <li><span class="n">1</span><span><b>M1</b> = <code>UID  |  KeyID  |  AuthID</code> — identifies the SHE module, the target slot and the authorizing key.</span></li>
+                    <li><span class="n">2</span><span><b>M2</b> = AES-CBC(<code>K1</code>, <code>CID'  |  FID'  |  0-pad  |  new key</code>) — K1 is derived from AuthID by KDF; counter and protection flags travel encrypted.</span></li>
+                    <li><span class="n">3</span><span><b>M3</b> = CMAC(<code>K2</code>, <code>M1  |  M2</code>) — the SHE verifies M3 before decrypting, then checks UID / wildcard, the new counter <code>CID' &gt; CID</code> (monotonic, replay-proof), write protection and lock bits.</span></li>
+                    <li><span class="n">4</span><span><b>M4</b> = <code>UID  |  KeyID  |  AuthID  |  AES-ECB(K3, CID')</code> — returned by the SHE as an encrypted counter proving the stored value.</span></li>
+                    <li><span class="n">5</span><span><b>M5</b> = CMAC(<code>K4</code>, <code>M4</code>) — the update-verification message the provisioning backend compares against its own calculation.</span></li>
+                  </ol>
+                  <ul class="tech-points">
+                    <li><strong>Flags (FID):</strong> WRITE_PROTECTION · BOOT_PROTECTION · DEBUGGER_PROTECTION · KEY_USAGE · WILDCARD.</li>
+                    <li><strong>Test focus:</strong> replay of an old M1–M3 (counter), lock-bit bypass, UID / wildcard misuse, provisioning sequence errors, M4 / M5 cross-check against a reference implementation.</li>
+                  </ul>
+                </article>
+
+                <article class="tech">
+                  <div class="tech-kicker">Firmware integrity · Full memory blocks</div>
+                  <h4>Secure Firmware Attestation (SFA)</h4>
+                  <p class="tech-intro">A challenge–response check that every flash block — bootloader, application code and calibration sectors — still matches the firmware the OEM shipped.</p>
+                  <ol class="steps">
+                    <li><span class="n">1</span><span><b>Tester → ECU</b> · attestation request carrying a fresh challenge (nonce).</span></li>
+                    <li><span class="n">2</span><span><b>ECU</b> · the secure boot chain / HSM measures each memory block and compares it against its stored reference digest or MAC.</span></li>
+                    <li><span class="n">3</span><span><b>ECU → Tester</b> · measurement report authenticated with the attestation key; the challenge binds the answer to this session.</span></li>
+                    <li><span class="n">4</span><span><b>Verdict</b> · all blocks match → normal operation; mismatch → tamper flag and a safe degraded state (diagnostic-only, limited services).</span></li>
+                  </ol>
+                  <ul class="tech-points">
+                    <li><strong>Test focus:</strong> no unmeasured gap across bootloader / application / flash sectors; partial-write, rollback and version-downgrade attempts; attestation across reset and power cut; behaviour after tamper detection.</li>
+                  </ul>
+                </article>
+
+                <article class="tech">
+                  <div class="tech-kicker">AUTOSAR SecOC · CAN / CAN-FD</div>
+                  <h4>SecOC — MAC and freshness value</h4>
+                  <p class="tech-intro">PDU-level authentication that blocks spoofing, replay and tampering on the in-vehicle network while meeting real-time bus deadlines.</p>
+                  <div class="frame" role="img" aria-label="SecOC PDU layout: payload, truncated MAC, freshness value">
+                    <div class="f-data">Authentic PDU<small>payload (n bytes)</small></div>
+                    <div class="f-mac">Truncated MAC<small>Authenticator</small></div>
+                    <div class="f-fv">Freshness Value<small>Trip · Reset · Message counter</small></div>
+                  </div>
+                  <ol class="steps">
+                    <li><span class="n">1</span><span><b>MAC</b> = CMAC(AES) over <code>Payload  |  Freshness Value</code>, truncated to fit a single CAN / CAN-FD frame.</span></li>
+                    <li><span class="n">2</span><span><b>Freshness</b> · Trip counter (per trip), Reset counter (per ECU reset) and Message counter (per message) are synchronised so the receiver can reconstruct and window-check the FV.</span></li>
+                    <li><span class="n">3</span><span><b>Verification</b> · the receiver recomputes the MAC and rejects messages outside the freshness window before any consumer reads them.</span></li>
+                  </ol>
+                  <ul class="tech-points">
+                    <li><strong>Test focus:</strong> truncation length vs. forgery margin, FV overflow and desync recovery, bus-load and latency impact on autonomous-driving traffic, replay windows across reset.</li>
+                  </ul>
+                </article>
+
+              </div>
+            </div></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 02 · ETAS Korea — Tester -->
+      <article class="entry reveal" id="exp-etas-tester" data-card data-domains="pentest ecu" data-skills="secoc uds29 fuzz reversing embedded">
+        <div class="entry-head">
+          <div>
+            <div class="entry-kicker">
+              <span class="logo"><img src="assets/etas.svg" alt="ETAS" width="60" height="15"></span>
+              <span class="sep" aria-hidden="true"></span>
+              <span data-i18n="exp2.org">ETAS Korea · Full-time (Intern Jun – Dec 2023)</span>
+            </div>
+            <h3 class="entry-role" data-i18n="exp2.role">Automotive Cybersecurity Tester</h3>
+          </div>
+          <span class="entry-period" data-i18n="exp2.period">Jul 2024 – Dec 2025</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li data-i18n="exp2.b1"><strong>ECU Security Verification:</strong> Performed functional and adversarial testing of SecOC, Secure Boot, Secure Flash/Update, UDS Security Access (0x27), and UDS Authentication (0x29).</li>
+            <li data-i18n="exp2.b2"><strong>IVN Fuzzing &amp; TARA-driven Penetration Testing:</strong> Fuzzed CAN / CAN-FD / Ethernet protocols on the in-vehicle network and executed TARA-based penetration tests to uncover unauthorized diagnostic service execution and high-impact attack paths.</li>
+            <li data-i18n="exp2.b3"><strong>Hardware &amp; Firmware Reversing:</strong> Analyzed chipset-level hardware backdoors, dumped flash memory, and reverse-engineered binaries to audit hardcoded credentials.</li>
+          </ul>
+        </div>
+        <div class="entry-meta">
+          <div class="entry-tags" aria-label="Related skills">
+            <button type="button" class="mini-tag" data-skill-btn="secoc">SecOC</button>
+            <button type="button" class="mini-tag" data-skill-btn="uds29">UDS 0x29 (PKI)</button>
+            <button type="button" class="mini-tag" data-skill-btn="fuzz">IVN Fuzzing</button>
+            <button type="button" class="mini-tag" data-skill-btn="reversing">HW/FW Reversing</button>
+            <button type="button" class="mini-tag" data-skill-btn="embedded">Embedded ECU</button>
+          </div>
+        </div>
+        <div class="dd">
+          <button type="button" class="dd-toggle" id="ddt-etas-tester" data-dd-toggle aria-expanded="false" aria-controls="dd-etas-tester">
+            <span class="dd-label">Deep dive · Technical breakdown</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="dd-panel" id="dd-etas-tester" role="region" aria-labelledby="ddt-etas-tester">
+            <div class="dd-clip"><div class="dd-body" lang="en">
+              <p class="dd-note ko-only">※ 기술 상세 본문은 영문으로 제공됩니다.</p>
+              <div class="tech-grid">
+
+                <article class="tech span">
+                  <div class="tech-kicker">ECU security verification · Test matrix</div>
+                  <h4>What gets attacked, and how</h4>
+                  <table class="matrix">
+                    <thead><tr><th>Target</th><th>Method</th><th>What the test looks for</th></tr></thead>
+                    <tbody>
+                      <tr><td>UDS 0x27</td><td>Seed–key exchange, level 1 / 2</td><td>PRNG entropy in seeds, attempt counter and delay timer, bypass via session / programming transitions</td></tr>
+                      <tr><td>UDS 0x29</td><td>Certificate &amp; proof of ownership</td><td>Role OID mapping, certificate validation, downgrade to 0x27</td></tr>
+                      <tr><td>Secure Boot</td><td>Boot-chain measurement</td><td>Signature check at every stage, debug-port gating, rejection of unsigned or modified images</td></tr>
+                      <tr><td>Secure Flash / Update</td><td>Programming session 0x34–0x37</td><td>Signature verification, rollback protection, interruption and resume handling</td></tr>
+                      <tr><td>SecOC</td><td>MAC &amp; freshness validation</td><td>Replay, freshness desync, truncated-MAC forgery</td></tr>
+                    </tbody>
+                  </table>
+                </article>
+
+                <article class="tech">
+                  <div class="tech-kicker">CAN · CAN-FD · Ethernet</div>
+                  <h4>IVN protocol fuzzing</h4>
+                  <p class="tech-intro">TARA-driven fuzzing of the in-vehicle network to reach diagnostic services and parsing paths a normal tester never touches.</p>
+                  <ol class="steps">
+                    <li><span class="n">1</span><span><b>Surface</b> · CAN / CAN-FD frames and diagnostic services over Ethernet; map live IDs, length codes and session transitions.</span></li>
+                    <li><span class="n">2</span><span><b>Mutate</b> · protocol-aware mutations of payloads, lengths, sub-functions and sequence order, seeded from captured traffic.</span></li>
+                    <li><span class="n">3</span><span><b>Oracles</b> · abnormal NRCs, timeouts, bus errors, ECU reset or crash as anomaly signals.</span></li>
+                    <li><span class="n">4</span><span><b>Assess</b> · triage findings into TARA attack paths and rate real-world impact.</span></li>
+                  </ol>
+                  <ul class="tech-points">
+                    <li><strong>Outcome:</strong> unauthorized diagnostic service execution and high-impact attack paths.</li>
+                  </ul>
+                </article>
+
+                <article class="tech">
+                  <div class="tech-kicker">Chipset level · Flash · Binary</div>
+                  <h4>Hardware &amp; firmware reverse engineering</h4>
+                  <p class="tech-intro">From the silicon up: find what the ECU exposes before you trust what it reports.</p>
+                  <ol class="steps">
+                    <li><span class="n">1</span><span><b>Hardware</b> · chipset-level inspection for backdoors and unprotected debug / test interfaces.</span></li>
+                    <li><span class="n">2</span><span><b>Flash</b> · extract the flash image where memory protection is absent; map the firmware image structure and entropy.</span></li>
+                    <li><span class="n">3</span><span><b>Binary</b> · disassemble and trace code paths to audit hardcoded credentials and weak verification logic.</span></li>
+                  </ol>
+                  <ul class="tech-points">
+                    <li><strong>Outcome:</strong> hardware and firmware findings tied to concrete attack paths for the TARA.</li>
+                  </ul>
+                </article>
+
+              </div>
+            </div></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 03 · ETAS Korea — Consultant -->
+      <article class="entry reveal" id="exp-etas-consultant" data-card data-domains="csms" data-skills="iso21434 csms tara r155 vmodel">
+        <div class="entry-head">
+          <div>
+            <div class="entry-kicker">
+              <span class="logo"><img src="assets/etas.svg" alt="ETAS" width="60" height="15"></span>
+              <span class="sep" aria-hidden="true"></span>
+              <span data-i18n="exp3.org">ETAS Korea · Contract</span>
+            </div>
+            <h3 class="entry-role" data-i18n="exp3.role">Automotive Cybersecurity Consultant</h3>
+          </div>
+          <span class="entry-period" data-i18n="exp3.period">Jan 2022 – Aug 2022</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li data-i18n="exp3.b1"><strong>ISO/SAE 21434 CSMS Governance:</strong> Consulted automotive OEMs and Tier-1 battery manufacturers on building a compliant Cybersecurity Management System (CSMS) — processes, engineering workflows and organizational models.</li>
+            <li data-i18n="exp3.b2"><strong>TARA &amp; V-Model Deliverables:</strong> Established TARA procedures, V-model phase security work products, required security technologies and staffing models.</li>
+          </ul>
+        </div>
+        <div class="entry-meta">
+          <div class="entry-tags" aria-label="Related skills">
+            <button type="button" class="mini-tag" data-skill-btn="iso21434">ISO/SAE 21434</button>
+            <button type="button" class="mini-tag" data-skill-btn="csms">CSMS</button>
+            <button type="button" class="mini-tag" data-skill-btn="tara">TARA</button>
+            <button type="button" class="mini-tag" data-skill-btn="r155">UNECE R155</button>
+            <button type="button" class="mini-tag" data-skill-btn="vmodel">V-Model Security</button>
+          </div>
+        </div>
+        <div class="dd">
+          <button type="button" class="dd-toggle" id="ddt-etas-consultant" data-dd-toggle aria-expanded="false" aria-controls="dd-etas-consultant">
+            <span class="dd-label">Deep dive · Technical breakdown</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="dd-panel" id="dd-etas-consultant" role="region" aria-labelledby="ddt-etas-consultant">
+            <div class="dd-clip"><div class="dd-body" lang="en">
+              <p class="dd-note ko-only">※ 기술 상세 본문은 영문으로 제공됩니다.</p>
+              <div class="tech-grid">
+
+                <article class="tech span">
+                  <div class="tech-kicker">ISO/SAE 21434 · CSMS across the life cycle</div>
+                  <h4>V-model security deliverables</h4>
+                  <table class="matrix">
+                    <thead><tr><th>Phase</th><th>Security work products</th></tr></thead>
+                    <tbody>
+                      <tr><td>Concept</td><td>Item definition · threat analysis and risk assessment (TARA) · security goals · security requirements</td></tr>
+                      <tr><td>Product development</td><td>Security architecture &amp; design review · implementation verification · integration &amp; testing</td></tr>
+                      <tr><td>Validation</td><td>Penetration testing · validation report · cybersecurity case</td></tr>
+                      <tr><td>Operations &amp; maintenance</td><td>Monitoring · incident response · security updates · end-of-support planning</td></tr>
+                    </tbody>
+                  </table>
+                </article>
+
+                <article class="tech">
+                  <div class="tech-kicker">Threat analysis &amp; risk assessment</div>
+                  <h4>TARA in five steps</h4>
+                  <ol class="steps">
+                    <li><span class="n">1</span><span><b>Assets</b> · identify the item, its assets and damage scenarios.</span></li>
+                    <li><span class="n">2</span><span><b>Threats</b> · build threat scenarios and attack paths against those assets.</span></li>
+                    <li><span class="n">3</span><span><b>Feasibility</b> · rate attack feasibility (time, expertise, knowledge, opportunity).</span></li>
+                    <li><span class="n">4</span><span><b>Impact</b> · rate safety, financial, operational and privacy impact.</span></li>
+                    <li><span class="n">5</span><span><b>Risk</b> · combine impact × feasibility → treatment decision and security requirements.</span></li>
+                  </ol>
+                </article>
+
+                <article class="tech">
+                  <div class="tech-kicker">Organisation &amp; governance</div>
+                  <h4>Making the CSMS stick</h4>
+                  <ol class="steps">
+                    <li><span class="n">1</span><span><b>Roles</b> · define cybersecurity responsibilities and interfaces across departments.</span></li>
+                    <li><span class="n">2</span><span><b>Suppliers</b> · assess supplier cybersecurity capability and cascade requirements.</span></li>
+                    <li><span class="n">3</span><span><b>Evidence</b> · keep a cybersecurity plan, work products and the cybersecurity case traceable from concept to operations.</span></li>
+                  </ol>
+                  <ul class="tech-points">
+                    <li><strong>Context:</strong> CSMS governance aligned with ISO/SAE 21434 and the UNECE R155 cybersecurity management requirements.</li>
+                  </ul>
+                </article>
+
+              </div>
+            </div></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 04 · PolyU E-Formula Racing Team -->
+      <article class="entry reveal" id="exp-polyu" data-card data-domains="ecu" data-skills="embedded eformula">
+        <div class="entry-head">
+          <div>
+            <div class="entry-kicker">
+              <span class="logo logo-polyu"><img src="assets/polyu.png" alt="The Hong Kong Polytechnic University" width="88" height="15"></span>
+              <span class="sep" aria-hidden="true"></span>
+              <span data-i18n="exp4.org">PolyU E-Formula Racing Team · Hong Kong SAR</span>
+            </div>
+            <h3 class="entry-role" data-i18n="exp4.role">Embedded System Engineer</h3>
+          </div>
+          <span class="entry-period" data-i18n="exp4.period">Aug 2021 – May 2023</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li data-i18n="exp4.b1"><strong>Embedded Vehicle Control:</strong> Designed and integrated embedded vehicle control systems for an electric formula race car.</li>
+          </ul>
+        </div>
+        <div class="entry-meta">
+          <div class="entry-tags" aria-label="Related skills">
+            <button type="button" class="mini-tag" data-skill-btn="embedded">Embedded ECU</button>
+            <button type="button" class="mini-tag" data-skill-btn="eformula">E-Formula EV</button>
+          </div>
+        </div>
+        <div class="dd">
+          <button type="button" class="dd-toggle" id="ddt-polyu" data-dd-toggle aria-expanded="false" aria-controls="dd-polyu">
+            <span class="dd-label">Deep dive · Technical breakdown</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="dd-panel" id="dd-polyu" role="region" aria-labelledby="ddt-polyu">
+            <div class="dd-clip"><div class="dd-body" lang="en">
+              <p class="dd-note ko-only">※ 기술 상세 본문은 영문으로 제공됩니다.</p>
+              <div class="tech-grid">
+                <article class="tech span">
+                  <div class="tech-kicker">Electric formula race car · Embedded control</div>
+                  <h4>Embedded vehicle control — a systems view</h4>
+                  <p class="tech-intro">Working on an electric formula race car puts embedded control where the physical world does not forgive loose abstractions: every command ends at a motor, a brake or a steering actuator.</p>
+                  <ol class="steps">
+                    <li><span class="n">1</span><span><b>Sensing</b> · vehicle and driver inputs are acquired and turned into controller state — the first boundary where physical signals become digital data.</span></li>
+                    <li><span class="n">2</span><span><b>Control &amp; actuation</b> · embedded controllers drive the vehicle subsystems to the requested torque, braking and steering behaviour.</span></li>
+                    <li><span class="n">3</span><span><b>Integration</b> · subsystem interfaces, timing and wiring converge into one working vehicle for competition.</span></li>
+                  </ol>
+                  <ul class="tech-points">
+                    <li><strong>Why it connects:</strong> this is the same actuator–sensor–controller chain that later became the subject of ECU security testing — trust boundaries start exactly where physics turns into digital commands.</li>
+                  </ul>
+                </article>
+              </div>
+            </div></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===================== RESEARCH & PROJECTS ===================== -->
+    <section class="section" id="research" data-section>
+      <div class="sec-head">
+        <h2 class="main-heading" data-i18n="main.research">Research &amp; Projects</h2>
+      </div>
+
+      <!-- Thesis -->
+      <article class="entry reveal" id="res-thesis" data-card data-domains="research pentest" data-skills="canphy">
+        <div class="entry-head">
+          <div>
+            <div class="entry-kicker">
+              <span class="logo"><img src="assets/yonsei.png" alt="Yonsei University" width="128" height="9"></span>
+              <span class="sep" aria-hidden="true"></span>
+              <span data-i18n="res1.org">M.S. Thesis · Yonsei University · Aug 2026</span>
+            </div>
+            <h3 class="entry-role" data-i18n="res1.title">You CAN Flip In the Blink of an EYE: Sample-Point-Gap-Based PHY-Layer MitM Attack Methodology on CAN</h3>
+          </div>
+          <span class="entry-period" data-i18n="res1.period">Sep 2024 – Aug 2026</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li data-i18n="res1.b1"><strong>CIB (CAN flip In the Blink):</strong> A real-time PHY-layer man-in-the-middle methodology that exploits the sample-point gap between transmitting and receiving ECUs.</li>
+            <li data-i18n="res1.b2"><strong>Sub-bit-time injection:</strong> An FPGA with a high-speed switching BJT stage changes the bus level only inside the gap — the transmitter already sampled its bit, so no bit error, no CRC/ACK error and no Bus-off occurs.</li>
+            <li data-i18n="res1.b3"><strong>Validation:</strong> The attack was demonstrated on a testbed and on a real vehicle.</li>
+          </ul>
+          <div class="ref-card">
+            <div class="pub-label" data-i18n="res1.reflabel">Related Publication</div>
+            <a class="pub-title" href="http://www.dcollection.net/handler/yonsei/000000565778" target="_blank" rel="noopener" data-i18n="res1.pubtitle">You CAN Flip In the Blink of an EYE: Sample-Point-Gap-Based PHY-Layer MitM Attack Methodology on CAN</a>
+            <div class="pub-meta" data-i18n="res1.meta">M.S. Thesis · Yonsei University Graduate School of Information · Information Security · Aug 2026</div>
+          </div>
+        </div>
+        <div class="entry-meta">
+          <a class="card-link" href="http://www.dcollection.net/handler/yonsei/000000565778" target="_blank" rel="noopener" data-i18n="res1.link">Read the thesis ↗</a>
+          <div class="entry-tags" aria-label="Related skills">
+            <button type="button" class="mini-tag" data-skill-btn="canphy">CAN PHY-Layer MitM</button>
+            <button type="button" class="mini-tag" data-skill-btn="embedded">Embedded ECU</button>
+          </div>
+        </div>
+        <div class="dd">
+          <button type="button" class="dd-toggle" id="ddt-thesis" data-dd-toggle aria-expanded="false" aria-controls="dd-thesis">
+            <span class="dd-label">Deep dive · Technical breakdown</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="dd-panel" id="dd-thesis" role="region" aria-labelledby="ddt-thesis">
+            <div class="dd-clip"><div class="dd-body" lang="en">
+              <p class="dd-note ko-only">※ 기술 상세 본문은 영문으로 제공됩니다.</p>
+              <div class="tech-grid">
+                <article class="tech span">
+                  <div class="tech-kicker">M.S. Thesis · Yonsei University · Aug 2026</div>
+                  <h4>CIB — CAN flip In the Blink</h4>
+                  <p class="tech-intro">CAN has no native authentication: it trusts that every node sees the same bit on the wire, and error confinement assumes a disturbed bit is seen by the transmitter too. CIB breaks that assumption at the physical layer — quietly.</p>
+                  <ol class="steps">
+                    <li><span class="n">1</span><span><b>Sample-point gap</b> · each CAN controller samples the bus at its own sample point inside the bit time. When the transmitting and receiving ECU use different sample points, a sub-bit-time window opens between the two sampling instants.</span></li>
+                    <li><span class="n">2</span><span><b>Injection</b> · an FPGA-based controller drives a high-speed switching BJT stage to change the bus level only inside that window — after the transmitter has sampled, before the target receiver samples.</span></li>
+                    <li><span class="n">3</span><span><b>Silent flip</b> · the transmitter reads its own bit correctly and the target receiver reads the flipped value — so there is no transmit error, no CRC/ACK error, and no Bus-off.</span></li>
+                    <li><span class="n">4</span><span><b>Validation</b> · the methodology was demonstrated on a testbed and on a real vehicle.</span></li>
+                  </ol>
+                  <figure class="diagram">
+                    <svg viewBox="0 0 645 200" role="img" aria-labelledby="cibTitle cibDesc" xmlns="http://www.w3.org/2000/svg">
+                      <title id="cibTitle">CAN bit-time timing diagram for the CIB attack</title>
+                      <desc id="cibDesc">A bit time is shown with the transmitter sample point at 60 percent and the receiver sample point at 82 percent. A shaded sample-point gap lies between them. The bus level is changed inside the gap so the transmitter reads the original bit and the receiver reads a flipped bit.</desc>
+                      <defs>
+                        <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                          <path d="M0 0 L10 5 L0 10 z" fill="#7f95a8"/>
+                        </marker>
+                      </defs>
+                      <line x1="70" y1="18" x2="570" y2="18" stroke="#c3ccd8" stroke-width="1.2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+                      <line x1="70" y1="13" x2="70" y2="23" stroke="#c3ccd8" stroke-width="1.2"/>
+                      <line x1="570" y1="13" x2="570" y2="23" stroke="#c3ccd8" stroke-width="1.2"/>
+                      <text x="320" y="11" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#566173">1 bit time (T_bit)</text>
+                      <rect x="372" y="28" width="110" height="134" rx="3" fill="#1f4e79" opacity="0.07"/>
+                      <text x="427" y="44" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#1f4e79">sample-point gap</text>
+                      <line x1="410" y1="70" x2="570" y2="70" stroke="#8b94a3" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.55"/>
+                      <line x1="372" y1="30" x2="372" y2="162" stroke="#1f4e79" stroke-width="1.2" stroke-dasharray="3 3"/>
+                      <line x1="482" y1="30" x2="482" y2="162" stroke="#1f4e79" stroke-width="1.2" stroke-dasharray="3 3"/>
+                      <path d="M70 70 H404 L410 112 H522 L528 70 H570" fill="none" stroke="#0b1220" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+                      <circle cx="372" cy="70" r="4.5" fill="#1f4e79"/>
+                      <circle cx="482" cy="112" r="4.5" fill="#1f4e79"/>
+                      <text x="364" y="62" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#0b1220">TX sample · reads 1 (no error)</text>
+                      <text x="538" y="92" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#0b1220">RX sample reads 0</text>
+                      <text x="538" y="106" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#0b1220">(flipped, no error)</text>
+                      <path d="M410 124 v6 H522 v-6" fill="none" stroke="#1f4e79" stroke-width="1.2"/>
+                      <text x="466" y="146" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#1f4e79">injected level — FPGA + high-speed BJT</text>
+                      <line x1="70" y1="166" x2="570" y2="166" stroke="#c3ccd8" stroke-width="1.2"/>
+                      <text x="70" y="182" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#8b94a3">bit start</text>
+                      <text x="570" y="182" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#8b94a3">bit end</text>
+                      <text x="372" y="182" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#1f4e79">60%</text>
+                      <text x="482" y="182" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#1f4e79">82%</text>
+                    </svg>
+                    <figcaption>Bit-time timing concept: the transmitter samples before the gap and the receiver after it; the level change is injected inside the gap, so only the receiver reads a flipped bit.</figcaption>
+                  </figure>
+                  <ul class="tech-points">
+                    <li><strong>Why it matters:</strong> error confinement is a PHY-layer safety assumption. CIB shows it can be bypassed with sub-bit-time precision — strengthening the case for message-level authentication (SecOC) and physical-layer monitoring.</li>
+                  </ul>
+                </article>
+              </div>
+            </div></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- e-Corner project -->
+      <article class="entry reveal" id="res-ecorner" data-card data-domains="research ecu" data-skills="embedded eformula">
+        <div class="entry-head">
+          <div>
+            <div class="entry-kicker">
+              <span class="logo logo-polyu"><img src="assets/polyu.png" alt="The Hong Kong Polytechnic University" width="88" height="15"></span>
+              <span class="sep" aria-hidden="true"></span>
+              <span data-i18n="res2.org">B.S. Thesis Project · The Hong Kong Polytechnic University</span>
+            </div>
+            <h3 class="entry-role" data-i18n="res2.title">Physical Control System Design &amp; Implementation for an e-Corner Module</h3>
+          </div>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li data-i18n="res2.b1"><strong>Integrated corner module:</strong> Designed and implemented the physical control system for an e-Corner module that combines an in-wheel motor, e-steering and e-brake in a single wheel assembly.</li>
+            <li data-i18n="res2.b2"><strong>Scope:</strong> From the physical actuation model to the controller and subsystem integration.</li>
+          </ul>
+        </div>
+        <div class="entry-meta">
+          <div class="entry-tags" aria-label="Related skills">
+            <button type="button" class="mini-tag" data-skill-btn="embedded">Embedded ECU</button>
+            <button type="button" class="mini-tag" data-skill-btn="eformula">E-Formula EV</button>
+          </div>
+        </div>
+        <div class="dd">
+          <button type="button" class="dd-toggle" id="ddt-ecorner" data-dd-toggle aria-expanded="false" aria-controls="dd-ecorner">
+            <span class="dd-label">Deep dive · Technical breakdown</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="dd-panel" id="dd-ecorner" role="region" aria-labelledby="ddt-ecorner">
+            <div class="dd-clip"><div class="dd-body" lang="en">
+              <p class="dd-note ko-only">※ 기술 상세 본문은 영문으로 제공됩니다.</p>
+              <div class="tech-grid">
+                <article class="tech span">
+                  <div class="tech-kicker">B.S. Thesis Project · PolyU · Mechanical Engineering</div>
+                  <h4>e-Corner module — physical control system</h4>
+                  <p class="tech-intro">An integrated corner module moves the drivetrain, steering and braking functions into the wheel itself. The project covered the design and implementation of its physical control system.</p>
+                  <ol class="steps">
+                    <li><span class="n">1</span><span><b>Corner module</b> · in-wheel motor, e-steering and e-brake integrated in one assembly — actuation and control happen at the corner instead of through the vehicle chassis.</span></li>
+                    <li><span class="n">2</span><span><b>Control system</b> · design and implementation of the physical control layer: actuation model, sensor feedback and subsystem integration.</span></li>
+                    <li><span class="n">3</span><span><b>Link to today</b> · the same actuator–sensor–controller chain now sits behind ECU security testing — trust boundaries start where physical signals become digital commands.</span></li>
+                  </ol>
+                </article>
+              </div>
+            </div></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <div class="empty" id="emptyState">
+      <p data-i18n="empty.text">No entries match this filter combination.</p>
+      <button type="button" id="emptyClear" data-i18n="empty.clear">Clear filters</button>
+    </div>
+  </main>
+
+  <footer>
+    <span>© 2026 Jaewon Choi · Interactive CV</span>
+    <span data-i18n="footer.note">Static, dependency-free single page — print or save as PDF from the toolbar.</span>
+  </footer>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var docEl = document.documentElement;
+  var body = document.body;
+
+  /* ------------------------------------------------------------------
+     1 · Reveal on scroll
+     ------------------------------------------------------------------ */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* ------------------------------------------------------------------
+     2 · Scroll progress bar
+     ------------------------------------------------------------------ */
+  var progress = document.getElementById('progress');
+  var progTick = false;
+  function updateProgress() {
+    progTick = false;
+    var scrollable = docEl.scrollHeight - window.innerHeight;
+    var y = window.pageYOffset || docEl.scrollTop || 0;
+    var ratio = scrollable > 0 ? Math.min(1, Math.max(0, y / scrollable)) : 0;
+    if (progress) progress.style.width = (ratio * 100).toFixed(2) + '%';
+  }
+  window.addEventListener('scroll', function () {
+    if (!progTick) { progTick = true; window.requestAnimationFrame(updateProgress); }
+  }, { passive: true });
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  /* ------------------------------------------------------------------
+     3 · State & elements
+     ------------------------------------------------------------------ */
+  var LANG = 'en';
+  var state = { domain: 'all', skill: null };
+
+  var allEls = function (sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); };
+  var cards = allEls('[data-card]');
+  var sections = allEls('[data-section]');
+  var domainBtns = allEls('[data-domain]');
+  var skillBtns = allEls('[data-skill-btn]');
+  var ddToggles = allEls('[data-dd-toggle]');
+  var i18nEls = allEls('[data-i18n]');
+
+  var toolbar = document.getElementById('toolbar');
+  var filterBar = document.getElementById('filterBar');
+  var fbSummary = document.getElementById('fbSummary');
+  var fbCount = document.getElementById('fbCount');
+  var emptyState = document.getElementById('emptyState');
+  var expandBtn = document.getElementById('expandAll');
+  var langBtn = document.getElementById('langBtn');
+  var copyBtn = document.getElementById('copyBtn');
+  var printBtn = document.getElementById('printBtn');
+  var toastEl = document.getElementById('toast');
+  var lightbox = document.getElementById('lightbox');
+  var cover = document.getElementById('cover');
+  var lbClose = document.getElementById('lbClose');
+
+  var BASE_TITLE = document.title;
+
+  /* ------------------------------------------------------------------
+     4 · i18n — English is the source HTML, Korean lives here
+     ------------------------------------------------------------------ */
+  var KO_TEXT = {
+    'tb.all': '전체',
+    'tb.robotaxi': '로보택시 · 펜테스트',
+    'tb.ecu': 'ECU · 리버싱',
+    'tb.csms': 'CSMS · TARA',
+    'tb.research': '연구',
+    'tb.copy': '이메일 복사',
+    'tb.print': '인쇄 / PDF',
+    'tb.clear': '초기화 ✕',
+
+    'hero.kicker': '필드 포커스 · HYUNDAI × WAYMO 로보택시',
+    'hero.title': '양산형 자율주행 로보택시의 차량 사이버보안 검증',
+    'hero.caption': 'Hyundai × Waymo 로보택시 프로그램의 기반 차량인 현대 아이오닉 5와 6세대 Waymo 드라이버 렌더링.',
+
+    'sb.eyebrow': '커리큘럼 비테 · 2026',
+    'sb.title': '연구 엔지니어 · 차량 사이버보안 테스팅 & 침투 테스트',
+    'sb.org': '현대자동차',
+    'sb.org.sub': '남양연구소 · 로보택시 프로젝트 (Hyundai × Waymo)',
+    'sb.summary': '자율주행 로보택시 사이버보안 테스팅 키맨이자 ECU 침투 테스트 전문가입니다. <strong>UDS 0x29</strong>, <strong>SHE 키 주입</strong>, <strong>SFA</strong>, <strong>SecOC</strong>, IVN 퍼징, 하드웨어·펌웨어 리버싱, <strong>ISO/SAE 21434 CSMS/TARA</strong>를 아우릅니다.',
+    'sb.contact': '연락처',
+    'c.email1': '개인 이메일',
+    'c.email2': '보조 이메일',
+    'c.linkedin': '링크드인',
+    'c.location': '위치',
+    'c.exp': '경력 기간',
+    'v.location': '대한민국 성남 / 화성',
+    'v.exp': '2022.01 – 현재',
+    'sb.edu': '학력',
+    'edu1.field': '정보보호',
+    'edu1.note': '학위논문 — CAN PHY-Layer MitM 공격 (CIB)',
+    'edu1.pub': '관련 논문',
+    'edu1.pubtitle': '『샘플 포인트 격차를 활용한 CAN 통신 프로토콜 PHY-Layer MitM 공격 방법론』',
+    'edu1.venue': '석사 학위논문 · 연세대학교 · 2026.08 (지도교수: 조효진)',
+    'edu1.tags': 'CIB 기법 · 테스트베드 및 실차 검증',
+    'edu2.field': '기계공학',
+    'edu2.pub': '관련 프로젝트',
+    'edu2.pubtitle': 'e-코너 모듈 물리 제어시스템 설계 및 구현',
+    'edu2.venue': '학사 졸업논문 프로젝트 · 홍콩이공대 (PolyU)',
+    'edu2.tags': '인휠 모터 · e-스티어링 · e-브레이크 통합 코너 모듈',
+    'sb.certs': '자격증',
+    'cert.cissp': 'ISC2 · 시험 합격 · Associate · 2027.03 정식 취득 예정',
+    'cert.cisa': 'ISACA · 시험 합격 · 2027.03 정식 취득 예정',
+    'cert.kisa': '한국인터넷진흥원(KISA) · 정보보안기사',
+    'cert.istqb': 'ISTQB · Certified Tester Automotive Software Tester',
+    'sb.skills': '핵심 기술',
+    'sk.g1': '테스팅 & 공격',
+    'sk.g2': '표준 & 거버넌스',
+    'sk.g3': '도메인',
+    'sk.hint': '스킬 태그를 클릭하면 관련 경력만 아래에 필터링됩니다.',
+
+    'main.exp': '경력',
+    'main.research': '연구 & 프로젝트',
+
+    'exp1.org': '남양연구소 · 로보택시 프로젝트 (Hyundai × Waymo)',
+    'exp1.role': '연구 엔지니어 — 사이버보안 테스팅 키맨',
+    'exp1.period': '2025.12 – 현재',
+    'exp1.b1': '<strong>자율주행 로보택시 보안 테스팅 키맨:</strong> Hyundai × Waymo(Google) 로보택시 양산 차량의 사이버보안 통제 항목 검증을 주도합니다.',
+    'exp1.b2': '<strong>UDS Service 0x29 — 양방향 인증:</strong> ISO 14229-1 APCE/ACR 상호 PKI 인증, X.509 인증서 체인, CRL 폐기 확인, Role/Whitelist OID 강제를 검증합니다.',
+    'exp1.b3': '<strong>SHE 키 주입:</strong> AUTOSAR SHE의 M1–M5 메모리 업데이트 프로토콜을 통한 키 주입, 단조 카운터 재전송 방어, Lock-bit 강제를 검증합니다.',
+    'exp1.b4': '<strong>보안 펌웨어 증명(SFA):</strong> 부트로더·애플리케이션·플래시 섹터 전 영역의 펌웨어 무결성 증명을 평가하고, 변조 탐지와 안전한 저하 상태 처리를 검증합니다.',
+    'exp1.b5': '<strong>SecOC 검증:</strong> 자율주행 버스 부하·지연 제약에서 AUTOSAR SecOC MAC 생성/절단과 Freshness Value 동기화를 평가합니다.',
+
+    'exp2.org': '이타스코리아 · 정규직 (인턴 2023.06 – 2023.12)',
+    'exp2.role': '차량 사이버보안 테스터',
+    'exp2.period': '2024.07 – 2025.12',
+    'exp2.b1': '<strong>ECU 보안 검증:</strong> SecOC, Secure Boot, Secure Flash/Update, UDS Security Access(0x27), UDS 인증(0x29)의 기능 및 공격 관점 테스트를 수행했습니다.',
+    'exp2.b2': '<strong>IVN 퍼징 & TARA 기반 모의해킹:</strong> 차량 내부 네트워크(CAN / CAN-FD / Ethernet) 프로토콜을 퍼징하고 TARA 기반 침투 테스트로 비인가 진단 서비스 실행과 고위험 공격 경로를 발굴했습니다.',
+    'exp2.b3': '<strong>하드웨어·펌웨어 리버싱:</strong> 칩셋 레벨 하드웨어 백도어를 분석하고, 플래시 메모리를 덤프하며, 바이너리를 리버싱해 하드코딩된 자격증명을 점검했습니다.',
+
+    'exp3.org': '이타스코리아 · 계약직',
+    'exp3.role': '차량 사이버보안 컨설턴트',
+    'exp3.period': '2022.01 – 2022.08',
+    'exp3.b1': '<strong>ISO/SAE 21434 CSMS 거버넌스:</strong> 완성차 OEM과 Tier-1 배터리 제조사를 대상으로 CSMS 구축(프로세스, 엔지니어링 워크플로, 조직 모델)을 컨설팅했습니다.',
+    'exp3.b2': '<strong>TARA & V-모델 산출물:</strong> TARA 절차, V-모델 단계별 보안 산출물, 필요 보안 기술, 조직·인력 모델을 수립했습니다.',
+
+    'exp4.org': 'PolyU E-Formula 레이싱팀 · 홍콩',
+    'exp4.role': '임베디드 시스템 엔지니어',
+    'exp4.period': '2021.08 – 2023.05',
+    'exp4.b1': '<strong>임베디드 차량 제어:</strong> 전기 포뮬러 레이싱카의 임베디드 차량 제어 시스템을 설계하고 통합했습니다.',
+
+    'res1.org': '석사 학위논문 · 연세대학교 · 2026.08',
+    'res1.title': '『샘플 포인트 격차를 활용한 CAN 통신 프로토콜 PHY-Layer MitM 공격 방법론』',
+    'res1.period': '2024.09 – 2026.08',
+    'res1.b1': '<strong>CIB(CAN flip In the Blink):</strong> 송신 ECU와 수신 ECU의 샘플 포인트 격차를 이용하는 실시간 PHY-Layer 중간자(MitM) 공격 방법론입니다.',
+    'res1.b2': '<strong>비트 타임 이내 신호 주입:</strong> FPGA와 고속 스위칭 BJT 단으로 격차 구간에만 버스 레벨을 바꿔, 송신 ECU는 이미 원래 비트를 샘플링했기 때문에 Tx 에러·CRC/ACK 에러·Bus-off 없이 특정 수신 ECU만 변조된 비트를 읽게 합니다.',
+    'res1.b3': '<strong>검증:</strong> 테스트베드와 실차에서 공격을 검증했습니다.',
+    'res1.reflabel': '관련 논문',
+    'res1.pubtitle': 'You CAN Flip In the Blink of an EYE: Sample-Point-Gap-Based PHY-Layer MitM Attack Methodology on CAN (『샘플 포인트 격차를 활용한 CAN 통신 프로토콜 PHY-Layer MitM 공격 방법론』)',
+    'res1.meta': '석사 학위논문 · 연세대학교 정보대학원 정보보호 · 2026.08',
+    'res1.link': '논문 원문 보기 ↗',
+
+    'res2.org': '학사 졸업논문 프로젝트 · 홍콩이공대 (PolyU)',
+    'res2.title': 'e-코너 모듈 물리 제어시스템 설계 및 구현',
+    'res2.b1': '<strong>통합 코너 모듈:</strong> 인휠 모터·e-스티어링·e-브레이크를 하나의 휠 어셈블리에 통합한 e-코너 모듈의 물리 제어시스템을 설계하고 구현했습니다.',
+    'res2.b2': '<strong>범위:</strong> 물리 구동 모델부터 컨트롤러, 서브시스템 통합까지.',
+
+    'empty.text': '이 필터 조합에 맞는 항목이 없습니다.',
+    'empty.clear': '필터 초기화',
+    'footer.note': '외부 의존성 없는 단일 정적 페이지 — 상단 툴바에서 인쇄하거나 PDF로 저장할 수 있습니다.'
+  };
+
+  var EN_CACHE = new Map();
+  i18nEls.forEach(function (el) { EN_CACHE.set(el, el.innerHTML); });
+
+  /* ------------------------------------------------------------------
+     5 · Helpers
+     ------------------------------------------------------------------ */
+  function tokens(el, attr) {
+    return (el.getAttribute(attr) || '').split(/\s+/).filter(Boolean);
+  }
+  function esc(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function chipFor(domain) {
+    for (var i = 0; i < domainBtns.length; i++) {
+      if (domainBtns[i].getAttribute('data-domain') === domain) return domainBtns[i];
+    }
+    return null;
+  }
+  function skillLabel(key) {
+    for (var i = 0; i < skillBtns.length; i++) {
+      if (skillBtns[i].getAttribute('data-skill-btn') === key) return skillBtns[i].textContent.trim();
+    }
+    return key;
+  }
+
+  /* ------------------------------------------------------------------
+     6 · Domain + skill filtering
+     ------------------------------------------------------------------ */
+  function cardMatches(card) {
+    if (state.domain !== 'all') {
+      var chip = chipFor(state.domain);
+      var want = chip ? tokens(chip, 'data-match') : [];
+      var have = tokens(card, 'data-domains');
+      var okDomain = want.some(function (w) { return have.indexOf(w) !== -1; });
+      if (!okDomain) return false;
+    }
+    if (state.skill) {
+      return tokens(card, 'data-skills').indexOf(state.skill) !== -1;
+    }
+    return true;
+  }
+
+  function renderFilterBar(visible) {
+    var parts = [];
+    if (state.domain !== 'all') {
+      var chip = chipFor(state.domain);
+      parts.push('<span class="fb-k">' + (LANG === 'ko' ? '분야' : 'Domain') + '</span> <span class="fb-chip">' + esc(chip ? chip.textContent : state.domain) + '</span>');
+    }
+    if (state.skill) {
+      parts.push('<span class="fb-k">' + (LANG === 'ko' ? '스킬' : 'Skill') + '</span> <span class="fb-chip">' + esc(skillLabel(state.skill)) + '</span>');
+    }
+    fbSummary.innerHTML = parts.join('<span class="fb-amp">AND</span>');
+    if (LANG === 'ko') fbCount.textContent = '· 결과 ' + visible + '개';
+    else fbCount.textContent = '· ' + visible + (visible === 1 ? ' match' : ' matches');
+  }
+
+  function applyFilter(animate) {
+    var visible = 0;
+    cards.forEach(function (card) {
+      var ok = cardMatches(card);
+      var wasHidden = card.classList.contains('is-hidden');
+      card.classList.toggle('is-hidden', !ok);
+      if (ok) {
+        visible += 1;
+        if (animate && wasHidden) {
+          card.classList.remove('in');
+          void card.offsetWidth;
+          card.classList.add('in');
+        }
+      }
+    });
+    sections.forEach(function (sec) {
+      var any = Array.prototype.slice.call(sec.querySelectorAll('[data-card]')).some(function (c) {
+        return !c.classList.contains('is-hidden');
+      });
+      sec.classList.toggle('is-hidden', !any);
+    });
+    if (emptyState) emptyState.classList.toggle('is-show', visible === 0);
+
+    domainBtns.forEach(function (b) {
+      var on = b.getAttribute('data-domain') === state.domain;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    skillBtns.forEach(function (b) {
+      var on = b.getAttribute('data-skill-btn') === state.skill;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+
+    var active = state.domain !== 'all' || !!state.skill;
+    if (filterBar) filterBar.hidden = !active;
+    if (toolbar) toolbar.classList.toggle('has-filter', active);
+    if (active) renderFilterBar(visible);
+  }
+
+  function refreshSkillTitles() {
+    skillBtns.forEach(function (b) {
+      var key = b.getAttribute('data-skill-btn');
+      var n = cards.filter(function (c) { return tokens(c, 'data-skills').indexOf(key) !== -1; }).length;
+      b.title = LANG === 'ko' ? ('관련 항목 ' + n + '개') : ('Related entries: ' + n);
+    });
+  }
+
+  /* ------------------------------------------------------------------
+     7 · Deep dive accordions
+     ------------------------------------------------------------------ */
+  function ddLabel(open) {
+    if (LANG === 'ko') return open ? '기술 상세 접기' : '기술 상세 보기 (영문)';
+    return open ? 'Hide technical detail' : 'Deep dive · Technical breakdown';
+  }
+  function setDD(toggle, open) {
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    var panel = document.getElementById(toggle.getAttribute('aria-controls'));
+    if (panel) panel.classList.toggle('is-open', open);
+    var label = toggle.querySelector('.dd-label');
+    if (label) label.textContent = ddLabel(open);
+  }
+  function anyDdClosed() {
+    return ddToggles.some(function (t) { return t.getAttribute('aria-expanded') !== 'true'; });
+  }
+  function refreshExpandLabel() {
+    if (!expandBtn) return;
+    var closed = anyDdClosed();
+    if (LANG === 'ko') expandBtn.textContent = closed ? '상세 모두 펼치기' : '상세 모두 접기';
+    else expandBtn.textContent = closed ? 'Expand all details' : 'Collapse all details';
+  }
+
+  /* ------------------------------------------------------------------
+     8 · Language toggle
+     ------------------------------------------------------------------ */
+  function setLang(next) {
+    LANG = next;
+    docEl.lang = next === 'ko' ? 'ko' : 'en';
+    body.classList.toggle('lang-ko', next === 'ko');
+
+    i18nEls.forEach(function (el) {
+      var key = el.getAttribute('data-i18n');
+      if (next === 'ko' && Object.prototype.hasOwnProperty.call(KO_TEXT, key)) el.innerHTML = KO_TEXT[key];
+      else el.innerHTML = EN_CACHE.get(el);
+    });
+
+    if (langBtn) {
+      langBtn.textContent = next === 'ko' ? 'EN' : 'KO';
+      langBtn.setAttribute('aria-label', next === 'ko' ? 'Switch to English' : '한국어로 보기');
+    }
+    document.title = next === 'ko' ? '최재원 · Jaewon Choi — 차량 사이버보안 웹 CV' : BASE_TITLE;
+
+    ddToggles.forEach(function (t) { setDD(t, t.getAttribute('aria-expanded') === 'true'); });
+    refreshExpandLabel();
+    refreshSkillTitles();
+    applyFilter(false);
+  }
+
+  /* ------------------------------------------------------------------
+     9 · Toast & copy email
+     ------------------------------------------------------------------ */
+  var toastTimer = null;
+  function toast(msg) {
+    if (!toastEl) return;
+    toastEl.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>' + esc(msg) + '</span>';
+    toastEl.classList.add('is-show');
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function () { toastEl.classList.remove('is-show'); }, 2400);
+  }
+
+  function legacyCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.left = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function copyEmail(email) {
+    var done = function () { toast((LANG === 'ko' ? '복사됨 · ' : 'Copied · ') + email); };
+    var fail = function () { toast((LANG === 'ko' ? '복사 실패 — 직접 선택해 주세요: ' : 'Copy failed — please select: ') + email); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email).then(done, function () { if (legacyCopy(email)) done(); else fail(); });
+    } else if (legacyCopy(email)) {
+      done();
+    } else {
+      fail();
+    }
+  }
+
+  /* ------------------------------------------------------------------
+     10 · Lightbox
+     ------------------------------------------------------------------ */
+  function openLightbox() {
+    if (!lightbox) return;
+    lightbox.classList.add('is-open');
+    lightbox.setAttribute('aria-hidden', 'false');
+    body.style.overflow = 'hidden';
+    if (lbClose) lbClose.focus();
+  }
+  function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.classList.remove('is-open');
+    lightbox.setAttribute('aria-hidden', 'true');
+    body.style.overflow = '';
+  }
+
+  /* ------------------------------------------------------------------
+     11 · Events
+     ------------------------------------------------------------------ */
+  domainBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      state.domain = btn.getAttribute('data-domain');
+      applyFilter(true);
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    var target = e.target;
+    if (!target || !target.closest) return;
+
+    var skillBtn = target.closest('[data-skill-btn]');
+    if (skillBtn) {
+      var key = skillBtn.getAttribute('data-skill-btn');
+      state.skill = state.skill === key ? null : key;
+      applyFilter(true);
+      return;
+    }
+
+    var ddBtn = target.closest('[data-dd-toggle]');
+    if (ddBtn) {
+      setDD(ddBtn, ddBtn.getAttribute('aria-expanded') !== 'true');
+      refreshExpandLabel();
+      return;
+    }
+
+    var copyTarget = target.closest('[data-copy]');
+    if (copyTarget) {
+      copyEmail(copyTarget.getAttribute('data-copy'));
+      return;
+    }
+
+    if (target.closest('#fbClear') || target.closest('#emptyClear')) {
+      state.domain = 'all';
+      state.skill = null;
+      applyFilter(true);
+    }
+  });
+
+  if (expandBtn) {
+    expandBtn.addEventListener('click', function () {
+      var expand = anyDdClosed();
+      ddToggles.forEach(function (t) { setDD(t, expand); });
+      refreshExpandLabel();
+    });
+  }
+
+  if (langBtn) {
+    langBtn.addEventListener('click', function () {
+      setLang(LANG === 'ko' ? 'en' : 'ko');
+    });
+  }
+
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      var first = document.querySelector('[data-copy]');
+      copyEmail(first ? first.getAttribute('data-copy') : 'ca542023@gmail.com');
+    });
+  }
+
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
+  if (cover) {
+    cover.addEventListener('click', openLightbox);
+    cover.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLightbox(); }
+    });
+  }
+  if (lightbox) {
+    lightbox.addEventListener('click', function (e) {
+      if (e.target === lightbox || (e.target.closest && e.target.closest('#lbClose'))) closeLightbox();
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && lightbox && lightbox.classList.contains('is-open')) closeLightbox();
+  });
+
+  /* ------------------------------------------------------------------
+     12 · Init
+     ------------------------------------------------------------------ */
+  setLang('en');
+
+})();
+</script>
+</body>
+</html>
