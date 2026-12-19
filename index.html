@@ -104,17 +104,7 @@
   }
   .tb-brand-txt b { display: block; color: var(--ink); font-weight: 700; font-size: 9.5px; }
 
-  .domains { display: flex; align-items: center; gap: 4px; flex: 1; min-width: 0; overflow-x: auto; padding: 2px; scrollbar-width: none; }
-  .domains::-webkit-scrollbar { display: none; }
-  .domain {
-    flex-shrink: 0; font-family: var(--font-mono); font-size: 10px; letter-spacing: .04em;
-    text-transform: uppercase; padding: 6px 10px; border-radius: 8px; border: 1px solid transparent;
-    color: var(--sub); white-space: nowrap; transition: all .2s var(--ease);
-  }
-  .domain:hover { background: var(--box); color: var(--ink); }
-  .domain.is-active { background: var(--ink); color: #fff; border-color: var(--ink); box-shadow: 0 2px 8px rgba(11, 18, 32, .18); }
-
-  .tb-actions { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+  .tb-actions { display: flex; align-items: center; gap: 4px; flex-shrink: 0; margin-left: auto; }
   .tb-btn {
     display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 600;
     padding: 6px 9px; border-radius: 8px; border: 1px solid var(--line); background: #fff;
@@ -430,6 +420,76 @@
   .lab-txt span { display: block; font-size: 10px; color: var(--sub); line-height: 1.45; margin-top: 1px; }
   .lab-go { font-family: var(--font-mono); font-size: 14px; color: var(--accent); flex-shrink: 0; }
 
+  /* ============================================================
+     Competitions & CTFs
+     ============================================================ */
+  .comp-list { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 12px; }
+  @container main (min-width: 540px) {
+    .comp-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @supports not (container-type: inline-size) {
+    @media (min-width: 1080px) {
+      .comp-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  }
+  .comp {
+    position: relative; min-width: 0; background: #fbfcfd; border: 1px solid var(--line);
+    border-radius: 10px; padding: 14px 14px 13px;
+    transition: border-color .2s var(--ease), box-shadow .2s var(--ease);
+  }
+  .comp::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px; border-radius: 10px 10px 0 0; background: linear-gradient(90deg, var(--accent), var(--steel)); }
+  .comp:hover { border-color: var(--steel); box-shadow: 0 6px 18px rgba(15, 23, 42, .07); }
+  .comp-top { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 7px; }
+  .comp-badge {
+    font-family: var(--font-mono); font-size: 8px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+    padding: 3px 6px; border-radius: 5px; background: var(--ink); color: #fff; white-space: nowrap;
+  }
+  .comp-badge.is-award { background: var(--accent); }
+  .comp-role { font-family: var(--font-mono); font-size: 8px; letter-spacing: .08em; text-transform: uppercase; color: var(--sub); }
+  .comp-date { margin-left: auto; font-family: var(--font-mono); font-size: 9px; color: var(--sub); white-space: nowrap; }
+  .comp h3 { margin: 0 0 3px; font-size: 13px; font-weight: 700; letter-spacing: -.1px; line-height: 1.38; color: var(--ink); }
+  .comp-org { font-size: 10px; color: var(--sub); line-height: 1.5; margin-bottom: 8px; }
+  .comp-org strong { color: var(--ink); font-weight: 600; }
+  .comp p { margin: 0; font-size: 10.5px; line-height: 1.62; color: var(--ink2); }
+  .comp p strong { font-weight: 600; color: var(--ink); }
+  .comp .ref-links { margin-top: 9px; padding-top: 7px; border-top: 1px dashed var(--line); }
+
+  /* ============================================================
+     Selected press & articles
+     ============================================================ */
+  .press-group { margin-top: 14px; }
+  .press-group.is-first { margin-top: 12px; }
+  .press-group-head {
+    display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap;
+    font-family: var(--font-mono); font-size: 8.5px; font-weight: 700; letter-spacing: .11em;
+    text-transform: uppercase; color: var(--accent); margin-bottom: 7px;
+  }
+  .press-group-head span { color: var(--muted); font-weight: 400; letter-spacing: .04em; text-transform: none; }
+  .press-list { display: grid; grid-template-columns: 1fr; gap: 7px; }
+  @container main (min-width: 540px) {
+    .press-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @supports not (container-type: inline-size) {
+    @media (min-width: 1080px) {
+      .press-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  }
+  .press {
+    display: flex; align-items: flex-start; gap: 9px; min-width: 0; padding: 10px 12px;
+    border: 1px solid var(--line); border-radius: 10px; background: #fbfcfd;
+    text-decoration: none; transition: all .2s var(--ease);
+  }
+  .press:hover { border-color: var(--steel); background: #fff; box-shadow: 0 6px 18px rgba(15, 23, 42, .06); transform: translateY(-1px); }
+  .press-k {
+    flex-shrink: 0; font-family: var(--font-mono); font-size: 8px; font-weight: 700; letter-spacing: .06em;
+    text-transform: uppercase; color: var(--accent-ink); background: var(--wash); border: 1px solid #d6e2ee;
+    border-radius: 5px; padding: 2px 5px; margin-top: 1px; white-space: nowrap;
+  }
+  .press-txt { min-width: 0; flex: 1; }
+  .press-txt b { display: block; font-size: 11px; font-weight: 700; line-height: 1.42; letter-spacing: -.05px; color: var(--ink); }
+  .press-txt span { display: block; font-size: 9px; color: var(--sub); line-height: 1.45; margin-top: 2px; }
+  .press-go { flex-shrink: 0; font-family: var(--font-mono); font-size: 11px; color: var(--accent); margin-top: 1px; }
+
   /* ---------- empty state ---------- */
   .empty { display: none; text-align: center; padding: 30px 16px; border: 1px dashed var(--line); border-radius: 12px; margin-top: 22px; }
   .empty.is-show { display: block; }
@@ -466,8 +526,6 @@
   @media (max-width: 760px) {
     .tb-main { flex-wrap: wrap; row-gap: 6px; }
     .tb-brand-txt { display: none; }
-    .domains { order: 3; flex: 1 0 100%; padding: 5px 0 0; border-top: 1px dashed var(--line); margin-top: 1px; }
-    .tb-actions { margin-left: auto; }
     .cover img { aspect-ratio: 16 / 9; }
     .cover-title { font-size: 13px; }
     .cover-text { left: 14px; right: 14px; bottom: 12px; }
@@ -509,7 +567,7 @@
     .entry::before { display: none; }
     .cover { break-inside: avoid; border: 1px solid var(--line); }
     .cover img { aspect-ratio: 16 / 6; max-height: 210px; object-fit: cover; }
-    .tech, .diagram, .matrix, .ref-card, .edu-pub, .interest, .lab-link { break-inside: avoid; }
+    .tech, .diagram, .matrix, .ref-card, .edu-pub, .interest, .lab-link, .comp, .press { break-inside: avoid; }
     .entry-head { break-after: avoid; }
     .entry-body a[href^="http"]::after, .ref-card a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 7.5px; color: #777; word-break: break-all; }
     a { text-decoration: none; }
@@ -525,13 +583,6 @@
       <span class="tb-mark" aria-hidden="true">JC</span>
       <span class="tb-brand-txt"><b>Jaewon Choi</b>CV · 2026</span>
     </a>
-    <nav class="domains" aria-label="Filter by domain">
-      <button type="button" class="domain is-active" data-domain="all" data-match="robotaxi pentest ecu csms research" aria-pressed="true">All</button>
-      <button type="button" class="domain" data-domain="robotaxi" data-match="robotaxi pentest" aria-pressed="false">Robotaxi &amp; Pentest</button>
-      <button type="button" class="domain" data-domain="ecu" data-match="ecu" aria-pressed="false">ECU &amp; Reversing</button>
-      <button type="button" class="domain" data-domain="csms" data-match="csms" aria-pressed="false">CSMS &amp; TARA</button>
-      <button type="button" class="domain" data-domain="research" data-match="research" aria-pressed="false">Research</button>
-    </nav>
     <div class="tb-actions">
       <button type="button" class="tb-btn" id="copyBtn" aria-label="Copy primary email">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>
@@ -585,11 +636,11 @@
 
     <div class="sb-block reveal">
       <h2 class="sb-heading">Contact</h2>
-      <button type="button" class="contact-item" data-copy="ca542023@gmail.com" aria-label="Copy ca542023@gmail.com">
-        <span class="lbl">Personal Email</span>ca542023@gmail.com<span class="copy-ico" aria-hidden="true">copy</span>
-      </button>
       <button type="button" class="contact-item" data-copy="ca542023@outlook.com" aria-label="Copy ca542023@outlook.com">
-        <span class="lbl">Secondary Email</span>ca542023@outlook.com<span class="copy-ico" aria-hidden="true">copy</span>
+        <span class="lbl">Primary · Personal Email</span>ca542023@outlook.com<span class="copy-ico" aria-hidden="true">copy</span>
+      </button>
+      <button type="button" class="contact-item" data-copy="J1c@hyundai.com" aria-label="Copy J1c@hyundai.com">
+        <span class="lbl">Work Email</span>J1c@hyundai.com<span class="copy-ico" aria-hidden="true">copy</span>
       </button>
       <div class="contact-item">
         <span class="lbl">LinkedIn</span>
@@ -737,7 +788,7 @@
       </div>
 
       <!-- 01 · Hyundai Motor Company -->
-      <article class="entry reveal" id="exp-hyundai" data-card data-domains="robotaxi ecu" data-skills="uds29 she sfa secoc robotaxi embedded">
+      <article class="entry reveal" id="exp-hyundai" data-card data-skills="uds29 she sfa secoc robotaxi embedded">
         <div class="entry-head">
           <div>
             <div class="entry-kicker">
@@ -850,7 +901,7 @@
       </article>
 
       <!-- 02 · ETAS Korea — Tester -->
-      <article class="entry reveal" id="exp-etas-tester" data-card data-domains="pentest ecu" data-skills="secoc uds29 fuzz reversing embedded">
+      <article class="entry reveal" id="exp-etas-tester" data-card data-skills="secoc uds29 fuzz reversing embedded">
         <div class="entry-head">
           <div>
             <div class="entry-kicker">
@@ -956,7 +1007,7 @@
       </article>
 
       <!-- 03 · ETAS Korea — Consultant -->
-      <article class="entry reveal" id="exp-etas-consultant" data-card data-domains="csms" data-skills="iso21434 csms tara r155 vmodel">
+      <article class="entry reveal" id="exp-etas-consultant" data-card data-skills="iso21434 csms tara r155 vmodel">
         <div class="entry-head">
           <div>
             <div class="entry-kicker">
@@ -1038,7 +1089,7 @@
       </article>
 
       <!-- 04 · PolyU E-Formula Racing Team -->
-      <article class="entry reveal" id="exp-polyu" data-card data-domains="ecu" data-skills="embedded eformula">
+      <article class="entry reveal" id="exp-polyu" data-card data-skills="embedded eformula">
         <div class="entry-head">
           <div>
             <div class="entry-kicker">
@@ -1089,7 +1140,7 @@
       </article>
 
       <!-- 05 · Republic of Korea Army — Military Service -->
-      <article class="entry reveal" id="exp-military" data-card data-domains="ecu" data-skills="embedded">
+      <article class="entry reveal" id="exp-military" data-card data-skills="embedded">
         <div class="entry-head">
           <div>
             <div class="entry-kicker">
@@ -1112,6 +1163,56 @@
       </article>
     </section>
 
+    <!-- ===================== COMPETITIONS & CTFS ===================== -->
+    <section class="section" id="competitions">
+      <div class="sec-head">
+        <h2 class="main-heading">Competitions &amp; CTFs</h2>
+      </div>
+      <p class="interest-lead reveal">Automotive hacking competitions — organizing challenges and CTF infrastructure, and competing at DEF CON.</p>
+
+      <div class="comp-list">
+        <article class="comp reveal" id="comp-autohack">
+          <div class="comp-top">
+            <span class="comp-badge">Organization</span>
+            <span class="comp-role">Challenge Authoring &amp; Infra</span>
+            <span class="comp-date">Nov 2025</span>
+          </div>
+          <h3>CO-SHOW AutoHack 2025</h3>
+          <div class="comp-org">ETAS Korea × Kookmin University (MoSE Lab) · BEXCO, Busan · Korea's national automotive hacking &amp; defense competition</div>
+          <p><strong>Preliminary CTF challenge author</strong> (Automotive / Reversing / Pwnable) and <strong>CTF platform engineer</strong> — built and operated the containerized, Kubernetes-orchestrated CTF environment (CTFd, per-challenge isolation, automated scaling and deployment) for 111 preliminary participants from 27 universities.</p>
+          <div class="ref-links">
+            <a href="https://english.kookmin.ac.kr/kookmin/newsplus/616" target="_blank" rel="noopener">Kookmin Univ. News ↗</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://mose.kookmin.ac.kr/mose/AutoHack2025.do" target="_blank" rel="noopener">MoSE Lab ↗</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://www.linkedin.com/posts/etas_automotivecybersecurity-autohack2025-coshow-activity-7403978564854951936-7kfM" target="_blank" rel="noopener">ETAS ↗</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://github.com/ca542023/automotive-security-lab/tree/main/projects/autohack-2025" target="_blank" rel="noopener">GitHub showcase ↗</a>
+          </div>
+        </article>
+
+        <article class="comp reveal" id="comp-defcon32">
+          <div class="comp-top">
+            <span class="comp-badge is-award">Participation · 5th Place</span>
+            <span class="comp-role">CTF Competition</span>
+            <span class="comp-date">Aug 2024</span>
+          </div>
+          <h3>DEF CON 32 — Car Hacking Village CTF</h3>
+          <div class="comp-org">Las Vegas, NV · Competed as Team <strong>CANopeners</strong> (ETAS × Bosch joint team)</div>
+          <p><strong>5th place</strong> in the Car Hacking Village CTF — a DEF CON Black Badge contest covering automotive ECU / CAN hacking and hardware &amp; firmware challenges.</p>
+          <div class="ref-links">
+            <a href="https://www.linkedin.com/feed/update/urn:li:activity:7229169915432243202" target="_blank" rel="noopener">ETAS announcement ↗</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://www.carhackingvillage.com/" target="_blank" rel="noopener">Car Hacking Village ↗</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://defcon.org/html/defcon-32/dc-32-contests.html" target="_blank" rel="noopener">DEF CON 32 contests ↗</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://github.com/car-hacking-village/DC32_CTF_CHALLENGES" target="_blank" rel="noopener">DC32 challenges ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <!-- ===================== RESEARCH & PROJECTS ===================== -->
     <section class="section" id="research" data-section>
       <div class="sec-head">
@@ -1119,7 +1220,7 @@
       </div>
 
       <!-- Thesis -->
-      <article class="entry reveal" id="res-thesis" data-card data-domains="research pentest" data-skills="canphy">
+      <article class="entry reveal" id="res-thesis" data-card data-skills="canphy">
         <div class="entry-head">
           <div>
             <div class="entry-kicker">
@@ -1213,7 +1314,7 @@
       </article>
 
       <!-- e-Corner project -->
-      <article class="entry reveal" id="res-ecorner" data-card data-domains="research ecu" data-skills="embedded eformula">
+      <article class="entry reveal" id="res-ecorner" data-card data-skills="embedded eformula">
         <div class="entry-head">
           <div>
             <div class="entry-kicker">
@@ -1301,6 +1402,102 @@
       </a>
     </section>
 
+    <!-- ===================== SELECTED PRESS & ARTICLES ===================== -->
+    <section class="section" id="press">
+      <div class="sec-head">
+        <h2 class="main-heading">Selected Press &amp; Articles</h2>
+      </div>
+      <p class="interest-lead reveal">Official announcements, press coverage, and public records for the programs and competitions above.</p>
+
+      <div class="press-group is-first reveal">
+        <div class="press-group-head">Hyundai × Waymo Robotaxi Partnership <span>· Oct 2024</span></div>
+        <div class="press-list">
+          <a class="press" href="https://www.hyundai.com/worldwide/en/newsroom/detail/0000000841" target="_blank" rel="noopener">
+            <span class="press-k">Hyundai</span>
+            <span class="press-txt"><b>Hyundai and Waymo Enter Multi-Year, Strategic Partnership</b><span>Hyundai Motor Newsroom · Oct 4, 2024</span></span>
+            <span class="press-go" aria-hidden="true">↗</span>
+          </a>
+          <a class="press" href="https://waymo.com/blog/2024/10/waymo-and-hyundai-enter-partnership/" target="_blank" rel="noopener">
+            <span class="press-k">Waymo</span>
+            <span class="press-txt"><b>Waymo and Hyundai enter multi-year, strategic partnership</b><span>Waymo Blog · Oct 4, 2024</span></span>
+            <span class="press-go" aria-hidden="true">↗</span>
+          </a>
+          <a class="press" href="https://en.yna.co.kr/view/AEN20241004005400320" target="_blank" rel="noopener">
+            <span class="press-k">Yonhap</span>
+            <span class="press-txt"><b>Hyundai Motor partners with Google affiliate Waymo for self-driving technology</b><span>Yonhap News Agency · Oct 4, 2024</span></span>
+            <span class="press-go" aria-hidden="true">↗</span>
+          </a>
+          <a class="press" href="https://www.hyundaimotorgroup.com/en/news/hyundai-and-waymo-enter-multi-year-strategic-partnership" target="_blank" rel="noopener">
+            <span class="press-k">HMG</span>
+            <span class="press-txt"><b>Hyundai and Waymo Enter Multi-Year, Strategic Partnership</b><span>Hyundai Motor Group Newsroom · Oct 4, 2024</span></span>
+            <span class="press-go" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="press-group reveal">
+        <div class="press-group-head">CO-SHOW AutoHack 2025 <span>· Nov – Dec 2025</span></div>
+        <div class="press-list">
+          <a class="press" href="https://english.kookmin.ac.kr/kookmin/newsplus/616" target="_blank" rel="noopener">
+            <span class="press-k">Kookmin</span>
+            <span class="press-txt"><b>Kookmin University Successfully Hosts 'CO-SHOW AutoHack 2025'</b><span>Kookmin University News Plus (EN) · Dec 16, 2025</span></span>
+            <span class="press-go" aria-hidden="true">↗</span>
+          </a>
+          <a class="press" href="https://www.kookmin.ac.kr/comm/board/user/505778f2d4a04163de6ee5fee35d9bb9/view.do?dataSeq=1076554" target="_blank" rel="noopener">
+            <span class="press-k">Kookmin</span>
+            <span class="press-txt"><b>Kookmin University successfully hosts 'CO-SHOW AutoHack 2025' (KR)</b><span>Kookmin University News Plus · Dec 15, 2025</span></span>
+            <span class="press-go" aria-hidden="true">↗</span>
+          </a>
+          <a class="press" href="https://www.newstnt.com/news/articleView.html?idxno=565970" target="_blank" rel="noopener">
+            <span class="press-k">NewsTNT</span>
+            <span class="press-txt"><b>Kookmin-hosted 'CO-SHOW AutoHack 2025' wraps up — real-vehicle automotive hacking &amp; defense competition</b><span>NewsTNT · Dec 12, 2025</span></span>
+            <span class="press-go" aria-hidden="true">↗</span>
+          </a>
+          <a class="press" href="https://www.linkedin.com/posts/etas_automotivecybersecurity-autohack2025-coshow-activity-7403978564854951936-7kfM" target="_blank" rel="noopener">
+            <span class="press-k">ETAS</span>
+            <span class="press-txt"><b>Supporting the next generation of automotive cybersecurity experts — CO-SHOW AutoHack 2025</b><span>ETAS (LinkedIn) · Dec 2025</span></span>
+            <span class="press-go" aria-hidden="true">↗</span>
+          </a>
+          <a class="press" href="https://mose.kookmin.ac.kr/mose/AutoHack2025.do" target="_blank" rel="noopener">
+            <span class="press-k">MoSE</span>
+            <span class="press-txt"><b>AutoHack 2025 — official competition page</b><span>Mobility Cybersecurity Lab, Kookmin University</span></span>
+            <span class="press-go" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="press-group reveal">
+        <div class="press-group-head">DEF CON 32 — Car Hacking Village CTF <span>· Aug 2024</span></div>
+        <div class="press-list">
+          <a class="press" href="https://www.linkedin.com/feed/update/urn:li:activity:7229169915432243202" target="_blank" rel="noopener">
+            <span class="press-k">ETAS</span>
+            <span class="press-txt"><b>CANopeners at DEF CON 32 — 5th place in the Car Hacking Village CTF</b><span>ETAS (LinkedIn) · Aug 13, 2024</span></span>
+            <span class="press-go" aria-hidden="true">↗</span>
+          </a>
+          <a class="press" href="https://www.carhackingvillage.com/" target="_blank" rel="noopener">
+            <span class="press-k">CHV</span>
+            <span class="press-txt"><b>Car Hacking Village — official site</b><span>carhackingvillage.com · DEF CON 32 talks archive</span></span>
+            <span class="press-go" aria-hidden="true">↗</span>
+          </a>
+          <a class="press" href="https://defcon.org/html/defcon-32/dc-32-contests.html" target="_blank" rel="noopener">
+            <span class="press-k">DEF CON</span>
+            <span class="press-txt"><b>DEF CON 32 Contests — Car Hacking Village CTF</b><span>defcon.org · official contest listing</span></span>
+            <span class="press-go" aria-hidden="true">↗</span>
+          </a>
+          <a class="press" href="https://github.com/car-hacking-village/DC32_CTF_CHALLENGES" target="_blank" rel="noopener">
+            <span class="press-k">GitHub</span>
+            <span class="press-txt"><b>DC32 Car Hacking Village CTF Challenges</b><span>car-hacking-village (official) · challenge archive</span></span>
+            <span class="press-go" aria-hidden="true">↗</span>
+          </a>
+          <a class="press" href="https://redballoonsecurity.com/dc32-car-hacking-ctf/" target="_blank" rel="noopener">
+            <span class="press-k">RBS</span>
+            <span class="press-txt"><b>Hacking Secure Software Update Systems at the DEF CON 32 Car Hacking Village</b><span>Red Balloon Security · Aug 18, 2024</span></span>
+            <span class="press-go" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <div class="empty" id="emptyState">
       <p>No entries match this filter combination.</p>
       <button type="button" id="emptyClear">Clear filters</button>
@@ -1359,12 +1556,11 @@
   /* ------------------------------------------------------------------
      3 · State & elements
      ------------------------------------------------------------------ */
-  var state = { domain: 'all', skill: null };
+  var state = { skill: null };
 
   var allEls = function (sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); };
   var cards = allEls('[data-card]');
   var sections = allEls('[data-section]');
-  var domainBtns = allEls('[data-domain]');
   var skillBtns = allEls('[data-skill-btn]');
   var ddToggles = allEls('[data-dd-toggle]');
 
@@ -1390,12 +1586,6 @@
   function esc(s) {
     return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
-  function chipFor(domain) {
-    for (var i = 0; i < domainBtns.length; i++) {
-      if (domainBtns[i].getAttribute('data-domain') === domain) return domainBtns[i];
-    }
-    return null;
-  }
   function skillLabel(key) {
     for (var i = 0; i < skillBtns.length; i++) {
       if (skillBtns[i].getAttribute('data-skill-btn') === key) return skillBtns[i].textContent.trim();
@@ -1404,16 +1594,9 @@
   }
 
   /* ------------------------------------------------------------------
-     5 · Domain + skill filtering
+     5 · Skill filtering
      ------------------------------------------------------------------ */
   function cardMatches(card) {
-    if (state.domain !== 'all') {
-      var chip = chipFor(state.domain);
-      var want = chip ? tokens(chip, 'data-match') : [];
-      var have = tokens(card, 'data-domains');
-      var okDomain = want.some(function (w) { return have.indexOf(w) !== -1; });
-      if (!okDomain) return false;
-    }
     if (state.skill) {
       return tokens(card, 'data-skills').indexOf(state.skill) !== -1;
     }
@@ -1421,15 +1604,7 @@
   }
 
   function renderFilterBar(visible) {
-    var parts = [];
-    if (state.domain !== 'all') {
-      var chip = chipFor(state.domain);
-      parts.push('<span class="fb-k">Domain</span> <span class="fb-chip">' + esc(chip ? chip.textContent : state.domain) + '</span>');
-    }
-    if (state.skill) {
-      parts.push('<span class="fb-k">Skill</span> <span class="fb-chip">' + esc(skillLabel(state.skill)) + '</span>');
-    }
-    fbSummary.innerHTML = parts.join('<span class="fb-amp">AND</span>');
+    fbSummary.innerHTML = '<span class="fb-k">Skill</span> <span class="fb-chip">' + esc(skillLabel(state.skill)) + '</span>';
     fbCount.textContent = '· ' + visible + (visible === 1 ? ' match' : ' matches');
   }
 
@@ -1456,18 +1631,13 @@
     });
     if (emptyState) emptyState.classList.toggle('is-show', visible === 0);
 
-    domainBtns.forEach(function (b) {
-      var on = b.getAttribute('data-domain') === state.domain;
-      b.classList.toggle('is-active', on);
-      b.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
     skillBtns.forEach(function (b) {
       var on = b.getAttribute('data-skill-btn') === state.skill;
       b.classList.toggle('is-active', on);
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
 
-    var active = state.domain !== 'all' || !!state.skill;
+    var active = !!state.skill;
     if (filterBar) filterBar.hidden = !active;
     if (toolbar) toolbar.classList.toggle('has-filter', active);
     if (active) renderFilterBar(visible);
@@ -1562,13 +1732,6 @@
   /* ------------------------------------------------------------------
      9 · Events
      ------------------------------------------------------------------ */
-  domainBtns.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      state.domain = btn.getAttribute('data-domain');
-      applyFilter(true);
-    });
-  });
-
   document.addEventListener('click', function (e) {
     var target = e.target;
     if (!target || !target.closest) return;
@@ -1595,7 +1758,6 @@
     }
 
     if (target.closest('#fbClear') || target.closest('#emptyClear')) {
-      state.domain = 'all';
       state.skill = null;
       applyFilter(true);
     }
@@ -1612,7 +1774,7 @@
   if (copyBtn) {
     copyBtn.addEventListener('click', function () {
       var first = document.querySelector('[data-copy]');
-      copyEmail(first ? first.getAttribute('data-copy') : 'ca542023@gmail.com');
+      copyEmail(first ? first.getAttribute('data-copy') : 'ca542023@outlook.com');
     });
   }
 
