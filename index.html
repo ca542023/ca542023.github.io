@@ -466,14 +466,6 @@
   }
   .press-group-head span { color: var(--muted); font-weight: 400; letter-spacing: .04em; text-transform: none; }
   .press-list { display: grid; grid-template-columns: 1fr; gap: 7px; }
-  @container main (min-width: 540px) {
-    .press-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  }
-  @supports not (container-type: inline-size) {
-    @media (min-width: 1080px) {
-      .press-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    }
-  }
   .press {
     display: flex; align-items: flex-start; gap: 9px; min-width: 0; padding: 10px 12px;
     border: 1px solid var(--line); border-radius: 10px; background: #fbfcfd;
@@ -1407,7 +1399,7 @@
       <div class="sec-head">
         <h2 class="main-heading">Selected Press &amp; Articles</h2>
       </div>
-      <p class="interest-lead reveal">Official announcements, press coverage, and public records for the programs and competitions above.</p>
+      <p class="interest-lead reveal">Three representative items — the official Hyundai × Waymo partnership announcement, Waymo robotaxi cybersecurity coverage, and national competition press.</p>
 
       <div class="press-group is-first reveal">
         <div class="press-group-head">Hyundai × Waymo Robotaxi Partnership <span>· Oct 2024</span></div>
@@ -1417,19 +1409,15 @@
             <span class="press-txt"><b>Hyundai and Waymo Enter Multi-Year, Strategic Partnership</b><span>Hyundai Motor Newsroom · Oct 4, 2024</span></span>
             <span class="press-go" aria-hidden="true">↗</span>
           </a>
-          <a class="press" href="https://waymo.com/blog/2024/10/waymo-and-hyundai-enter-partnership/" target="_blank" rel="noopener">
-            <span class="press-k">Waymo</span>
-            <span class="press-txt"><b>Waymo and Hyundai enter multi-year, strategic partnership</b><span>Waymo Blog · Oct 4, 2024</span></span>
-            <span class="press-go" aria-hidden="true">↗</span>
-          </a>
-          <a class="press" href="https://en.yna.co.kr/view/AEN20241004005400320" target="_blank" rel="noopener">
-            <span class="press-k">Yonhap</span>
-            <span class="press-txt"><b>Hyundai Motor partners with Google affiliate Waymo for self-driving technology</b><span>Yonhap News Agency · Oct 4, 2024</span></span>
-            <span class="press-go" aria-hidden="true">↗</span>
-          </a>
-          <a class="press" href="https://www.hyundaimotorgroup.com/en/news/hyundai-and-waymo-enter-multi-year-strategic-partnership" target="_blank" rel="noopener">
-            <span class="press-k">HMG</span>
-            <span class="press-txt"><b>Hyundai and Waymo Enter Multi-Year, Strategic Partnership</b><span>Hyundai Motor Group Newsroom · Oct 4, 2024</span></span>
+        </div>
+      </div>
+
+      <div class="press-group reveal">
+        <div class="press-group-head">Waymo Robotaxi Cybersecurity <span>· Aug 2026</span></div>
+        <div class="press-list">
+          <a class="press" href="https://fortune.com/2026/08/13/a-san-francisco-tech-prankster-got-50-waymos-ordered-onto-the-same-street-exposing-robotaxis-cyber-airbag-problem/" target="_blank" rel="noopener">
+            <span class="press-k">Fortune</span>
+            <span class="press-txt"><b>A San Francisco 'tech prankster' got 50 Waymos ordered onto the same street, exposing robotaxis' cyber/airbag problem</b><span>Fortune · Aug 13, 2026</span></span>
             <span class="press-go" aria-hidden="true">↗</span>
           </a>
         </div>
@@ -1441,57 +1429,6 @@
           <a class="press" href="https://english.kookmin.ac.kr/kookmin/newsplus/616" target="_blank" rel="noopener">
             <span class="press-k">Kookmin</span>
             <span class="press-txt"><b>Kookmin University Successfully Hosts 'CO-SHOW AutoHack 2025'</b><span>Kookmin University News Plus (EN) · Dec 16, 2025</span></span>
-            <span class="press-go" aria-hidden="true">↗</span>
-          </a>
-          <a class="press" href="https://www.kookmin.ac.kr/comm/board/user/505778f2d4a04163de6ee5fee35d9bb9/view.do?dataSeq=1076554" target="_blank" rel="noopener">
-            <span class="press-k">Kookmin</span>
-            <span class="press-txt"><b>Kookmin University successfully hosts 'CO-SHOW AutoHack 2025' (KR)</b><span>Kookmin University News Plus · Dec 15, 2025</span></span>
-            <span class="press-go" aria-hidden="true">↗</span>
-          </a>
-          <a class="press" href="https://www.newstnt.com/news/articleView.html?idxno=565970" target="_blank" rel="noopener">
-            <span class="press-k">NewsTNT</span>
-            <span class="press-txt"><b>Kookmin-hosted 'CO-SHOW AutoHack 2025' wraps up — real-vehicle automotive hacking &amp; defense competition</b><span>NewsTNT · Dec 12, 2025</span></span>
-            <span class="press-go" aria-hidden="true">↗</span>
-          </a>
-          <a class="press" href="https://www.linkedin.com/posts/etas_automotivecybersecurity-autohack2025-coshow-activity-7403978564854951936-7kfM" target="_blank" rel="noopener">
-            <span class="press-k">ETAS</span>
-            <span class="press-txt"><b>Supporting the next generation of automotive cybersecurity experts — CO-SHOW AutoHack 2025</b><span>ETAS (LinkedIn) · Dec 2025</span></span>
-            <span class="press-go" aria-hidden="true">↗</span>
-          </a>
-          <a class="press" href="https://mose.kookmin.ac.kr/mose/AutoHack2025.do" target="_blank" rel="noopener">
-            <span class="press-k">MoSE</span>
-            <span class="press-txt"><b>AutoHack 2025 — official competition page</b><span>Mobility Cybersecurity Lab, Kookmin University</span></span>
-            <span class="press-go" aria-hidden="true">↗</span>
-          </a>
-        </div>
-      </div>
-
-      <div class="press-group reveal">
-        <div class="press-group-head">DEF CON 32 — Car Hacking Village CTF <span>· Aug 2024</span></div>
-        <div class="press-list">
-          <a class="press" href="https://www.linkedin.com/feed/update/urn:li:activity:7229169915432243202" target="_blank" rel="noopener">
-            <span class="press-k">ETAS</span>
-            <span class="press-txt"><b>CANopeners at DEF CON 32 — 5th place in the Car Hacking Village CTF</b><span>ETAS (LinkedIn) · Aug 13, 2024</span></span>
-            <span class="press-go" aria-hidden="true">↗</span>
-          </a>
-          <a class="press" href="https://www.carhackingvillage.com/" target="_blank" rel="noopener">
-            <span class="press-k">CHV</span>
-            <span class="press-txt"><b>Car Hacking Village — official site</b><span>carhackingvillage.com · DEF CON 32 talks archive</span></span>
-            <span class="press-go" aria-hidden="true">↗</span>
-          </a>
-          <a class="press" href="https://defcon.org/html/defcon-32/dc-32-contests.html" target="_blank" rel="noopener">
-            <span class="press-k">DEF CON</span>
-            <span class="press-txt"><b>DEF CON 32 Contests — Car Hacking Village CTF</b><span>defcon.org · official contest listing</span></span>
-            <span class="press-go" aria-hidden="true">↗</span>
-          </a>
-          <a class="press" href="https://github.com/car-hacking-village/DC32_CTF_CHALLENGES" target="_blank" rel="noopener">
-            <span class="press-k">GitHub</span>
-            <span class="press-txt"><b>DC32 Car Hacking Village CTF Challenges</b><span>car-hacking-village (official) · challenge archive</span></span>
-            <span class="press-go" aria-hidden="true">↗</span>
-          </a>
-          <a class="press" href="https://redballoonsecurity.com/dc32-car-hacking-ctf/" target="_blank" rel="noopener">
-            <span class="press-k">RBS</span>
-            <span class="press-txt"><b>Hacking Secure Software Update Systems at the DEF CON 32 Car Hacking Village</b><span>Red Balloon Security · Aug 18, 2024</span></span>
             <span class="press-go" aria-hidden="true">↗</span>
           </a>
         </div>
