@@ -230,6 +230,10 @@
     border-radius: 4px; background: var(--wash); border: 1px solid #d6e2ee; color: var(--accent-ink); text-transform: uppercase;
   }
   .cert-org { font-size: 9.5px; color: var(--sub); margin-top: 2px; line-height: 1.45; }
+  .cert-id { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 6px; margin-top: 4px; font-family: var(--font-mono); font-size: 8.5px; letter-spacing: .02em; color: var(--sub); }
+  .cert-id .cid { padding: 1px 5px; border-radius: 4px; background: #fff; border: 1px solid var(--line); color: var(--ink2); white-space: nowrap; }
+  .cert-link { font-family: var(--font-mono); font-size: 8.5px; font-weight: 700; letter-spacing: .02em; color: var(--accent); text-decoration: none; white-space: nowrap; }
+  .cert-link:hover { text-decoration: underline; text-underline-offset: 2px; }
 
   .skill-group { margin-bottom: 13px; }
   .skill-group:last-of-type { margin-bottom: 0; }
@@ -621,20 +625,29 @@
       <h2 class="sb-heading">Certifications</h2>
       <div class="cert-list">
         <div class="cert">
-          <div class="cert-top"><span class="cert-name">CISSP</span><span class="cert-badge">Exam Passed · Associate</span></div>
-          <div class="cert-org">ISC2 · Full certification planned Mar 2027</div>
+          <div class="cert-top"><span class="cert-name">CISSP</span><span class="cert-badge">Associate of ISC2</span></div>
+          <div class="cert-org">ISC2 · Oct 2023 · Full certification expected Mar 2027</div>
+          <div class="cert-id"><span class="cid">ID 1569102</span><a class="cert-link" href="https://www.credly.com/badges/09ed6540-c9d6-4248-9cab-99f4e4202cb9" target="_blank" rel="noopener">Credly badge ↗</a></div>
         </div>
         <div class="cert">
           <div class="cert-top"><span class="cert-name">CISA</span><span class="cert-badge">Exam Passed</span></div>
-          <div class="cert-org">ISACA · Full certification planned Mar 2027</div>
+          <div class="cert-org">ISACA · Aug 2025 · Full certification expected 2030</div>
+          <div class="cert-id"><span class="cid">ID 2046115</span></div>
         </div>
         <div class="cert">
           <div class="cert-top"><span class="cert-name">Engineer Information Security</span><span class="cert-badge">Engineer</span></div>
-          <div class="cert-org">KISA · Korea Internet &amp; Security Agency</div>
+          <div class="cert-org">KCA / KISA · Sep 2024</div>
+          <div class="cert-id"><span class="cid">No. 24-0A1-1-00202</span></div>
         </div>
         <div class="cert">
-          <div class="cert-top"><span class="cert-name">ISTQB® CT-AuT</span><span class="cert-badge">Automotive</span></div>
-          <div class="cert-org">ISTQB · Certified Tester Automotive Software Tester</div>
+          <div class="cert-top"><span class="cert-name">ISTQB® CTFL Automotive Specialist</span><span class="cert-badge">CT-AuT</span></div>
+          <div class="cert-org">ISTQB® / KSTQB · May 2023</div>
+          <div class="cert-id"><span class="cid">No. #ISTQBKr-AUT-23003</span></div>
+        </div>
+        <div class="cert">
+          <div class="cert-top"><span class="cert-name">ISTQB® CTFL</span><span class="cert-badge">Foundation Level</span></div>
+          <div class="cert-org">ISTQB® / KSTQB · Aug 2022</div>
+          <div class="cert-id"><span class="cid">No. #ISTQBKr-FL-220716</span></div>
         </div>
       </div>
     </div>
@@ -844,6 +857,8 @@
             <a href="https://mose.kookmin.ac.kr/mose/AutoHack2025.do" target="_blank" rel="noopener">MoSE Lab ↗</a>
             <span aria-hidden="true">·</span>
             <a href="https://www.linkedin.com/posts/etas_automotivecybersecurity-autohack2025-coshow-activity-7403978564854951936-7kfM" target="_blank" rel="noopener">ETAS ↗</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://github.com/ca542023/automotive-security-lab/tree/main/projects/autohack-2025" target="_blank" rel="noopener">GitHub showcase ↗</a>
           </div>
         </div>
         <div class="entry-meta">
