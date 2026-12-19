@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Jaewon Choi — Vehicle Cybersecurity Engineer · Interactive CV</title>
-<meta name="description" content="Jaewon Choi (최재원) — Research Engineer in Vehicle Cybersecurity Testing & Penetration Testing at Hyundai Motor Company (Namyang R&D Center). Robotaxi cybersecurity testing key man for Hyundai × Waymo: UDS 0x29, SHE key provisioning, SFA, SecOC, IVN fuzzing, hardware/firmware reversing, ISO/SAE 21434 CSMS/TARA.">
+<meta name="description" content="Jaewon Choi (최재원) — Research Engineer in Vehicle Cybersecurity Testing & Penetration Testing at Hyundai Motor Company (Namyang R&D Center). Robotaxi cybersecurity testing key man for Hyundai × Waymo: UDS 0x29, SHE key provisioning, SFA, SecOC, IVN fuzzing, hardware/firmware reversing, ISO/SAE 21434 CSMS/TARA. Research interests: AI security in automotive, post-quantum cryptography (PQC), and automated red teaming.">
 <meta name="author" content="Jaewon Choi">
 <meta name="theme-color" content="#eef0f3">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='42' font-family='Arial,Helvetica,sans-serif' font-size='26' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EJC%3C/text%3E%3C/svg%3E">
@@ -71,8 +71,6 @@
   button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
   ::selection { background: rgba(31, 78, 121, .16); }
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
-  .ko-only { display: none; }
-  body.lang-ko .ko-only { display: block; }
 
   /* ---------- scroll progress ---------- */
   .progress {
@@ -125,7 +123,6 @@
   .tb-btn:hover { border-color: var(--steel); color: var(--ink); transform: translateY(-1px); }
   .tb-btn:active { transform: translateY(0); }
   .tb-btn svg { width: 13px; height: 13px; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
-  .tb-btn.tb-lang { font-family: var(--font-mono); font-size: 10px; letter-spacing: .06em; min-width: 38px; justify-content: center; }
 
   .tb-filter {
     display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px;
@@ -211,7 +208,7 @@
   .edu-field { font-size: 11.5px; color: var(--ink2); margin-top: 1px; }
   .edu-school { display: flex; align-items: center; gap: 6px; margin-top: 7px; min-height: 16px; flex-wrap: wrap; }
   .edu-school img { display: block; width: auto; }
-  .edu-school .logo-yonsei { height: 11px; }
+  .edu-school .logo-yonsei { height: 30px; }
   .edu-school .logo-polyu { height: 17px; }
   .edu-note { font-size: 10px; color: var(--sub); margin-top: 6px; line-height: 1.45; }
 
@@ -286,6 +283,8 @@
   .entry-kicker .logo { display: inline-flex; align-items: center; padding: 3px 6px; border: 1px solid var(--line); border-radius: 5px; background: #fff; line-height: 0; }
   .entry-kicker .logo img { height: 11px; width: auto; display: block; }
   .entry-kicker .logo.logo-polyu img { height: 15px; }
+  .entry-kicker .logo.logo-yonsei { padding: 3px 7px; }
+  .entry-kicker .logo.logo-yonsei img { height: 20px; }
   .entry-kicker .sep { width: 3px; height: 3px; border-radius: 50%; background: var(--steel); flex-shrink: 0; }
   .entry-role { font-size: 14px; font-weight: 700; letter-spacing: -.15px; line-height: 1.38; margin: 0; }
   .entry-period { font-family: var(--font-mono); font-size: 10px; color: var(--sub); white-space: nowrap; padding-top: 4px; flex-shrink: 0; letter-spacing: .02em; }
@@ -308,6 +307,13 @@
   .ref-card { margin-top: 10px; padding: 8px 11px; background: var(--box); border-left: 2px solid var(--steel); border-radius: 0 6px 6px 0; }
   .ref-card .pub-title { font-size: 11px; }
   .ref-card .pub-meta { font-size: 9px; color: var(--sub); margin-top: 3px; }
+  .ref-links { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 6px; margin-top: 5px; font-size: 9.5px; color: var(--muted); line-height: 1.5; }
+  .ref-links a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  .ref-links a:hover { text-decoration: underline; text-underline-offset: 2px; }
+  .ref-points { margin: 5px 0 0; padding: 0 0 0 13px; font-size: 9.5px; line-height: 1.55; color: var(--ink2); }
+  .ref-points li { margin-bottom: 2px; }
+  .ref-points li:last-child { margin-bottom: 0; }
+  .ref-points strong { color: var(--ink); font-weight: 600; }
 
   /* ============================================================
      Deep dive (accordion + tech cards)
@@ -372,6 +378,46 @@
   .diagram { margin: 10px 0 4px; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px 10px 7px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .diagram svg { display: block; width: 100%; min-width: 520px; height: auto; }
   .diagram figcaption { font-size: 9px; color: var(--muted); margin-top: 5px; line-height: 1.5; }
+
+  /* ============================================================
+     Research interests
+     ============================================================ */
+  .interest-lead { font-size: 11px; line-height: 1.6; color: var(--sub); margin: 10px 0 0; }
+  .interest-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 12px; }
+  @container main (min-width: 540px) {
+    .interest-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @supports not (container-type: inline-size) {
+    @media (min-width: 1080px) {
+      .interest-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+  }
+  .interest {
+    position: relative; overflow: hidden; min-width: 0; background: #fbfcfd;
+    border: 1px solid var(--line); border-radius: 10px; padding: 15px 14px 13px;
+    transition: border-color .2s var(--ease), box-shadow .2s var(--ease), transform .2s var(--ease);
+  }
+  .interest::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: linear-gradient(90deg, var(--accent), var(--steel)); }
+  .interest:hover { border-color: var(--steel); box-shadow: 0 6px 18px rgba(15, 23, 42, .07); transform: translateY(-1px); }
+  .interest-k { font-family: var(--font-mono); font-size: 8px; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+  .interest h3 { margin: 0 0 7px; font-size: 12.5px; font-weight: 700; letter-spacing: -.1px; line-height: 1.35; color: var(--ink); }
+  .interest p { margin: 0; font-size: 10.5px; line-height: 1.62; color: var(--ink2); }
+  .interest p strong { font-weight: 600; color: var(--ink); }
+  .interest-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 10px; }
+  .interest-tags span { font-family: var(--font-mono); font-size: 8.5px; letter-spacing: .02em; padding: 2px 6px; border-radius: 4px; background: var(--box); border: 1px solid var(--line); color: var(--sub); white-space: nowrap; }
+
+  .lab-link {
+    display: flex; align-items: center; gap: 11px; margin-top: 10px; padding: 11px 13px;
+    border: 1px solid #d3e0ec; border-radius: 10px; background: var(--wash);
+    text-decoration: none; transition: all .2s var(--ease);
+  }
+  .lab-link:hover { border-color: var(--steel); background: #eaf2fa; transform: translateY(-1px); }
+  .lab-ico { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 8px; background: var(--ink); color: #fff; flex-shrink: 0; }
+  .lab-ico svg { width: 17px; height: 17px; fill: currentColor; display: block; }
+  .lab-txt { min-width: 0; flex: 1; }
+  .lab-txt b { display: block; font-size: 11.5px; font-weight: 700; letter-spacing: -.05px; color: var(--ink); line-height: 1.35; }
+  .lab-txt span { display: block; font-size: 10px; color: var(--sub); line-height: 1.45; margin-top: 1px; }
+  .lab-go { font-family: var(--font-mono); font-size: 14px; color: var(--accent); flex-shrink: 0; }
 
   /* ---------- empty state ---------- */
   .empty { display: none; text-align: center; padding: 30px 16px; border: 1px dashed var(--line); border-radius: 12px; margin-top: 22px; }
@@ -452,7 +498,7 @@
     .entry::before { display: none; }
     .cover { break-inside: avoid; border: 1px solid var(--line); }
     .cover img { aspect-ratio: 16 / 6; max-height: 210px; object-fit: cover; }
-    .tech, .diagram, .matrix, .ref-card, .edu-pub { break-inside: avoid; }
+    .tech, .diagram, .matrix, .ref-card, .edu-pub, .interest, .lab-link { break-inside: avoid; }
     .entry-head { break-after: avoid; }
     .entry-body a[href^="http"]::after, .ref-card a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 7.5px; color: #777; word-break: break-all; }
     a { text-decoration: none; }
@@ -469,21 +515,20 @@
       <span class="tb-brand-txt"><b>Jaewon Choi</b>CV · 2026</span>
     </a>
     <nav class="domains" aria-label="Filter by domain">
-      <button type="button" class="domain is-active" data-domain="all" data-match="robotaxi pentest ecu csms research" data-i18n="tb.all" aria-pressed="true">All</button>
-      <button type="button" class="domain" data-domain="robotaxi" data-match="robotaxi pentest" data-i18n="tb.robotaxi" aria-pressed="false">Robotaxi &amp; Pentest</button>
-      <button type="button" class="domain" data-domain="ecu" data-match="ecu" data-i18n="tb.ecu" aria-pressed="false">ECU &amp; Reversing</button>
-      <button type="button" class="domain" data-domain="csms" data-match="csms" data-i18n="tb.csms" aria-pressed="false">CSMS &amp; TARA</button>
-      <button type="button" class="domain" data-domain="research" data-match="research" data-i18n="tb.research" aria-pressed="false">Research</button>
+      <button type="button" class="domain is-active" data-domain="all" data-match="robotaxi pentest ecu csms research" aria-pressed="true">All</button>
+      <button type="button" class="domain" data-domain="robotaxi" data-match="robotaxi pentest" aria-pressed="false">Robotaxi &amp; Pentest</button>
+      <button type="button" class="domain" data-domain="ecu" data-match="ecu" aria-pressed="false">ECU &amp; Reversing</button>
+      <button type="button" class="domain" data-domain="csms" data-match="csms" aria-pressed="false">CSMS &amp; TARA</button>
+      <button type="button" class="domain" data-domain="research" data-match="research" aria-pressed="false">Research</button>
     </nav>
     <div class="tb-actions">
-      <button type="button" class="tb-btn tb-lang" id="langBtn" aria-label="한국어로 보기">KO</button>
       <button type="button" class="tb-btn" id="copyBtn" aria-label="Copy primary email">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>
-        <span data-i18n="tb.copy">Copy Email</span>
+        <span>Copy Email</span>
       </button>
       <button type="button" class="tb-btn" id="printBtn" aria-label="Print or save as PDF">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg>
-        <span data-i18n="tb.print">Print / PDF</span>
+        <span>Print / PDF</span>
       </button>
     </div>
   </div>
@@ -491,7 +536,7 @@
     <span class="fb-dot" aria-hidden="true"></span>
     <span id="fbSummary"></span>
     <span class="fb-count" id="fbCount"></span>
-    <button type="button" class="fb-clear" id="fbClear" data-i18n="tb.clear">Clear ✕</button>
+    <button type="button" class="fb-clear" id="fbClear">Clear ✕</button>
   </div>
 </header>
 
@@ -502,7 +547,7 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
   </button>
   <img src="assets/waymo-hyundai-ioniq5.jpg" alt="Rendering of the 6th-generation Waymo Driver on Hyundai's all-electric IONIQ 5">
-  <div class="lb-cap" data-i18n="hero.caption">Rendering of the 6th-generation Waymo Driver on Hyundai's all-electric IONIQ 5 — the platform of the Hyundai × Waymo robotaxi program.</div>
+  <div class="lb-cap">Rendering of the 6th-generation Waymo Driver on Hyundai's all-electric IONIQ 5 — the platform of the Hyundai × Waymo robotaxi program.</div>
 </div>
 
 <div class="page" id="top">
@@ -512,92 +557,92 @@
     <div class="sb-top reveal">
       <img class="sb-photo" src="assets/profile.jpg" alt="Portrait of Jaewon Choi" width="92" height="114">
       <div class="sb-id">
-        <div class="sb-eyebrow" data-i18n="sb.eyebrow">Curriculum Vitae · 2026</div>
+        <div class="sb-eyebrow">Curriculum Vitae · 2026</div>
         <h1>Jaewon Choi</h1>
         <div class="ko-name">최재원</div>
       </div>
     </div>
-    <div class="sb-title reveal" data-i18n="sb.title">Research Engineer · Vehicle Cybersecurity Testing &amp; Penetration Testing</div>
+    <div class="sb-title reveal">Research Engineer · Vehicle Cybersecurity Testing &amp; Penetration Testing</div>
     <div class="sb-org reveal">
-      <div data-i18n="sb.org">Hyundai Motor Company</div>
-      <span data-i18n="sb.org.sub">Namyang R&amp;D Center · Robotaxi Project (Hyundai × Waymo)</span>
+      <div>Hyundai Motor Company</div>
+      <span>Namyang R&amp;D Center · Robotaxi Project (Hyundai × Waymo)</span>
     </div>
 
     <div class="sb-block">
-      <p class="sb-summary reveal" data-i18n="sb.summary">Autonomous Robotaxi cybersecurity testing key man &amp; ECU penetration testing specialist spanning <strong>UDS 0x29</strong>, <strong>SHE key provisioning</strong>, <strong>SFA</strong>, <strong>SecOC</strong>, IVN fuzzing, hardware/firmware reversing, and <strong>ISO/SAE 21434 CSMS/TARA</strong>.</p>
+      <p class="sb-summary reveal">Autonomous Robotaxi cybersecurity testing key man &amp; ECU penetration testing specialist spanning <strong>UDS 0x29</strong>, <strong>SHE key provisioning</strong>, <strong>SFA</strong>, <strong>SecOC</strong>, IVN fuzzing, hardware/firmware reversing, and <strong>ISO/SAE 21434 CSMS/TARA</strong>.</p>
     </div>
 
     <div class="sb-block reveal">
-      <h2 class="sb-heading" data-i18n="sb.contact">Contact</h2>
+      <h2 class="sb-heading">Contact</h2>
       <button type="button" class="contact-item" data-copy="ca542023@gmail.com" aria-label="Copy ca542023@gmail.com">
-        <span class="lbl" data-i18n="c.email1">Personal Email</span>ca542023@gmail.com<span class="copy-ico" aria-hidden="true">copy</span>
+        <span class="lbl">Personal Email</span>ca542023@gmail.com<span class="copy-ico" aria-hidden="true">copy</span>
       </button>
       <button type="button" class="contact-item" data-copy="ca542023@outlook.com" aria-label="Copy ca542023@outlook.com">
-        <span class="lbl" data-i18n="c.email2">Secondary Email</span>ca542023@outlook.com<span class="copy-ico" aria-hidden="true">copy</span>
+        <span class="lbl">Secondary Email</span>ca542023@outlook.com<span class="copy-ico" aria-hidden="true">copy</span>
       </button>
       <div class="contact-item">
-        <span class="lbl" data-i18n="c.linkedin">LinkedIn</span>
+        <span class="lbl">LinkedIn</span>
         <a class="contact-link" href="https://www.linkedin.com/in/jaewon-choi-3ab43885/" target="_blank" rel="noopener">linkedin.com/in/jaewon-choi-3ab43885 ↗</a>
       </div>
-      <div class="contact-item"><span class="lbl" data-i18n="c.location">Location</span><span data-i18n="v.location">Seongnam / Hwaseong, South Korea</span></div>
-      <div class="contact-item"><span class="lbl" data-i18n="c.exp">Experience</span><span data-i18n="v.exp">Jan 2022 – Present</span></div>
+      <div class="contact-item"><span class="lbl">Location</span><span>Seongnam / Hwaseong, South Korea</span></div>
+      <div class="contact-item"><span class="lbl">Experience</span><span>Jan 2022 – Present</span></div>
     </div>
 
     <div class="sb-block reveal">
-      <h2 class="sb-heading" data-i18n="sb.edu">Education</h2>
+      <h2 class="sb-heading">Education</h2>
 
       <div class="edu-item">
         <div class="edu-top"><span class="edu-degree">M.S.</span><span class="edu-period">Sep 2024 – Aug 2026</span></div>
-        <div class="edu-field" data-i18n="edu1.field">Information Security</div>
-        <div class="edu-school"><img class="logo-yonsei" src="assets/yonsei.png" alt="Yonsei University" width="156" height="11"></div>
-        <div class="edu-note" data-i18n="edu1.note">Thesis — PHY-layer CAN MitM attack (CIB)</div>
+        <div class="edu-field">Information Security</div>
+        <div class="edu-school"><img class="logo-yonsei" src="assets/yonsei.png" alt="Yonsei University" width="212" height="30"></div>
+        <div class="edu-note">Thesis — PHY-layer CAN MitM attack (CIB)</div>
         <div class="edu-pub">
-          <div class="pub-label" data-i18n="edu1.pub">Related Publication</div>
-          <a class="pub-title" href="http://www.dcollection.net/handler/yonsei/000000565778" target="_blank" rel="noopener" data-i18n="edu1.pubtitle">You CAN Flip In the Blink of an EYE: Sample-Point-Gap-Based PHY-Layer MitM Attack Methodology on CAN</a>
-          <div class="pub-venue" data-i18n="edu1.venue">M.S. Thesis · Yonsei University · Aug 2026 (Advisor: Prof. Hyojin Cho)</div>
-          <div class="pub-tags" data-i18n="edu1.tags">CIB method · Testbed &amp; real-vehicle validation</div>
+          <div class="pub-label">Related Publication</div>
+          <a class="pub-title" href="http://www.dcollection.net/handler/yonsei/000000565778" target="_blank" rel="noopener">You CAN Flip In the Blink of an EYE: Sample-Point-Gap-Based PHY-Layer MitM Attack Methodology on CAN</a>
+          <div class="pub-venue">M.S. Thesis · Yonsei University · Aug 2026 (Advisor: Prof. Hyojin Cho)</div>
+          <div class="pub-tags">CIB method · Testbed &amp; real-vehicle validation</div>
         </div>
       </div>
 
       <div class="edu-item">
         <div class="edu-top"><span class="edu-degree">B.S.</span></div>
-        <div class="edu-field" data-i18n="edu2.field">Mechanical Engineering</div>
+        <div class="edu-field">Mechanical Engineering</div>
         <div class="edu-school"><img class="logo-polyu" src="assets/polyu.png" alt="The Hong Kong Polytechnic University (PolyU)" width="88" height="17"></div>
         <div class="edu-pub">
-          <div class="pub-label" data-i18n="edu2.pub">Related Project</div>
-          <div class="pub-title" data-i18n="edu2.pubtitle">Physical Control System Design &amp; Implementation for an e-Corner Module</div>
-          <div class="pub-venue" data-i18n="edu2.venue">B.S. Thesis Project · PolyU</div>
-          <div class="pub-tags" data-i18n="edu2.tags">In-wheel motor · e-steering · e-brake integrated corner module</div>
+          <div class="pub-label">Related Project</div>
+          <div class="pub-title">Physical Control System Design &amp; Implementation for an e-Corner Module</div>
+          <div class="pub-venue">B.S. Thesis Project · PolyU</div>
+          <div class="pub-tags">In-wheel motor · e-steering · e-brake integrated corner module</div>
         </div>
       </div>
     </div>
 
     <div class="sb-block reveal">
-      <h2 class="sb-heading" data-i18n="sb.certs">Certifications</h2>
+      <h2 class="sb-heading">Certifications</h2>
       <div class="cert-list">
         <div class="cert">
           <div class="cert-top"><span class="cert-name">CISSP</span><span class="cert-badge">Exam Passed · Associate</span></div>
-          <div class="cert-org" data-i18n="cert.cissp">ISC2 · Full certification planned Mar 2027</div>
+          <div class="cert-org">ISC2 · Full certification planned Mar 2027</div>
         </div>
         <div class="cert">
           <div class="cert-top"><span class="cert-name">CISA</span><span class="cert-badge">Exam Passed</span></div>
-          <div class="cert-org" data-i18n="cert.cisa">ISACA · Full certification planned Mar 2027</div>
+          <div class="cert-org">ISACA · Full certification planned Mar 2027</div>
         </div>
         <div class="cert">
-          <div class="cert-top"><span class="cert-name">정보보안기사</span><span class="cert-badge">Engineer</span></div>
-          <div class="cert-org" data-i18n="cert.kisa">KISA · Engineer Information Security</div>
+          <div class="cert-top"><span class="cert-name">Engineer Information Security</span><span class="cert-badge">Engineer</span></div>
+          <div class="cert-org">KISA · Korea Internet &amp; Security Agency</div>
         </div>
         <div class="cert">
           <div class="cert-top"><span class="cert-name">ISTQB® CT-AuT</span><span class="cert-badge">Automotive</span></div>
-          <div class="cert-org" data-i18n="cert.istqb">ISTQB · Certified Tester Automotive Software Tester</div>
+          <div class="cert-org">ISTQB · Certified Tester Automotive Software Tester</div>
         </div>
       </div>
     </div>
 
     <div class="sb-block reveal">
-      <h2 class="sb-heading" data-i18n="sb.skills">Core Skills</h2>
+      <h2 class="sb-heading">Core Skills</h2>
       <div class="skill-group">
-        <div class="skill-label" data-i18n="sk.g1">Testing &amp; Attack</div>
+        <div class="skill-label">Testing &amp; Attack</div>
         <div class="chips">
           <button type="button" class="tag" data-skill-btn="uds29" aria-pressed="false">UDS 0x29 (PKI)</button>
           <button type="button" class="tag" data-skill-btn="she" aria-pressed="false">SHE Key Provisioning</button>
@@ -609,7 +654,7 @@
         </div>
       </div>
       <div class="skill-group">
-        <div class="skill-label" data-i18n="sk.g2">Standards &amp; Governance</div>
+        <div class="skill-label">Standards &amp; Governance</div>
         <div class="chips">
           <button type="button" class="tag" data-skill-btn="iso21434" aria-pressed="false">ISO/SAE 21434</button>
           <button type="button" class="tag" data-skill-btn="csms" aria-pressed="false">CSMS</button>
@@ -619,14 +664,14 @@
         </div>
       </div>
       <div class="skill-group">
-        <div class="skill-label" data-i18n="sk.g3">Domains</div>
+        <div class="skill-label">Domains</div>
         <div class="chips">
           <button type="button" class="tag domain-tag" data-skill-btn="robotaxi" aria-pressed="false">Autonomous Robotaxi</button>
           <button type="button" class="tag domain-tag" data-skill-btn="embedded" aria-pressed="false">Embedded ECU</button>
           <button type="button" class="tag domain-tag" data-skill-btn="eformula" aria-pressed="false">E-Formula EV</button>
         </div>
       </div>
-      <p class="skill-hint" data-i18n="sk.hint">Click a skill tag to filter the experience below.</p>
+      <p class="skill-hint">Click a skill tag to filter the experience below.</p>
     </div>
   </aside>
 
@@ -635,20 +680,20 @@
     <figure class="cover reveal" id="cover" tabindex="0" role="button" aria-label="Enlarge robotaxi photo">
       <img src="assets/waymo-hyundai-ioniq5.jpg" alt="Rendering of the 6th-generation Waymo Driver on Hyundai's all-electric IONIQ 5 robotaxi" width="1600" height="900">
       <div class="cover-text">
-        <div class="cover-kicker" data-i18n="hero.kicker">Field focus · Hyundai × Waymo robotaxi</div>
-        <div class="cover-title" data-i18n="hero.title">Cybersecurity verification for production-bound autonomous Robotaxi vehicles</div>
+        <div class="cover-kicker">Field focus · Hyundai × Waymo robotaxi</div>
+        <div class="cover-title">Cybersecurity verification for production-bound autonomous Robotaxi vehicles</div>
         <div class="cover-tags"><span>UDS 0x29</span><span>SHE</span><span>SFA</span><span>SecOC</span></div>
       </div>
     </figure>
     <div class="cover-caption reveal">
-      <span data-i18n="hero.caption">Rendering of the 6th-generation Waymo Driver on Hyundai's all-electric IONIQ 5 — the platform of the Hyundai × Waymo robotaxi program.</span>
+      <span>Rendering of the 6th-generation Waymo Driver on Hyundai's all-electric IONIQ 5 — the platform of the Hyundai × Waymo robotaxi program.</span>
       <em>Image: Waymo media resources</em>
     </div>
 
     <!-- ===================== EXPERIENCE ===================== -->
     <section class="section" id="experience" data-section>
       <div class="sec-head">
-        <h2 class="main-heading" data-i18n="main.exp">Experience</h2>
+        <h2 class="main-heading">Experience</h2>
         <button type="button" class="sec-tool" id="expandAll">Expand all details</button>
       </div>
 
@@ -659,19 +704,19 @@
             <div class="entry-kicker">
               <span class="logo"><img src="assets/hyundai.svg" alt="Hyundai Motor Company" width="95" height="11"></span>
               <span class="sep" aria-hidden="true"></span>
-              <span data-i18n="exp1.org">Namyang R&amp;D Center · Robotaxi Project (Hyundai × Waymo)</span>
+              <span>Namyang R&amp;D Center · Robotaxi Project (Hyundai × Waymo)</span>
             </div>
-            <h3 class="entry-role" data-i18n="exp1.role">Research Engineer — Cybersecurity Testing Key Man</h3>
+            <h3 class="entry-role">Research Engineer — Cybersecurity Testing Key Man</h3>
           </div>
-          <span class="entry-period" data-i18n="exp1.period">Dec 2025 – Present</span>
+          <span class="entry-period">Dec 2025 – Present</span>
         </div>
         <div class="entry-body">
           <ul>
-            <li data-i18n="exp1.b1"><strong>Autonomous Robotaxi Security Testing Key Man:</strong> Lead security verification of production-bound cybersecurity controls for the Hyundai × Waymo (Google) robotaxi vehicle program.</li>
-            <li data-i18n="exp1.b2"><strong>UDS Service 0x29 — Bidirectional Authentication:</strong> Validate ISO 14229-1 APCE/ACR mutual PKI authentication, X.509 certificate chains, CRL revocation, and role/whitelist OID enforcement.</li>
-            <li data-i18n="exp1.b3"><strong>SHE Key Provisioning:</strong> Verify AUTOSAR Secure Hardware Extension key injection via the M1–M5 memory update protocol, monotonic counter replay defense, and lock-bit enforcement.</li>
-            <li data-i18n="exp1.b4"><strong>Secure Firmware Attestation (SFA):</strong> Evaluate full-memory-block firmware integrity attestation across bootloaders, application code, and flash sectors — verifying tamper detection and safe degraded-state handling.</li>
-            <li data-i18n="exp1.b5"><strong>SecOC Verification:</strong> Assess AUTOSAR SecOC MAC generation/truncation and Freshness Value synchronization under autonomous-driving bus-load and latency constraints.</li>
+            <li><strong>Autonomous Robotaxi Security Testing Key Man:</strong> Lead security verification of production-bound cybersecurity controls for the Hyundai × Waymo (Google) robotaxi vehicle program.</li>
+            <li><strong>UDS Service 0x29 — Bidirectional Authentication:</strong> Validate ISO 14229-1 APCE/ACR mutual PKI authentication, X.509 certificate chains, CRL revocation, and role/whitelist OID enforcement.</li>
+            <li><strong>SHE Key Provisioning:</strong> Verify AUTOSAR Secure Hardware Extension key injection via the M1–M5 memory update protocol, monotonic counter replay defense, and lock-bit enforcement.</li>
+            <li><strong>Secure Firmware Attestation (SFA):</strong> Evaluate full-memory-block firmware integrity attestation across bootloaders, application code, and flash sectors — verifying tamper detection and safe degraded-state handling.</li>
+            <li><strong>SecOC Verification:</strong> Assess AUTOSAR SecOC MAC generation/truncation and Freshness Value synchronization under autonomous-driving bus-load and latency constraints.</li>
           </ul>
         </div>
         <div class="entry-meta">
@@ -691,7 +736,6 @@
           </button>
           <div class="dd-panel" id="dd-hyundai" role="region" aria-labelledby="ddt-hyundai">
             <div class="dd-clip"><div class="dd-body" lang="en">
-              <p class="dd-note ko-only">※ 기술 상세 본문은 영문으로 제공됩니다.</p>
               <div class="tech-grid">
 
                 <article class="tech">
@@ -773,18 +817,34 @@
             <div class="entry-kicker">
               <span class="logo"><img src="assets/etas.svg" alt="ETAS" width="60" height="15"></span>
               <span class="sep" aria-hidden="true"></span>
-              <span data-i18n="exp2.org">ETAS Korea · Full-time (Intern Jun – Dec 2023)</span>
+              <span>ETAS Korea · Full-time (Intern Jun – Dec 2023)</span>
             </div>
-            <h3 class="entry-role" data-i18n="exp2.role">Automotive Cybersecurity Tester</h3>
+            <h3 class="entry-role">Automotive Cybersecurity Tester</h3>
           </div>
-          <span class="entry-period" data-i18n="exp2.period">Jul 2024 – Dec 2025</span>
+          <span class="entry-period">Jul 2024 – Dec 2025</span>
         </div>
         <div class="entry-body">
           <ul>
-            <li data-i18n="exp2.b1"><strong>ECU Security Verification:</strong> Performed functional and adversarial testing of SecOC, Secure Boot, Secure Flash/Update, UDS Security Access (0x27), and UDS Authentication (0x29).</li>
-            <li data-i18n="exp2.b2"><strong>IVN Fuzzing &amp; TARA-driven Penetration Testing:</strong> Fuzzed CAN / CAN-FD / Ethernet protocols on the in-vehicle network and executed TARA-based penetration tests to uncover unauthorized diagnostic service execution and high-impact attack paths.</li>
-            <li data-i18n="exp2.b3"><strong>Hardware &amp; Firmware Reversing:</strong> Analyzed chipset-level hardware backdoors, dumped flash memory, and reverse-engineered binaries to audit hardcoded credentials.</li>
+            <li><strong>ECU Security Verification:</strong> Performed functional and adversarial testing of SecOC, Secure Boot, Secure Flash/Update, UDS Security Access (0x27), and UDS Authentication (0x29).</li>
+            <li><strong>IVN Fuzzing &amp; TARA-driven Penetration Testing:</strong> Fuzzed CAN / CAN-FD / Ethernet protocols on the in-vehicle network and executed TARA-based penetration tests to uncover unauthorized diagnostic service execution and high-impact attack paths.</li>
+            <li><strong>Hardware &amp; Firmware Reversing:</strong> Analyzed chipset-level hardware backdoors, dumped flash memory, and reverse-engineered binaries to audit hardcoded credentials.</li>
           </ul>
+        </div>
+        <div class="ref-card">
+          <div class="pub-label">Highlight · CTF Challenge Author &amp; Infrastructure</div>
+          <div class="pub-title">CO-SHOW AutoHack 2025 — Automotive Hacking &amp; Defense Competition</div>
+          <div class="pub-meta">Korea's national automotive hacking &amp; defense competition hosted by Kookmin University and sponsored by ETAS Korea · Nov 2025 · 111 preliminary / 40 final participants.</div>
+          <ul class="ref-points">
+            <li><strong>Preliminary CTF challenges:</strong> Co-authored the Automotive, Reversing, and Pwnable challenges.</li>
+            <li><strong>Containerized &amp; Kubernetes-orchestrated CTF infrastructure:</strong> Built, containerized, and hosted the competition's CTF challenge services and CTFd platform on Kubernetes — containerized per-challenge isolation with automated scaling and deployment.</li>
+          </ul>
+          <div class="ref-links">
+            <a href="https://english.kookmin.ac.kr/kookmin/newsplus/616" target="_blank" rel="noopener">Kookmin Univ. News ↗</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://mose.kookmin.ac.kr/mose/AutoHack2025.do" target="_blank" rel="noopener">MoSE Lab ↗</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://www.linkedin.com/posts/etas_automotivecybersecurity-autohack2025-coshow-activity-7403978564854951936-7kfM" target="_blank" rel="noopener">ETAS ↗</a>
+          </div>
         </div>
         <div class="entry-meta">
           <div class="entry-tags" aria-label="Related skills">
@@ -802,7 +862,6 @@
           </button>
           <div class="dd-panel" id="dd-etas-tester" role="region" aria-labelledby="ddt-etas-tester">
             <div class="dd-clip"><div class="dd-body" lang="en">
-              <p class="dd-note ko-only">※ 기술 상세 본문은 영문으로 제공됩니다.</p>
               <div class="tech-grid">
 
                 <article class="tech span">
@@ -862,16 +921,16 @@
             <div class="entry-kicker">
               <span class="logo"><img src="assets/etas.svg" alt="ETAS" width="60" height="15"></span>
               <span class="sep" aria-hidden="true"></span>
-              <span data-i18n="exp3.org">ETAS Korea · Contract</span>
+              <span>ETAS Korea · Contract</span>
             </div>
-            <h3 class="entry-role" data-i18n="exp3.role">Automotive Cybersecurity Consultant</h3>
+            <h3 class="entry-role">Automotive Cybersecurity Consultant</h3>
           </div>
-          <span class="entry-period" data-i18n="exp3.period">Jan 2022 – Aug 2022</span>
+          <span class="entry-period">Jan 2022 – Aug 2022</span>
         </div>
         <div class="entry-body">
           <ul>
-            <li data-i18n="exp3.b1"><strong>ISO/SAE 21434 CSMS Governance:</strong> Consulted automotive OEMs and Tier-1 battery manufacturers on building a compliant Cybersecurity Management System (CSMS) — processes, engineering workflows and organizational models.</li>
-            <li data-i18n="exp3.b2"><strong>TARA &amp; V-Model Deliverables:</strong> Established TARA procedures, V-model phase security work products, required security technologies and staffing models.</li>
+            <li><strong>ISO/SAE 21434 CSMS Governance:</strong> Consulted automotive OEMs and Tier-1 battery manufacturers on building a compliant Cybersecurity Management System (CSMS) — processes, engineering workflows and organizational models.</li>
+            <li><strong>TARA &amp; V-Model Deliverables:</strong> Established TARA procedures, V-model phase security work products, required security technologies and staffing models.</li>
           </ul>
         </div>
         <div class="entry-meta">
@@ -890,7 +949,6 @@
           </button>
           <div class="dd-panel" id="dd-etas-consultant" role="region" aria-labelledby="ddt-etas-consultant">
             <div class="dd-clip"><div class="dd-body" lang="en">
-              <p class="dd-note ko-only">※ 기술 상세 본문은 영문으로 제공됩니다.</p>
               <div class="tech-grid">
 
                 <article class="tech span">
@@ -945,15 +1003,15 @@
             <div class="entry-kicker">
               <span class="logo logo-polyu"><img src="assets/polyu.png" alt="The Hong Kong Polytechnic University" width="88" height="15"></span>
               <span class="sep" aria-hidden="true"></span>
-              <span data-i18n="exp4.org">PolyU E-Formula Racing Team · Hong Kong SAR</span>
+              <span>PolyU E-Formula Racing Team · Hong Kong SAR</span>
             </div>
-            <h3 class="entry-role" data-i18n="exp4.role">Embedded System Engineer</h3>
+            <h3 class="entry-role">Embedded System Engineer</h3>
           </div>
-          <span class="entry-period" data-i18n="exp4.period">Aug 2021 – May 2023</span>
+          <span class="entry-period">Aug 2021 – May 2023</span>
         </div>
         <div class="entry-body">
           <ul>
-            <li data-i18n="exp4.b1"><strong>Embedded Vehicle Control:</strong> Designed and integrated embedded vehicle control systems for an electric formula race car.</li>
+            <li><strong>Embedded Vehicle Control:</strong> Designed and integrated embedded vehicle control systems for an electric formula race car.</li>
           </ul>
         </div>
         <div class="entry-meta">
@@ -969,7 +1027,6 @@
           </button>
           <div class="dd-panel" id="dd-polyu" role="region" aria-labelledby="ddt-polyu">
             <div class="dd-clip"><div class="dd-body" lang="en">
-              <p class="dd-note ko-only">※ 기술 상세 본문은 영문으로 제공됩니다.</p>
               <div class="tech-grid">
                 <article class="tech span">
                   <div class="tech-kicker">Electric formula race car · Embedded control</div>
@@ -994,7 +1051,7 @@
     <!-- ===================== RESEARCH & PROJECTS ===================== -->
     <section class="section" id="research" data-section>
       <div class="sec-head">
-        <h2 class="main-heading" data-i18n="main.research">Research &amp; Projects</h2>
+        <h2 class="main-heading">Research &amp; Projects</h2>
       </div>
 
       <!-- Thesis -->
@@ -1002,28 +1059,28 @@
         <div class="entry-head">
           <div>
             <div class="entry-kicker">
-              <span class="logo"><img src="assets/yonsei.png" alt="Yonsei University" width="128" height="9"></span>
+              <span class="logo logo-yonsei"><img src="assets/yonsei.png" alt="Yonsei University" width="142" height="20"></span>
               <span class="sep" aria-hidden="true"></span>
-              <span data-i18n="res1.org">M.S. Thesis · Yonsei University · Aug 2026</span>
+              <span>M.S. Thesis · Yonsei University · Aug 2026</span>
             </div>
-            <h3 class="entry-role" data-i18n="res1.title">You CAN Flip In the Blink of an EYE: Sample-Point-Gap-Based PHY-Layer MitM Attack Methodology on CAN</h3>
+            <h3 class="entry-role">You CAN Flip In the Blink of an EYE: Sample-Point-Gap-Based PHY-Layer MitM Attack Methodology on CAN</h3>
           </div>
-          <span class="entry-period" data-i18n="res1.period">Sep 2024 – Aug 2026</span>
+          <span class="entry-period">Sep 2024 – Aug 2026</span>
         </div>
         <div class="entry-body">
           <ul>
-            <li data-i18n="res1.b1"><strong>CIB (CAN flip In the Blink):</strong> A real-time PHY-layer man-in-the-middle methodology that exploits the sample-point gap between transmitting and receiving ECUs.</li>
-            <li data-i18n="res1.b2"><strong>Sub-bit-time injection:</strong> An FPGA with a high-speed switching BJT stage changes the bus level only inside the gap — the transmitter already sampled its bit, so no bit error, no CRC/ACK error and no Bus-off occurs.</li>
-            <li data-i18n="res1.b3"><strong>Validation:</strong> The attack was demonstrated on a testbed and on a real vehicle.</li>
+            <li><strong>CIB (CAN flip In the Blink):</strong> A real-time PHY-layer man-in-the-middle methodology that exploits the sample-point gap between transmitting and receiving ECUs.</li>
+            <li><strong>Sub-bit-time injection:</strong> An FPGA with a high-speed switching BJT stage changes the bus level only inside the gap — the transmitter already sampled its bit, so no bit error, no CRC/ACK error and no Bus-off occurs.</li>
+            <li><strong>Validation:</strong> The attack was demonstrated on a testbed and on a real vehicle.</li>
           </ul>
           <div class="ref-card">
-            <div class="pub-label" data-i18n="res1.reflabel">Related Publication</div>
-            <a class="pub-title" href="http://www.dcollection.net/handler/yonsei/000000565778" target="_blank" rel="noopener" data-i18n="res1.pubtitle">You CAN Flip In the Blink of an EYE: Sample-Point-Gap-Based PHY-Layer MitM Attack Methodology on CAN</a>
-            <div class="pub-meta" data-i18n="res1.meta">M.S. Thesis · Yonsei University Graduate School of Information · Information Security · Aug 2026</div>
+            <div class="pub-label">Related Publication</div>
+            <a class="pub-title" href="http://www.dcollection.net/handler/yonsei/000000565778" target="_blank" rel="noopener">You CAN Flip In the Blink of an EYE: Sample-Point-Gap-Based PHY-Layer MitM Attack Methodology on CAN</a>
+            <div class="pub-meta">M.S. Thesis · Yonsei University Graduate School of Information · Information Security · Aug 2026</div>
           </div>
         </div>
         <div class="entry-meta">
-          <a class="card-link" href="http://www.dcollection.net/handler/yonsei/000000565778" target="_blank" rel="noopener" data-i18n="res1.link">Read the thesis ↗</a>
+          <a class="card-link" href="http://www.dcollection.net/handler/yonsei/000000565778" target="_blank" rel="noopener">Read the thesis ↗</a>
           <div class="entry-tags" aria-label="Related skills">
             <button type="button" class="mini-tag" data-skill-btn="canphy">CAN PHY-Layer MitM</button>
             <button type="button" class="mini-tag" data-skill-btn="embedded">Embedded ECU</button>
@@ -1036,7 +1093,6 @@
           </button>
           <div class="dd-panel" id="dd-thesis" role="region" aria-labelledby="ddt-thesis">
             <div class="dd-clip"><div class="dd-body" lang="en">
-              <p class="dd-note ko-only">※ 기술 상세 본문은 영문으로 제공됩니다.</p>
               <div class="tech-grid">
                 <article class="tech span">
                   <div class="tech-kicker">M.S. Thesis · Yonsei University · Aug 2026</div>
@@ -1099,15 +1155,15 @@
             <div class="entry-kicker">
               <span class="logo logo-polyu"><img src="assets/polyu.png" alt="The Hong Kong Polytechnic University" width="88" height="15"></span>
               <span class="sep" aria-hidden="true"></span>
-              <span data-i18n="res2.org">B.S. Thesis Project · The Hong Kong Polytechnic University</span>
+              <span>B.S. Thesis Project · The Hong Kong Polytechnic University</span>
             </div>
-            <h3 class="entry-role" data-i18n="res2.title">Physical Control System Design &amp; Implementation for an e-Corner Module</h3>
+            <h3 class="entry-role">Physical Control System Design &amp; Implementation for an e-Corner Module</h3>
           </div>
         </div>
         <div class="entry-body">
           <ul>
-            <li data-i18n="res2.b1"><strong>Integrated corner module:</strong> Designed and implemented the physical control system for an e-Corner module that combines an in-wheel motor, e-steering and e-brake in a single wheel assembly.</li>
-            <li data-i18n="res2.b2"><strong>Scope:</strong> From the physical actuation model to the controller and subsystem integration.</li>
+            <li><strong>Integrated corner module:</strong> Designed and implemented the physical control system for an e-Corner module that combines an in-wheel motor, e-steering and e-brake in a single wheel assembly.</li>
+            <li><strong>Scope:</strong> From the physical actuation model to the controller and subsystem integration.</li>
           </ul>
         </div>
         <div class="entry-meta">
@@ -1123,7 +1179,6 @@
           </button>
           <div class="dd-panel" id="dd-ecorner" role="region" aria-labelledby="ddt-ecorner">
             <div class="dd-clip"><div class="dd-body" lang="en">
-              <p class="dd-note ko-only">※ 기술 상세 본문은 영문으로 제공됩니다.</p>
               <div class="tech-grid">
                 <article class="tech span">
                   <div class="tech-kicker">B.S. Thesis Project · PolyU · Mechanical Engineering</div>
@@ -1142,15 +1197,55 @@
       </article>
     </section>
 
+    <!-- ===================== RESEARCH INTERESTS ===================== -->
+    <section class="section" id="interests">
+      <div class="sec-head">
+        <h2 class="main-heading">Research Interests</h2>
+      </div>
+      <p class="interest-lead reveal">Research directions I want to pursue within the automotive domain — autonomous driving, software-defined vehicles, and in-vehicle networks.</p>
+
+      <div class="interest-grid">
+        <article class="interest reveal">
+          <div class="interest-k">01 · AI Security</div>
+          <h3>AI Security in Automotive</h3>
+          <p>Adversarial robustness, prompt and tool-boundary security, and safety-critical guardrails for <strong>in-vehicle LLM / AI agents</strong> and <strong>autonomous driving stacks</strong>.</p>
+          <div class="interest-tags"><span>LLM agents</span><span>ADS stack</span><span>Guardrails</span></div>
+        </article>
+
+        <article class="interest reveal">
+          <div class="interest-k">02 · Post-Quantum Cryptography</div>
+          <h3>PQC &amp; Next-Gen Security Architecture</h3>
+          <p>Applying <strong>ML-KEM / ML-DSA</strong> and hybrid cryptographic schemes to constrained automotive networks — CAN-FD, Automotive Ethernet, UDS 0x29, OTA, and V2X.</p>
+          <div class="interest-tags"><span>ML-KEM</span><span>ML-DSA</span><span>Hybrid schemes</span><span>OTA · V2X</span></div>
+        </article>
+
+        <article class="interest reveal">
+          <div class="interest-k">03 · Automated Red Teaming</div>
+          <h3>Automated Red Teaming</h3>
+          <p>Automated attack-path discovery, protocol fuzzing, and continuous adversarial verification pipelines for <strong>ECUs, IVN, and SDV architectures</strong>.</p>
+          <div class="interest-tags"><span>Attack-path discovery</span><span>Protocol fuzzing</span><span>Continuous verification</span></div>
+        </article>
+      </div>
+
+      <a class="lab-link reveal" href="https://github.com/ca542023/automotive-security-lab" target="_blank" rel="noopener">
+        <span class="lab-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.7.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></span>
+        <span class="lab-txt">
+          <b>Automotive Security Lab</b>
+          <span>Ongoing hands-on research &amp; labs on GitHub</span>
+        </span>
+        <span class="lab-go" aria-hidden="true">↗</span>
+      </a>
+    </section>
+
     <div class="empty" id="emptyState">
-      <p data-i18n="empty.text">No entries match this filter combination.</p>
-      <button type="button" id="emptyClear" data-i18n="empty.clear">Clear filters</button>
+      <p>No entries match this filter combination.</p>
+      <button type="button" id="emptyClear">Clear filters</button>
     </div>
   </main>
 
   <footer>
     <span>© 2026 Jaewon Choi · Interactive CV</span>
-    <span data-i18n="footer.note">Static, dependency-free single page — print or save as PDF from the toolbar.</span>
+    <span>Static, dependency-free single page — print or save as PDF from the toolbar.</span>
   </footer>
 </div>
 
@@ -1200,7 +1295,6 @@
   /* ------------------------------------------------------------------
      3 · State & elements
      ------------------------------------------------------------------ */
-  var LANG = 'en';
   var state = { domain: 'all', skill: null };
 
   var allEls = function (sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); };
@@ -1209,7 +1303,6 @@
   var domainBtns = allEls('[data-domain]');
   var skillBtns = allEls('[data-skill-btn]');
   var ddToggles = allEls('[data-dd-toggle]');
-  var i18nEls = allEls('[data-i18n]');
 
   var toolbar = document.getElementById('toolbar');
   var filterBar = document.getElementById('filterBar');
@@ -1217,7 +1310,6 @@
   var fbCount = document.getElementById('fbCount');
   var emptyState = document.getElementById('emptyState');
   var expandBtn = document.getElementById('expandAll');
-  var langBtn = document.getElementById('langBtn');
   var copyBtn = document.getElementById('copyBtn');
   var printBtn = document.getElementById('printBtn');
   var toastEl = document.getElementById('toast');
@@ -1225,117 +1317,8 @@
   var cover = document.getElementById('cover');
   var lbClose = document.getElementById('lbClose');
 
-  var BASE_TITLE = document.title;
-
   /* ------------------------------------------------------------------
-     4 · i18n — English is the source HTML, Korean lives here
-     ------------------------------------------------------------------ */
-  var KO_TEXT = {
-    'tb.all': '전체',
-    'tb.robotaxi': '로보택시 · 펜테스트',
-    'tb.ecu': 'ECU · 리버싱',
-    'tb.csms': 'CSMS · TARA',
-    'tb.research': '연구',
-    'tb.copy': '이메일 복사',
-    'tb.print': '인쇄 / PDF',
-    'tb.clear': '초기화 ✕',
-
-    'hero.kicker': '필드 포커스 · HYUNDAI × WAYMO 로보택시',
-    'hero.title': '양산형 자율주행 로보택시의 차량 사이버보안 검증',
-    'hero.caption': 'Hyundai × Waymo 로보택시 프로그램의 기반 차량인 현대 아이오닉 5와 6세대 Waymo 드라이버 렌더링.',
-
-    'sb.eyebrow': '커리큘럼 비테 · 2026',
-    'sb.title': '연구 엔지니어 · 차량 사이버보안 테스팅 & 침투 테스트',
-    'sb.org': '현대자동차',
-    'sb.org.sub': '남양연구소 · 로보택시 프로젝트 (Hyundai × Waymo)',
-    'sb.summary': '자율주행 로보택시 사이버보안 테스팅 키맨이자 ECU 침투 테스트 전문가입니다. <strong>UDS 0x29</strong>, <strong>SHE 키 주입</strong>, <strong>SFA</strong>, <strong>SecOC</strong>, IVN 퍼징, 하드웨어·펌웨어 리버싱, <strong>ISO/SAE 21434 CSMS/TARA</strong>를 아우릅니다.',
-    'sb.contact': '연락처',
-    'c.email1': '개인 이메일',
-    'c.email2': '보조 이메일',
-    'c.linkedin': '링크드인',
-    'c.location': '위치',
-    'c.exp': '경력 기간',
-    'v.location': '대한민국 성남 / 화성',
-    'v.exp': '2022.01 – 현재',
-    'sb.edu': '학력',
-    'edu1.field': '정보보호',
-    'edu1.note': '학위논문 — CAN PHY-Layer MitM 공격 (CIB)',
-    'edu1.pub': '관련 논문',
-    'edu1.pubtitle': '『샘플 포인트 격차를 활용한 CAN 통신 프로토콜 PHY-Layer MitM 공격 방법론』',
-    'edu1.venue': '석사 학위논문 · 연세대학교 · 2026.08 (지도교수: 조효진)',
-    'edu1.tags': 'CIB 기법 · 테스트베드 및 실차 검증',
-    'edu2.field': '기계공학',
-    'edu2.pub': '관련 프로젝트',
-    'edu2.pubtitle': 'e-코너 모듈 물리 제어시스템 설계 및 구현',
-    'edu2.venue': '학사 졸업논문 프로젝트 · 홍콩이공대 (PolyU)',
-    'edu2.tags': '인휠 모터 · e-스티어링 · e-브레이크 통합 코너 모듈',
-    'sb.certs': '자격증',
-    'cert.cissp': 'ISC2 · 시험 합격 · Associate · 2027.03 정식 취득 예정',
-    'cert.cisa': 'ISACA · 시험 합격 · 2027.03 정식 취득 예정',
-    'cert.kisa': '한국인터넷진흥원(KISA) · 정보보안기사',
-    'cert.istqb': 'ISTQB · Certified Tester Automotive Software Tester',
-    'sb.skills': '핵심 기술',
-    'sk.g1': '테스팅 & 공격',
-    'sk.g2': '표준 & 거버넌스',
-    'sk.g3': '도메인',
-    'sk.hint': '스킬 태그를 클릭하면 관련 경력만 아래에 필터링됩니다.',
-
-    'main.exp': '경력',
-    'main.research': '연구 & 프로젝트',
-
-    'exp1.org': '남양연구소 · 로보택시 프로젝트 (Hyundai × Waymo)',
-    'exp1.role': '연구 엔지니어 — 사이버보안 테스팅 키맨',
-    'exp1.period': '2025.12 – 현재',
-    'exp1.b1': '<strong>자율주행 로보택시 보안 테스팅 키맨:</strong> Hyundai × Waymo(Google) 로보택시 양산 차량의 사이버보안 통제 항목 검증을 주도합니다.',
-    'exp1.b2': '<strong>UDS Service 0x29 — 양방향 인증:</strong> ISO 14229-1 APCE/ACR 상호 PKI 인증, X.509 인증서 체인, CRL 폐기 확인, Role/Whitelist OID 강제를 검증합니다.',
-    'exp1.b3': '<strong>SHE 키 주입:</strong> AUTOSAR SHE의 M1–M5 메모리 업데이트 프로토콜을 통한 키 주입, 단조 카운터 재전송 방어, Lock-bit 강제를 검증합니다.',
-    'exp1.b4': '<strong>보안 펌웨어 증명(SFA):</strong> 부트로더·애플리케이션·플래시 섹터 전 영역의 펌웨어 무결성 증명을 평가하고, 변조 탐지와 안전한 저하 상태 처리를 검증합니다.',
-    'exp1.b5': '<strong>SecOC 검증:</strong> 자율주행 버스 부하·지연 제약에서 AUTOSAR SecOC MAC 생성/절단과 Freshness Value 동기화를 평가합니다.',
-
-    'exp2.org': '이타스코리아 · 정규직 (인턴 2023.06 – 2023.12)',
-    'exp2.role': '차량 사이버보안 테스터',
-    'exp2.period': '2024.07 – 2025.12',
-    'exp2.b1': '<strong>ECU 보안 검증:</strong> SecOC, Secure Boot, Secure Flash/Update, UDS Security Access(0x27), UDS 인증(0x29)의 기능 및 공격 관점 테스트를 수행했습니다.',
-    'exp2.b2': '<strong>IVN 퍼징 & TARA 기반 모의해킹:</strong> 차량 내부 네트워크(CAN / CAN-FD / Ethernet) 프로토콜을 퍼징하고 TARA 기반 침투 테스트로 비인가 진단 서비스 실행과 고위험 공격 경로를 발굴했습니다.',
-    'exp2.b3': '<strong>하드웨어·펌웨어 리버싱:</strong> 칩셋 레벨 하드웨어 백도어를 분석하고, 플래시 메모리를 덤프하며, 바이너리를 리버싱해 하드코딩된 자격증명을 점검했습니다.',
-
-    'exp3.org': '이타스코리아 · 계약직',
-    'exp3.role': '차량 사이버보안 컨설턴트',
-    'exp3.period': '2022.01 – 2022.08',
-    'exp3.b1': '<strong>ISO/SAE 21434 CSMS 거버넌스:</strong> 완성차 OEM과 Tier-1 배터리 제조사를 대상으로 CSMS 구축(프로세스, 엔지니어링 워크플로, 조직 모델)을 컨설팅했습니다.',
-    'exp3.b2': '<strong>TARA & V-모델 산출물:</strong> TARA 절차, V-모델 단계별 보안 산출물, 필요 보안 기술, 조직·인력 모델을 수립했습니다.',
-
-    'exp4.org': 'PolyU E-Formula 레이싱팀 · 홍콩',
-    'exp4.role': '임베디드 시스템 엔지니어',
-    'exp4.period': '2021.08 – 2023.05',
-    'exp4.b1': '<strong>임베디드 차량 제어:</strong> 전기 포뮬러 레이싱카의 임베디드 차량 제어 시스템을 설계하고 통합했습니다.',
-
-    'res1.org': '석사 학위논문 · 연세대학교 · 2026.08',
-    'res1.title': '『샘플 포인트 격차를 활용한 CAN 통신 프로토콜 PHY-Layer MitM 공격 방법론』',
-    'res1.period': '2024.09 – 2026.08',
-    'res1.b1': '<strong>CIB(CAN flip In the Blink):</strong> 송신 ECU와 수신 ECU의 샘플 포인트 격차를 이용하는 실시간 PHY-Layer 중간자(MitM) 공격 방법론입니다.',
-    'res1.b2': '<strong>비트 타임 이내 신호 주입:</strong> FPGA와 고속 스위칭 BJT 단으로 격차 구간에만 버스 레벨을 바꿔, 송신 ECU는 이미 원래 비트를 샘플링했기 때문에 Tx 에러·CRC/ACK 에러·Bus-off 없이 특정 수신 ECU만 변조된 비트를 읽게 합니다.',
-    'res1.b3': '<strong>검증:</strong> 테스트베드와 실차에서 공격을 검증했습니다.',
-    'res1.reflabel': '관련 논문',
-    'res1.pubtitle': 'You CAN Flip In the Blink of an EYE: Sample-Point-Gap-Based PHY-Layer MitM Attack Methodology on CAN (『샘플 포인트 격차를 활용한 CAN 통신 프로토콜 PHY-Layer MitM 공격 방법론』)',
-    'res1.meta': '석사 학위논문 · 연세대학교 정보대학원 정보보호 · 2026.08',
-    'res1.link': '논문 원문 보기 ↗',
-
-    'res2.org': '학사 졸업논문 프로젝트 · 홍콩이공대 (PolyU)',
-    'res2.title': 'e-코너 모듈 물리 제어시스템 설계 및 구현',
-    'res2.b1': '<strong>통합 코너 모듈:</strong> 인휠 모터·e-스티어링·e-브레이크를 하나의 휠 어셈블리에 통합한 e-코너 모듈의 물리 제어시스템을 설계하고 구현했습니다.',
-    'res2.b2': '<strong>범위:</strong> 물리 구동 모델부터 컨트롤러, 서브시스템 통합까지.',
-
-    'empty.text': '이 필터 조합에 맞는 항목이 없습니다.',
-    'empty.clear': '필터 초기화',
-    'footer.note': '외부 의존성 없는 단일 정적 페이지 — 상단 툴바에서 인쇄하거나 PDF로 저장할 수 있습니다.'
-  };
-
-  var EN_CACHE = new Map();
-  i18nEls.forEach(function (el) { EN_CACHE.set(el, el.innerHTML); });
-
-  /* ------------------------------------------------------------------
-     5 · Helpers
+     4 · Helpers
      ------------------------------------------------------------------ */
   function tokens(el, attr) {
     return (el.getAttribute(attr) || '').split(/\s+/).filter(Boolean);
@@ -1357,7 +1340,7 @@
   }
 
   /* ------------------------------------------------------------------
-     6 · Domain + skill filtering
+     5 · Domain + skill filtering
      ------------------------------------------------------------------ */
   function cardMatches(card) {
     if (state.domain !== 'all') {
@@ -1377,14 +1360,13 @@
     var parts = [];
     if (state.domain !== 'all') {
       var chip = chipFor(state.domain);
-      parts.push('<span class="fb-k">' + (LANG === 'ko' ? '분야' : 'Domain') + '</span> <span class="fb-chip">' + esc(chip ? chip.textContent : state.domain) + '</span>');
+      parts.push('<span class="fb-k">Domain</span> <span class="fb-chip">' + esc(chip ? chip.textContent : state.domain) + '</span>');
     }
     if (state.skill) {
-      parts.push('<span class="fb-k">' + (LANG === 'ko' ? '스킬' : 'Skill') + '</span> <span class="fb-chip">' + esc(skillLabel(state.skill)) + '</span>');
+      parts.push('<span class="fb-k">Skill</span> <span class="fb-chip">' + esc(skillLabel(state.skill)) + '</span>');
     }
     fbSummary.innerHTML = parts.join('<span class="fb-amp">AND</span>');
-    if (LANG === 'ko') fbCount.textContent = '· 결과 ' + visible + '개';
-    else fbCount.textContent = '· ' + visible + (visible === 1 ? ' match' : ' matches');
+    fbCount.textContent = '· ' + visible + (visible === 1 ? ' match' : ' matches');
   }
 
   function applyFilter(animate) {
@@ -1431,15 +1413,14 @@
     skillBtns.forEach(function (b) {
       var key = b.getAttribute('data-skill-btn');
       var n = cards.filter(function (c) { return tokens(c, 'data-skills').indexOf(key) !== -1; }).length;
-      b.title = LANG === 'ko' ? ('관련 항목 ' + n + '개') : ('Related entries: ' + n);
+      b.title = 'Related entries: ' + n;
     });
   }
 
   /* ------------------------------------------------------------------
-     7 · Deep dive accordions
+     6 · Deep dive accordions
      ------------------------------------------------------------------ */
   function ddLabel(open) {
-    if (LANG === 'ko') return open ? '기술 상세 접기' : '기술 상세 보기 (영문)';
     return open ? 'Hide technical detail' : 'Deep dive · Technical breakdown';
   }
   function setDD(toggle, open) {
@@ -1455,38 +1436,11 @@
   function refreshExpandLabel() {
     if (!expandBtn) return;
     var closed = anyDdClosed();
-    if (LANG === 'ko') expandBtn.textContent = closed ? '상세 모두 펼치기' : '상세 모두 접기';
-    else expandBtn.textContent = closed ? 'Expand all details' : 'Collapse all details';
+    expandBtn.textContent = closed ? 'Expand all details' : 'Collapse all details';
   }
 
   /* ------------------------------------------------------------------
-     8 · Language toggle
-     ------------------------------------------------------------------ */
-  function setLang(next) {
-    LANG = next;
-    docEl.lang = next === 'ko' ? 'ko' : 'en';
-    body.classList.toggle('lang-ko', next === 'ko');
-
-    i18nEls.forEach(function (el) {
-      var key = el.getAttribute('data-i18n');
-      if (next === 'ko' && Object.prototype.hasOwnProperty.call(KO_TEXT, key)) el.innerHTML = KO_TEXT[key];
-      else el.innerHTML = EN_CACHE.get(el);
-    });
-
-    if (langBtn) {
-      langBtn.textContent = next === 'ko' ? 'EN' : 'KO';
-      langBtn.setAttribute('aria-label', next === 'ko' ? 'Switch to English' : '한국어로 보기');
-    }
-    document.title = next === 'ko' ? '최재원 · Jaewon Choi — 차량 사이버보안 웹 CV' : BASE_TITLE;
-
-    ddToggles.forEach(function (t) { setDD(t, t.getAttribute('aria-expanded') === 'true'); });
-    refreshExpandLabel();
-    refreshSkillTitles();
-    applyFilter(false);
-  }
-
-  /* ------------------------------------------------------------------
-     9 · Toast & copy email
+     7 · Toast & copy email
      ------------------------------------------------------------------ */
   var toastTimer = null;
   function toast(msg) {
@@ -1513,8 +1467,8 @@
   }
 
   function copyEmail(email) {
-    var done = function () { toast((LANG === 'ko' ? '복사됨 · ' : 'Copied · ') + email); };
-    var fail = function () { toast((LANG === 'ko' ? '복사 실패 — 직접 선택해 주세요: ' : 'Copy failed — please select: ') + email); };
+    var done = function () { toast('Copied · ' + email); };
+    var fail = function () { toast('Copy failed — please select: ' + email); };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(email).then(done, function () { if (legacyCopy(email)) done(); else fail(); });
     } else if (legacyCopy(email)) {
@@ -1525,7 +1479,7 @@
   }
 
   /* ------------------------------------------------------------------
-     10 · Lightbox
+     8 · Lightbox
      ------------------------------------------------------------------ */
   function openLightbox() {
     if (!lightbox) return;
@@ -1542,7 +1496,7 @@
   }
 
   /* ------------------------------------------------------------------
-     11 · Events
+     9 · Events
      ------------------------------------------------------------------ */
   domainBtns.forEach(function (btn) {
     btn.addEventListener('click', function () {
@@ -1591,12 +1545,6 @@
     });
   }
 
-  if (langBtn) {
-    langBtn.addEventListener('click', function () {
-      setLang(LANG === 'ko' ? 'en' : 'ko');
-    });
-  }
-
   if (copyBtn) {
     copyBtn.addEventListener('click', function () {
       var first = document.querySelector('[data-copy]');
@@ -1622,9 +1570,11 @@
   });
 
   /* ------------------------------------------------------------------
-     12 · Init
+     10 · Init
      ------------------------------------------------------------------ */
-  setLang('en');
+  refreshExpandLabel();
+  refreshSkillTitles();
+  applyFilter(false);
 
 })();
 </script>
