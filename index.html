@@ -210,11 +210,18 @@
   .pub-venue { font-size: 9px; color: var(--sub); margin-top: 4px; line-height: 1.45; }
   .pub-tags { font-size: 9px; color: var(--muted); margin-top: 3px; line-height: 1.45; }
 
-  .cert-list { display: flex; flex-direction: column; gap: 9px; }
-  .cert { padding-bottom: 9px; border-bottom: 1px solid var(--line2); }
-  .cert:last-child { border-bottom: 0; padding-bottom: 0; }
+  .cert-list { display: flex; flex-direction: column; gap: 0; }
+  .cert {
+    position: relative; padding: 5px 7px 6px; margin: 0 -7px;
+    border-bottom: 1px solid var(--line2); border-radius: 8px;
+    transition: background .2s var(--ease), box-shadow .2s var(--ease);
+  }
+  .cert:last-child { border-bottom: 0; }
+  .cert:hover, .cert:focus-within { background: var(--wash); box-shadow: inset 0 0 0 1px #d6e2ee; }
   .cert-top { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
   .cert-name { font-size: 11.5px; font-weight: 700; }
+  .cert-go { margin-left: auto; flex-shrink: 0; font-family: var(--font-mono); font-size: 10px; line-height: 1; color: var(--steel); transition: color .2s var(--ease), transform .2s var(--ease); }
+  .cert:hover .cert-go, .cert:focus-within .cert-go { color: var(--accent); transform: translate(1px, -1px); }
   .cert-badge {
     font-family: var(--font-mono); font-size: 8px; letter-spacing: .05em; padding: 2px 5px;
     border-radius: 4px; background: var(--wash); border: 1px solid #d6e2ee; color: var(--accent-ink); text-transform: uppercase;
@@ -223,7 +230,13 @@
   .cert-id { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 6px; margin-top: 4px; font-family: var(--font-mono); font-size: 8.5px; letter-spacing: .02em; color: var(--sub); }
   .cert-id .cid { padding: 1px 5px; border-radius: 4px; background: #fff; border: 1px solid var(--line); color: var(--ink2); white-space: nowrap; }
   .cert-link { font-family: var(--font-mono); font-size: 8.5px; font-weight: 700; letter-spacing: .02em; color: var(--accent); text-decoration: none; white-space: nowrap; }
+  .cert-id a.cert-link { position: relative; z-index: 2; }
   .cert-link:hover { text-decoration: underline; text-underline-offset: 2px; }
+  .cert-more { font-family: var(--font-mono); font-size: 8.5px; font-weight: 700; letter-spacing: .02em; color: var(--accent); text-decoration: none; white-space: nowrap; }
+  .cert-more:hover { text-decoration: underline; text-underline-offset: 2px; }
+  .cert-more::after { content: ''; position: absolute; inset: 0; z-index: 1; border-radius: 8px; }
+  .cert-more:focus-visible { outline: none; }
+  .cert-more:focus-visible::after { outline: 2px solid var(--accent); outline-offset: 2px; }
   .lang-list { display: flex; flex-direction: column; gap: 9px; }
   .lang { padding-bottom: 9px; border-bottom: 1px solid var(--line2); }
   .lang:last-child { border-bottom: 0; padding-bottom: 0; }
@@ -694,29 +707,29 @@
       <h2 class="sb-heading">Certifications</h2>
       <div class="cert-list">
         <div class="cert">
-          <div class="cert-top"><span class="cert-name">CISSP</span><span class="cert-badge">Associate of ISC2</span></div>
+          <div class="cert-top"><span class="cert-name">CISSP</span><span class="cert-badge">Associate of ISC2</span><span class="cert-go" aria-hidden="true">↗</span></div>
           <div class="cert-org">ISC2 · Oct 2023 · Full certification expected Mar 2027</div>
-          <div class="cert-id"><span class="cid">ID 1569102</span><a class="cert-link" href="https://www.credly.com/badges/09ed6540-c9d6-4248-9cab-99f4e4202cb9" target="_blank" rel="noopener">Credly badge ↗</a></div>
+          <div class="cert-id"><span class="cid">ID 1569102</span><a class="cert-link" href="https://www.credly.com/badges/09ed6540-c9d6-4248-9cab-99f4e4202cb9" target="_blank" rel="noopener noreferrer">Credly badge ↗</a><a class="cert-more" href="https://www.isc2.org/certifications/cissp" target="_blank" rel="noopener noreferrer" aria-label="CISSP — official description at ISC2 (opens in a new tab)" title="Official CISSP page · ISC2 (opens in a new tab)">What is CISSP? ↗</a></div>
         </div>
         <div class="cert">
-          <div class="cert-top"><span class="cert-name">CISA</span><span class="cert-badge">Exam Passed</span></div>
+          <div class="cert-top"><span class="cert-name">CISA</span><span class="cert-badge">Exam Passed</span><span class="cert-go" aria-hidden="true">↗</span></div>
           <div class="cert-org">ISACA · Aug 2025 · Full certification expected 2030</div>
-          <div class="cert-id"><span class="cid">ID 2046115</span></div>
+          <div class="cert-id"><span class="cid">ID 2046115</span><a class="cert-more" href="https://www.isaca.org/credentialing/cisa" target="_blank" rel="noopener noreferrer" aria-label="CISA — official description at ISACA (opens in a new tab)" title="Official CISA page · ISACA (opens in a new tab)">What is CISA? ↗</a></div>
         </div>
         <div class="cert">
-          <div class="cert-top"><span class="cert-name">Engineer Information Security</span><span class="cert-badge">Engineer</span></div>
+          <div class="cert-top"><span class="cert-name">Engineer Information Security</span><span class="cert-badge">Engineer</span><span class="cert-go" aria-hidden="true">↗</span></div>
           <div class="cert-org">KCA / KISA · Sep 2024</div>
-          <div class="cert-id"><span class="cid">No. 24-0A1-1-00202</span></div>
+          <div class="cert-id"><span class="cid">No. 24-0A1-1-00202</span><a class="cert-more" href="https://www.q-net.or.kr/crf005.do?gSite=Q&amp;id=crf00503&amp;jmCd=1325" target="_blank" rel="noopener noreferrer" aria-label="Engineer Information Security — official qualification details at Q-Net (opens in a new tab)" title="Q-Net 국가자격 종목별 상세정보 · 정보보안기사 (opens in a new tab)">Official description ↗</a></div>
         </div>
         <div class="cert">
-          <div class="cert-top"><span class="cert-name">ISTQB® CTFL Automotive Specialist</span><span class="cert-badge">CT-AuT</span></div>
+          <div class="cert-top"><span class="cert-name">ISTQB® CTFL Automotive Specialist</span><span class="cert-badge">CT-AuT</span><span class="cert-go" aria-hidden="true">↗</span></div>
           <div class="cert-org">ISTQB® / KSTQB · May 2023</div>
-          <div class="cert-id"><span class="cid">No. #ISTQBKr-AUT-23003</span></div>
+          <div class="cert-id"><span class="cid">No. #ISTQBKr-AUT-23003</span><a class="cert-more" href="https://istqb.org/certifications/certified-tester-automotive-software-tester-ct-aut/" target="_blank" rel="noopener noreferrer" aria-label="ISTQB Certified Tester Automotive Software Tester (CT-AuT) — official description at ISTQB (opens in a new tab)" title="Official CT-AuT page · ISTQB (opens in a new tab)">What is CT-AuT? ↗</a></div>
         </div>
         <div class="cert">
-          <div class="cert-top"><span class="cert-name">ISTQB® CTFL</span><span class="cert-badge">Foundation Level</span></div>
+          <div class="cert-top"><span class="cert-name">ISTQB® CTFL</span><span class="cert-badge">Foundation Level</span><span class="cert-go" aria-hidden="true">↗</span></div>
           <div class="cert-org">ISTQB® / KSTQB · Aug 2022</div>
-          <div class="cert-id"><span class="cid">No. #ISTQBKr-FL-220716</span></div>
+          <div class="cert-id"><span class="cid">No. #ISTQBKr-FL-220716</span><a class="cert-more" href="https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/" target="_blank" rel="noopener noreferrer" aria-label="ISTQB Certified Tester Foundation Level (CTFL) — official description at ISTQB (opens in a new tab)" title="Official CTFL page · ISTQB (opens in a new tab)">What is CTFL? ↗</a></div>
         </div>
       </div>
     </div>
